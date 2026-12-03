@@ -3,87 +3,123 @@
     "table": [
       {
         "slug": "arsenal",
-        "played": 12,
+        "played": 13,
         "won": 9,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 1,
-        "gf": 19,
-        "ga": 9,
+        "gf": 20,
+        "ga": 10,
         "gd": 10,
-        "points": 29,
+        "points": 30,
         "position": 1
       },
       {
         "slug": "manchester-city",
-        "played": 12,
-        "won": 7,
+        "played": 13,
+        "won": 8,
         "drawn": 2,
         "lost": 3,
-        "gf": 24,
+        "gf": 26,
         "ga": 16,
-        "gd": 8,
-        "points": 23,
+        "gd": 10,
+        "points": 26,
         "position": 2
       },
       {
-        "slug": "brighton-and-hove-albion",
-        "played": 12,
+        "slug": "liverpool",
+        "played": 13,
         "won": 7,
-        "drawn": 1,
+        "drawn": 4,
+        "lost": 2,
+        "gf": 21,
+        "ga": 12,
+        "gd": 9,
+        "points": 25,
+        "position": 3
+      },
+      {
+        "slug": "brighton-and-hove-albion",
+        "played": 13,
+        "won": 7,
+        "drawn": 2,
         "lost": 4,
         "gf": 26,
         "ga": 10,
         "gd": 16,
-        "points": 22,
-        "position": 3
-      },
-      {
-        "slug": "liverpool",
-        "played": 12,
-        "won": 6,
-        "drawn": 4,
-        "lost": 2,
-        "gf": 19,
-        "ga": 11,
-        "gd": 8,
-        "points": 22,
+        "points": 23,
         "position": 4
       },
       {
         "slug": "bournemouth",
-        "played": 12,
+        "played": 13,
         "won": 6,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 3,
         "gf": 20,
         "ga": 15,
         "gd": 5,
-        "points": 21,
+        "points": 22,
         "position": 5
       },
       {
         "slug": "brentford",
-        "played": 12,
+        "played": 13,
         "won": 5,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 2,
-        "gf": 24,
-        "ga": 11,
+        "gf": 25,
+        "ga": 12,
         "gd": 13,
-        "points": 20,
+        "points": 21,
         "position": 6
       },
       {
         "slug": "leeds-united",
-        "played": 12,
+        "played": 13,
         "won": 5,
         "drawn": 5,
-        "lost": 2,
+        "lost": 3,
         "gf": 17,
-        "ga": 9,
-        "gd": 8,
+        "ga": 11,
+        "gd": 6,
         "points": 20,
         "position": 7
+      },
+      {
+        "slug": "chelsea",
+        "played": 13,
+        "won": 6,
+        "drawn": 1,
+        "lost": 6,
+        "gf": 24,
+        "ga": 24,
+        "gd": 0,
+        "points": 19,
+        "position": 8
+      },
+      {
+        "slug": "newcastle-united",
+        "played": 13,
+        "won": 5,
+        "drawn": 4,
+        "lost": 4,
+        "gf": 18,
+        "ga": 19,
+        "gd": -1,
+        "points": 19,
+        "position": 9
+      },
+      {
+        "slug": "hull-city",
+        "played": 13,
+        "won": 4,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 17,
+        "ga": 14,
+        "gd": 3,
+        "points": 18,
+        "position": 10
       },
       {
         "slug": "tottenham-hotspur",
@@ -95,66 +131,30 @@
         "ga": 11,
         "gd": 3,
         "points": 18,
-        "position": 8
-      },
-      {
-        "slug": "hull-city",
-        "played": 12,
-        "won": 4,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 16,
-        "ga": 13,
-        "gd": 3,
-        "points": 17,
-        "position": 9
-      },
-      {
-        "slug": "everton",
-        "played": 12,
-        "won": 4,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 13,
-        "ga": 15,
-        "gd": -2,
-        "points": 17,
-        "position": 10
-      },
-      {
-        "slug": "chelsea",
-        "played": 12,
-        "won": 5,
-        "drawn": 1,
-        "lost": 6,
-        "gf": 22,
-        "ga": 23,
-        "gd": -1,
-        "points": 16,
         "position": 11
       },
       {
-        "slug": "newcastle-united",
-        "played": 12,
+        "slug": "aston-villa",
+        "played": 13,
         "won": 4,
-        "drawn": 4,
-        "lost": 4,
-        "gf": 16,
-        "ga": 18,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 18,
+        "ga": 20,
         "gd": -2,
-        "points": 16,
+        "points": 18,
         "position": 12
       },
       {
-        "slug": "aston-villa",
-        "played": 12,
-        "won": 3,
-        "drawn": 6,
-        "lost": 3,
-        "gf": 16,
-        "ga": 19,
+        "slug": "everton",
+        "played": 13,
+        "won": 4,
+        "drawn": 5,
+        "lost": 4,
+        "gf": 14,
+        "ga": 17,
         "gd": -3,
-        "points": 15,
+        "points": 17,
         "position": 13
       },
       {
@@ -171,14 +171,14 @@
       },
       {
         "slug": "nottingham-forest",
-        "played": 12,
+        "played": 13,
         "won": 3,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 6,
-        "gf": 12,
-        "ga": 17,
+        "gf": 13,
+        "ga": 18,
         "gd": -5,
-        "points": 12,
+        "points": 13,
         "position": 15
       },
       {
@@ -207,37 +207,37 @@
       },
       {
         "slug": "sunderland",
-        "played": 12,
+        "played": 13,
         "won": 2,
         "drawn": 3,
-        "lost": 7,
-        "gf": 8,
-        "ga": 19,
-        "gd": -11,
+        "lost": 8,
+        "gf": 9,
+        "ga": 21,
+        "gd": -12,
         "points": 9,
         "position": 18
       },
       {
         "slug": "manchester-united",
-        "played": 12,
+        "played": 13,
         "won": 1,
         "drawn": 5,
-        "lost": 6,
-        "gf": 14,
-        "ga": 27,
-        "gd": -13,
+        "lost": 7,
+        "gf": 15,
+        "ga": 29,
+        "gd": -14,
         "points": 8,
         "position": 19
       },
       {
         "slug": "crystal-palace",
-        "played": 12,
+        "played": 13,
         "won": 2,
         "drawn": 1,
-        "lost": 9,
-        "gf": 14,
-        "ga": 30,
-        "gd": -16,
+        "lost": 10,
+        "gf": 15,
+        "ga": 32,
+        "gd": -17,
         "points": 7,
         "position": 20
       }
@@ -245,102 +245,102 @@
     "last_result": {
       "arsenal": {
         "result": "D",
-        "gf": 2,
-        "ga": 2,
-        "opponent_slug": "manchester-city",
-        "opponent_name": "Man City",
-        "home_away": "H",
-        "date": "2026-11-29"
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "brentford",
+        "opponent_name": "Brentford",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "coventry-city": {
         "result": "W",
         "gf": 2,
         "ga": 0,
         "opponent_slug": "ipswich-town",
-        "opponent_name": "Ipswich Town",
+        "opponent_name": "Ipswich",
         "home_away": "H",
         "date": "2026-12-01"
       },
       "hull-city": {
-        "result": "W",
-        "gf": 3,
-        "ga": 2,
-        "opponent_slug": "crystal-palace",
-        "opponent_name": "Crystal Palace",
-        "home_away": "A",
-        "date": "2026-11-29"
-      },
-      "manchester-united": {
-        "result": "L",
-        "gf": 0,
-        "ga": 4,
-        "opponent_slug": "brentford",
-        "opponent_name": "Brentford",
-        "home_away": "H",
-        "date": "2026-11-28"
-      },
-      "everton": {
         "result": "D",
         "gf": 1,
         "ga": 1,
-        "opponent_slug": "liverpool",
-        "opponent_name": "Liverpool",
+        "opponent_slug": "nottingham-forest",
+        "opponent_name": "Nott'm Forest",
         "home_away": "H",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
+      },
+      "manchester-united": {
+        "result": "L",
+        "gf": 1,
+        "ga": 2,
+        "opponent_slug": "newcastle-united",
+        "opponent_name": "Newcastle",
+        "home_away": "A",
+        "date": "2026-12-02"
+      },
+      "everton": {
+        "result": "L",
+        "gf": 1,
+        "ga": 2,
+        "opponent_slug": "aston-villa",
+        "opponent_name": "Aston Villa",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "crystal-palace": {
         "result": "L",
-        "gf": 2,
-        "ga": 3,
-        "opponent_slug": "hull-city",
-        "opponent_name": "Hull",
-        "home_away": "H",
-        "date": "2026-11-29"
+        "gf": 1,
+        "ga": 2,
+        "opponent_slug": "chelsea",
+        "opponent_name": "Chelsea",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "ipswich-town": {
         "result": "L",
         "gf": 0,
         "ga": 2,
         "opponent_slug": "coventry-city",
-        "opponent_name": "Coventry City",
+        "opponent_name": "Coventry",
         "home_away": "A",
         "date": "2026-12-01"
       },
       "sunderland": {
         "result": "L",
-        "gf": 0,
+        "gf": 1,
         "ga": 2,
-        "opponent_slug": "tottenham-hotspur",
-        "opponent_name": "Tottenham",
-        "home_away": "H",
-        "date": "2026-11-29"
+        "opponent_slug": "liverpool",
+        "opponent_name": "Liverpool",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "nottingham-forest": {
-        "result": "W",
-        "gf": 3,
-        "ga": 2,
-        "opponent_slug": "chelsea",
-        "opponent_name": "Chelsea",
-        "home_away": "H",
-        "date": "2026-11-27"
+        "result": "D",
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "hull-city",
+        "opponent_name": "Hull",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "leeds-united": {
-        "result": "W",
-        "gf": 3,
-        "ga": 0,
-        "opponent_slug": "coventry-city",
-        "opponent_name": "Coventry",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "result": "L",
+        "gf": 0,
+        "ga": 2,
+        "opponent_slug": "manchester-city",
+        "opponent_name": "Man City",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "brentford": {
-        "result": "W",
-        "gf": 4,
-        "ga": 0,
-        "opponent_slug": "manchester-united",
-        "opponent_name": "Man United",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "result": "D",
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "arsenal",
+        "opponent_name": "Arsenal",
+        "home_away": "H",
+        "date": "2026-12-02"
       },
       "tottenham-hotspur": {
         "result": "W",
@@ -352,58 +352,58 @@
         "date": "2026-11-29"
       },
       "brighton-and-hove-albion": {
-        "result": "L",
+        "result": "D",
         "gf": 0,
-        "ga": 1,
-        "opponent_slug": "newcastle-united",
-        "opponent_name": "Newcastle",
-        "home_away": "H",
-        "date": "2026-11-29"
+        "ga": 0,
+        "opponent_slug": "bournemouth",
+        "opponent_name": "Bournemouth",
+        "home_away": "A",
+        "date": "2026-12-02"
       },
       "aston-villa": {
-        "result": "D",
-        "gf": 2,
-        "ga": 2,
-        "opponent_slug": "ipswich-town",
-        "opponent_name": "Ipswich",
-        "home_away": "A",
-        "date": "2026-11-28"
-      },
-      "manchester-city": {
-        "result": "D",
-        "gf": 2,
-        "ga": 2,
-        "opponent_slug": "arsenal",
-        "opponent_name": "Arsenal",
-        "home_away": "A",
-        "date": "2026-11-29"
-      },
-      "bournemouth": {
         "result": "W",
         "gf": 2,
-        "ga": 1,
-        "opponent_slug": "fulham",
-        "opponent_name": "Fulham",
-        "home_away": "A",
-        "date": "2026-11-29"
-      },
-      "newcastle-united": {
-        "result": "W",
-        "gf": 1,
-        "ga": 0,
-        "opponent_slug": "brighton-and-hove-albion",
-        "opponent_name": "Brighton",
-        "home_away": "A",
-        "date": "2026-11-29"
-      },
-      "liverpool": {
-        "result": "D",
-        "gf": 1,
         "ga": 1,
         "opponent_slug": "everton",
         "opponent_name": "Everton",
-        "home_away": "A",
-        "date": "2026-11-29"
+        "home_away": "H",
+        "date": "2026-12-02"
+      },
+      "manchester-city": {
+        "result": "W",
+        "gf": 2,
+        "ga": 0,
+        "opponent_slug": "leeds-united",
+        "opponent_name": "Leeds",
+        "home_away": "H",
+        "date": "2026-12-02"
+      },
+      "bournemouth": {
+        "result": "D",
+        "gf": 0,
+        "ga": 0,
+        "opponent_slug": "brighton-and-hove-albion",
+        "opponent_name": "Brighton",
+        "home_away": "H",
+        "date": "2026-12-02"
+      },
+      "newcastle-united": {
+        "result": "W",
+        "gf": 2,
+        "ga": 1,
+        "opponent_slug": "manchester-united",
+        "opponent_name": "Man United",
+        "home_away": "H",
+        "date": "2026-12-02"
+      },
+      "liverpool": {
+        "result": "W",
+        "gf": 2,
+        "ga": 1,
+        "opponent_slug": "sunderland",
+        "opponent_name": "Sunderland",
+        "home_away": "H",
+        "date": "2026-12-02"
       },
       "fulham": {
         "result": "L",
@@ -415,20 +415,20 @@
         "date": "2026-11-29"
       },
       "chelsea": {
-        "result": "L",
+        "result": "W",
         "gf": 2,
-        "ga": 3,
-        "opponent_slug": "nottingham-forest",
-        "opponent_name": "Nott'm Forest",
-        "home_away": "A",
-        "date": "2026-11-27"
+        "ga": 1,
+        "opponent_slug": "crystal-palace",
+        "opponent_name": "Crystal Palace",
+        "home_away": "H",
+        "date": "2026-12-02"
       }
     },
     "form": {
       "arsenal": [
         "W",
         "W",
-        "W",
+        "D",
         "D",
         "D"
       ],
@@ -441,24 +441,24 @@
       ],
       "hull-city": [
         "D",
-        "D",
         "L",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "manchester-united": [
         "L",
-        "L",
         "D",
+        "L",
         "L",
         "L"
       ],
       "everton": [
-        "L",
         "W",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "crystal-palace": [
         "L",
@@ -475,32 +475,32 @@
         "L"
       ],
       "sunderland": [
-        "D",
         "L",
         "W",
         "D",
+        "L",
         "L"
       ],
       "nottingham-forest": [
-        "D",
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "leeds-united": [
-        "D",
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "brentford": [
-        "D",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "tottenham-hotspur": [
         "W",
@@ -510,46 +510,46 @@
         "W"
       ],
       "brighton-and-hove-albion": [
-        "L",
         "W",
         "W",
         "L",
-        "L"
+        "L",
+        "D"
       ],
       "aston-villa": [
-        "W",
         "D",
         "D",
         "D",
-        "D"
+        "D",
+        "W"
       ],
       "manchester-city": [
         "L",
         "L",
-        "L",
         "D",
-        "D"
+        "D",
+        "W"
       ],
       "bournemouth": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "D"
       ],
       "newcastle-united": [
-        "W",
         "L",
         "D",
         "D",
+        "W",
         "W"
       ],
       "liverpool": [
-        "W",
         "L",
         "W",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "fulham": [
         "W",
@@ -559,11 +559,11 @@
         "L"
       ],
       "chelsea": [
-        "L",
         "W",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ]
     }
   },
@@ -1553,7 +1553,7 @@
         "gf": 0,
         "ga": 3,
         "opponent_slug": "cambridge-united",
-        "opponent_name": "Cambridge United",
+        "opponent_name": "Cambridge",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -1562,7 +1562,7 @@
         "gf": 2,
         "ga": 1,
         "opponent_slug": "sheffield-wednesday",
-        "opponent_name": "Sheffield Wednesday",
+        "opponent_name": "Sheffield Weds",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1571,7 +1571,7 @@
         "gf": 1,
         "ga": 1,
         "opponent_slug": "bradford-city",
-        "opponent_name": "Bradford City",
+        "opponent_name": "Bradford",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -1580,7 +1580,7 @@
         "gf": 1,
         "ga": 2,
         "opponent_slug": "doncaster-rovers",
-        "opponent_name": "Doncaster Rovers",
+        "opponent_name": "Doncaster",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1598,7 +1598,7 @@
         "gf": 2,
         "ga": 2,
         "opponent_slug": "wycombe-wanderers",
-        "opponent_name": "Wycombe Wanderers",
+        "opponent_name": "Wycombe",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1607,7 +1607,7 @@
         "gf": 2,
         "ga": 2,
         "opponent_slug": "plymouth-argyle",
-        "opponent_name": "Plymouth Argyle",
+        "opponent_name": "Plymouth",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -1616,7 +1616,7 @@
         "gf": 0,
         "ga": 2,
         "opponent_slug": "luton-town",
-        "opponent_name": "Luton Town",
+        "opponent_name": "Luton",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1652,7 +1652,7 @@
         "gf": 1,
         "ga": 1,
         "opponent_slug": "wigan-athletic",
-        "opponent_name": "Wigan Athletic",
+        "opponent_name": "Wigan",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1661,7 +1661,7 @@
         "gf": 0,
         "ga": 1,
         "opponent_slug": "huddersfield-town",
-        "opponent_name": "Huddersfield Town",
+        "opponent_name": "Huddersfield",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -1670,7 +1670,7 @@
         "gf": 3,
         "ga": 0,
         "opponent_slug": "leicester-city",
-        "opponent_name": "Leicester City",
+        "opponent_name": "Leicester",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1679,7 +1679,7 @@
         "gf": 1,
         "ga": 1,
         "opponent_slug": "burton-albion",
-        "opponent_name": "Burton Albion",
+        "opponent_name": "Burton",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -1706,7 +1706,7 @@
         "gf": 2,
         "ga": 1,
         "opponent_slug": "peterborough-united",
-        "opponent_name": "Peterborough United",
+        "opponent_name": "Peterboro",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1715,7 +1715,7 @@
         "gf": 1,
         "ga": 2,
         "opponent_slug": "oxford-united",
-        "opponent_name": "Oxford United",
+        "opponent_name": "Oxford",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -1724,7 +1724,7 @@
         "gf": 0,
         "ga": 2,
         "opponent_slug": "stockport-county",
-        "opponent_name": "Stockport County",
+        "opponent_name": "Stockport",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -1751,7 +1751,7 @@
         "gf": 2,
         "ga": 0,
         "opponent_slug": "mansfield-town",
-        "opponent_name": "Mansfield Town",
+        "opponent_name": "Mansfield",
         "home_away": "A",
         "date": "2026-12-01"
       }
@@ -2233,7 +2233,7 @@
         "gf": 2,
         "ga": 1,
         "opponent_slug": "cheltenham-town",
-        "opponent_name": "Cheltenham Town",
+        "opponent_name": "Cheltenham",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -2242,7 +2242,7 @@
         "gf": 0,
         "ga": 0,
         "opponent_slug": "bristol-rovers",
-        "opponent_name": "Bristol Rovers",
+        "opponent_name": "Bristol Rvs",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2260,7 +2260,7 @@
         "gf": 0,
         "ga": 2,
         "opponent_slug": "crewe-alexandra",
-        "opponent_name": "Crewe Alexandra",
+        "opponent_name": "Crewe",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2269,7 +2269,7 @@
         "gf": 1,
         "ga": 2,
         "opponent_slug": "grimsby-town",
-        "opponent_name": "Grimsby Town",
+        "opponent_name": "Grimsby",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -2278,7 +2278,7 @@
         "gf": 3,
         "ga": 0,
         "opponent_slug": "rotherham-united",
-        "opponent_name": "Rotherham United",
+        "opponent_name": "Rotherham",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2314,7 +2314,7 @@
         "gf": 1,
         "ga": 0,
         "opponent_slug": "exeter-city",
-        "opponent_name": "Exeter City",
+        "opponent_name": "Exeter",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2323,7 +2323,7 @@
         "gf": 1,
         "ga": 0,
         "opponent_slug": "northampton-town",
-        "opponent_name": "Northampton Town",
+        "opponent_name": "Northampton",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -2341,7 +2341,7 @@
         "gf": 2,
         "ga": 0,
         "opponent_slug": "accrington-stanley",
-        "opponent_name": "Accrington Stanley",
+        "opponent_name": "Accrington",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -2350,7 +2350,7 @@
         "gf": 1,
         "ga": 0,
         "opponent_slug": "swindon-town",
-        "opponent_name": "Swindon Town",
+        "opponent_name": "Swindon",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2368,7 +2368,7 @@
         "gf": 2,
         "ga": 1,
         "opponent_slug": "colchester-united",
-        "opponent_name": "Colchester United",
+        "opponent_name": "Colchester",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2413,7 +2413,7 @@
         "gf": 1,
         "ga": 4,
         "opponent_slug": "york-city",
-        "opponent_name": "York City",
+        "opponent_name": "York",
         "home_away": "A",
         "date": "2026-12-01"
       },
@@ -2422,7 +2422,7 @@
         "gf": 4,
         "ga": 1,
         "opponent_slug": "shrewsbury-town",
-        "opponent_name": "Shrewsbury Town",
+        "opponent_name": "Shrewsbury",
         "home_away": "H",
         "date": "2026-12-01"
       },
@@ -2431,7 +2431,7 @@
         "gf": 0,
         "ga": 0,
         "opponent_slug": "oldham-athletic",
-        "opponent_name": "Oldham Athletic",
+        "opponent_name": "Oldham",
         "home_away": "A",
         "date": "2026-12-01"
       }
