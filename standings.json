@@ -27,13 +27,13 @@
       },
       {
         "slug": "liverpool",
-        "played": 13,
+        "played": 14,
         "won": 7,
         "drawn": 4,
-        "lost": 2,
+        "lost": 3,
         "gf": 21,
-        "ga": 12,
-        "gd": 9,
+        "ga": 15,
+        "gd": 6,
         "points": 25,
         "position": 3
       },
@@ -50,16 +50,40 @@
         "position": 4
       },
       {
+        "slug": "leeds-united",
+        "played": 14,
+        "won": 6,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 19,
+        "ga": 12,
+        "gd": 7,
+        "points": 23,
+        "position": 5
+      },
+      {
+        "slug": "chelsea",
+        "played": 14,
+        "won": 7,
+        "drawn": 1,
+        "lost": 6,
+        "gf": 27,
+        "ga": 24,
+        "gd": 3,
+        "points": 22,
+        "position": 6
+      },
+      {
         "slug": "bournemouth",
-        "played": 13,
+        "played": 14,
         "won": 6,
         "drawn": 4,
-        "lost": 3,
+        "lost": 4,
         "gf": 20,
-        "ga": 15,
-        "gd": 5,
+        "ga": 17,
+        "gd": 3,
         "points": 22,
-        "position": 5
+        "position": 7
       },
       {
         "slug": "brentford",
@@ -71,19 +95,19 @@
         "ga": 12,
         "gd": 13,
         "points": 21,
-        "position": 6
+        "position": 8
       },
       {
-        "slug": "leeds-united",
-        "played": 13,
+        "slug": "hull-city",
+        "played": 14,
         "won": 5,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 3,
-        "gf": 17,
-        "ga": 11,
-        "gd": 6,
-        "points": 20,
-        "position": 7
+        "gf": 19,
+        "ga": 14,
+        "gd": 5,
+        "points": 21,
+        "position": 9
       },
       {
         "slug": "tottenham-hotspur",
@@ -95,19 +119,7 @@
         "ga": 12,
         "gd": 3,
         "points": 19,
-        "position": 8
-      },
-      {
-        "slug": "chelsea",
-        "played": 13,
-        "won": 6,
-        "drawn": 1,
-        "lost": 6,
-        "gf": 24,
-        "ga": 24,
-        "gd": 0,
-        "points": 19,
-        "position": 9
+        "position": 10
       },
       {
         "slug": "newcastle-united",
@@ -119,30 +131,18 @@
         "ga": 19,
         "gd": -1,
         "points": 19,
-        "position": 10
-      },
-      {
-        "slug": "hull-city",
-        "played": 13,
-        "won": 4,
-        "drawn": 6,
-        "lost": 3,
-        "gf": 17,
-        "ga": 14,
-        "gd": 3,
-        "points": 18,
         "position": 11
       },
       {
         "slug": "aston-villa",
-        "played": 13,
+        "played": 14,
         "won": 4,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 3,
-        "gf": 18,
-        "ga": 20,
+        "gf": 21,
+        "ga": 23,
         "gd": -2,
-        "points": 18,
+        "points": 19,
         "position": 12
       },
       {
@@ -159,13 +159,13 @@
       },
       {
         "slug": "coventry-city",
-        "played": 13,
+        "played": 14,
         "won": 5,
         "drawn": 0,
-        "lost": 8,
-        "gf": 15,
-        "ga": 24,
-        "gd": -9,
+        "lost": 9,
+        "gf": 16,
+        "ga": 27,
+        "gd": -11,
         "points": 15,
         "position": 14
       },
@@ -195,15 +195,27 @@
       },
       {
         "slug": "ipswich-town",
-        "played": 13,
+        "played": 14,
         "won": 3,
         "drawn": 3,
-        "lost": 7,
-        "gf": 17,
-        "ga": 26,
-        "gd": -9,
+        "lost": 8,
+        "gf": 18,
+        "ga": 28,
+        "gd": -10,
         "points": 12,
         "position": 17
+      },
+      {
+        "slug": "manchester-united",
+        "played": 14,
+        "won": 2,
+        "drawn": 5,
+        "lost": 7,
+        "gf": 18,
+        "ga": 30,
+        "gd": -12,
+        "points": 11,
+        "position": 18
       },
       {
         "slug": "sunderland",
@@ -215,30 +227,18 @@
         "ga": 21,
         "gd": -12,
         "points": 9,
-        "position": 18
-      },
-      {
-        "slug": "manchester-united",
-        "played": 13,
-        "won": 1,
-        "drawn": 5,
-        "lost": 7,
-        "gf": 15,
-        "ga": 29,
-        "gd": -14,
-        "points": 8,
         "position": 19
       },
       {
         "slug": "crystal-palace",
-        "played": 13,
+        "played": 14,
         "won": 2,
-        "drawn": 1,
+        "drawn": 2,
         "lost": 10,
-        "gf": 15,
-        "ga": 32,
+        "gf": 18,
+        "ga": 35,
         "gd": -17,
-        "points": 7,
+        "points": 8,
         "position": 20
       }
     ],
@@ -253,31 +253,31 @@
         "date": "2026-12-02"
       },
       "coventry-city": {
+        "result": "L",
+        "gf": 1,
+        "ga": 3,
+        "opponent_slug": "manchester-united",
+        "opponent_name": "Manchester United",
+        "home_away": "A",
+        "date": "2026-12-05"
+      },
+      "hull-city": {
         "result": "W",
         "gf": 2,
         "ga": 0,
-        "opponent_slug": "ipswich-town",
-        "opponent_name": "Ipswich",
-        "home_away": "H",
-        "date": "2026-12-01"
-      },
-      "hull-city": {
-        "result": "D",
-        "gf": 1,
-        "ga": 1,
-        "opponent_slug": "nottingham-forest",
-        "opponent_name": "Nott'm Forest",
-        "home_away": "H",
-        "date": "2026-12-02"
+        "opponent_slug": "bournemouth",
+        "opponent_name": "AFC Bournemouth",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "manchester-united": {
-        "result": "L",
-        "gf": 1,
-        "ga": 2,
-        "opponent_slug": "newcastle-united",
-        "opponent_name": "Newcastle",
-        "home_away": "A",
-        "date": "2026-12-02"
+        "result": "W",
+        "gf": 3,
+        "ga": 1,
+        "opponent_slug": "coventry-city",
+        "opponent_name": "Coventry City",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "everton": {
         "result": "L",
@@ -289,22 +289,22 @@
         "date": "2026-12-02"
       },
       "crystal-palace": {
-        "result": "L",
-        "gf": 1,
-        "ga": 2,
-        "opponent_slug": "chelsea",
-        "opponent_name": "Chelsea",
+        "result": "D",
+        "gf": 3,
+        "ga": 3,
+        "opponent_slug": "aston-villa",
+        "opponent_name": "Aston Villa",
         "home_away": "A",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       },
       "ipswich-town": {
         "result": "L",
-        "gf": 0,
+        "gf": 1,
         "ga": 2,
-        "opponent_slug": "coventry-city",
-        "opponent_name": "Coventry",
+        "opponent_slug": "leeds-united",
+        "opponent_name": "Leeds United",
         "home_away": "A",
-        "date": "2026-12-01"
+        "date": "2026-12-05"
       },
       "sunderland": {
         "result": "L",
@@ -325,13 +325,13 @@
         "date": "2026-12-02"
       },
       "leeds-united": {
-        "result": "L",
-        "gf": 0,
-        "ga": 2,
-        "opponent_slug": "manchester-city",
-        "opponent_name": "Man City",
-        "home_away": "A",
-        "date": "2026-12-02"
+        "result": "W",
+        "gf": 2,
+        "ga": 1,
+        "opponent_slug": "ipswich-town",
+        "opponent_name": "Ipswich Town",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "brentford": {
         "result": "D",
@@ -361,13 +361,13 @@
         "date": "2026-12-02"
       },
       "aston-villa": {
-        "result": "W",
-        "gf": 2,
-        "ga": 1,
-        "opponent_slug": "everton",
-        "opponent_name": "Everton",
+        "result": "D",
+        "gf": 3,
+        "ga": 3,
+        "opponent_slug": "crystal-palace",
+        "opponent_name": "Crystal Palace",
         "home_away": "H",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       },
       "manchester-city": {
         "result": "W",
@@ -379,13 +379,13 @@
         "date": "2026-12-02"
       },
       "bournemouth": {
-        "result": "D",
+        "result": "L",
         "gf": 0,
-        "ga": 0,
-        "opponent_slug": "brighton-and-hove-albion",
-        "opponent_name": "Brighton",
+        "ga": 2,
+        "opponent_slug": "hull-city",
+        "opponent_name": "Hull City",
         "home_away": "H",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       },
       "newcastle-united": {
         "result": "W",
@@ -397,13 +397,13 @@
         "date": "2026-12-02"
       },
       "liverpool": {
-        "result": "W",
-        "gf": 2,
-        "ga": 1,
-        "opponent_slug": "sunderland",
-        "opponent_name": "Sunderland",
-        "home_away": "H",
-        "date": "2026-12-02"
+        "result": "L",
+        "gf": 0,
+        "ga": 3,
+        "opponent_slug": "chelsea",
+        "opponent_name": "Chelsea",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "fulham": {
         "result": "D",
@@ -416,12 +416,12 @@
       },
       "chelsea": {
         "result": "W",
-        "gf": 2,
-        "ga": 1,
-        "opponent_slug": "crystal-palace",
-        "opponent_name": "Crystal Palace",
+        "gf": 3,
+        "ga": 0,
+        "opponent_slug": "liverpool",
+        "opponent_name": "Liverpool",
         "home_away": "H",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       }
     },
     "form": {
@@ -433,25 +433,25 @@
         "D"
       ],
       "coventry-city": [
-        "W",
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "hull-city": [
-        "D",
         "L",
         "W",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "manchester-united": [
-        "L",
         "D",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "everton": [
         "W",
@@ -465,13 +465,13 @@
         "L",
         "L",
         "L",
-        "L"
+        "D"
       ],
       "ipswich-town": [
-        "D",
         "L",
         "L",
         "D",
+        "L",
         "L"
       ],
       "sunderland": [
@@ -489,11 +489,11 @@
         "D"
       ],
       "leeds-united": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
-        "L"
+        "W"
       ],
       "brentford": [
         "W",
@@ -520,8 +520,8 @@
         "D",
         "D",
         "D",
-        "D",
-        "W"
+        "W",
+        "D"
       ],
       "manchester-city": [
         "L",
@@ -534,8 +534,8 @@
         "W",
         "W",
         "W",
-        "W",
-        "D"
+        "D",
+        "L"
       ],
       "newcastle-united": [
         "L",
@@ -545,11 +545,11 @@
         "W"
       ],
       "liverpool": [
-        "L",
         "W",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "fulham": [
         "D",
@@ -559,10 +559,10 @@
         "D"
       ],
       "chelsea": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
         "W"
       ]
     }
@@ -570,98 +570,98 @@
   "championship": {
     "table": [
       {
-        "slug": "southampton",
-        "played": 18,
-        "won": 10,
+        "slug": "wolverhampton-wanderers",
+        "played": 19,
+        "won": 11,
         "drawn": 5,
         "lost": 3,
-        "gf": 34,
-        "ga": 16,
-        "gd": 18,
-        "points": 35,
+        "gf": 35,
+        "ga": 20,
+        "gd": 15,
+        "points": 38,
         "position": 1
       },
       {
-        "slug": "middlesbrough",
-        "played": 18,
-        "won": 10,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 34,
-        "ga": 22,
-        "gd": 12,
-        "points": 35,
-        "position": 2
-      },
-      {
-        "slug": "wolverhampton-wanderers",
-        "played": 18,
-        "won": 10,
+        "slug": "west-bromwich-albion",
+        "played": 19,
+        "won": 11,
         "drawn": 5,
         "lost": 3,
         "gf": 31,
-        "ga": 19,
-        "gd": 12,
-        "points": 35,
-        "position": 3
-      },
-      {
-        "slug": "west-bromwich-albion",
-        "played": 18,
-        "won": 10,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 29,
         "ga": 18,
-        "gd": 11,
-        "points": 35,
-        "position": 4
+        "gd": 13,
+        "points": 38,
+        "position": 2
       },
       {
         "slug": "stoke-city",
-        "played": 18,
-        "won": 11,
+        "played": 19,
+        "won": 12,
         "drawn": 2,
         "lost": 5,
-        "gf": 27,
+        "gf": 28,
         "ga": 20,
-        "gd": 7,
+        "gd": 8,
+        "points": 38,
+        "position": 3
+      },
+      {
+        "slug": "middlesbrough",
+        "played": 19,
+        "won": 10,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 35,
+        "ga": 23,
+        "gd": 12,
+        "points": 36,
+        "position": 4
+      },
+      {
+        "slug": "southampton",
+        "played": 19,
+        "won": 10,
+        "drawn": 5,
+        "lost": 4,
+        "gf": 35,
+        "ga": 20,
+        "gd": 15,
         "points": 35,
         "position": 5
       },
       {
-        "slug": "birmingham-city",
-        "played": 18,
-        "won": 9,
-        "drawn": 5,
-        "lost": 4,
+        "slug": "swansea-city",
+        "played": 19,
+        "won": 10,
+        "drawn": 3,
+        "lost": 6,
         "gf": 32,
-        "ga": 19,
-        "gd": 13,
-        "points": 32,
+        "ga": 24,
+        "gd": 8,
+        "points": 33,
         "position": 6
       },
       {
-        "slug": "swansea-city",
-        "played": 18,
+        "slug": "birmingham-city",
+        "played": 19,
         "won": 9,
-        "drawn": 3,
-        "lost": 6,
-        "gf": 28,
-        "ga": 22,
-        "gd": 6,
-        "points": 30,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 33,
+        "ga": 21,
+        "gd": 12,
+        "points": 32,
         "position": 7
       },
       {
         "slug": "queens-park-rangers",
-        "played": 18,
+        "played": 19,
         "won": 7,
         "drawn": 8,
-        "lost": 3,
+        "lost": 4,
         "gf": 27,
-        "ga": 20,
-        "gd": 7,
+        "ga": 21,
+        "gd": 6,
         "points": 29,
         "position": 8
       },
@@ -691,133 +691,133 @@
       },
       {
         "slug": "blackburn-rovers",
-        "played": 18,
+        "played": 19,
         "won": 8,
         "drawn": 4,
-        "lost": 6,
-        "gf": 26,
-        "ga": 25,
-        "gd": 1,
+        "lost": 7,
+        "gf": 27,
+        "ga": 28,
+        "gd": -1,
         "points": 28,
         "position": 11
       },
       {
         "slug": "norwich-city",
-        "played": 18,
+        "played": 19,
         "won": 8,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 8,
-        "gf": 36,
-        "ga": 27,
+        "gf": 37,
+        "ga": 28,
         "gd": 9,
-        "points": 26,
+        "points": 27,
         "position": 12
       },
       {
         "slug": "portsmouth",
-        "played": 18,
+        "played": 19,
         "won": 7,
         "drawn": 5,
-        "lost": 6,
+        "lost": 7,
         "gf": 22,
-        "ga": 20,
-        "gd": 2,
+        "ga": 22,
+        "gd": 0,
         "points": 26,
         "position": 13
       },
       {
         "slug": "wrexham",
-        "played": 18,
+        "played": 19,
         "won": 6,
-        "drawn": 7,
+        "drawn": 8,
         "lost": 5,
-        "gf": 21,
-        "ga": 21,
+        "gf": 22,
+        "ga": 22,
         "gd": 0,
-        "points": 25,
+        "points": 26,
         "position": 14
       },
       {
         "slug": "bolton-wanderers",
-        "played": 18,
-        "won": 6,
+        "played": 19,
+        "won": 7,
         "drawn": 3,
         "lost": 9,
-        "gf": 26,
-        "ga": 35,
-        "gd": -9,
-        "points": 21,
+        "gf": 29,
+        "ga": 36,
+        "gd": -7,
+        "points": 24,
         "position": 15
       },
       {
         "slug": "charlton-athletic",
-        "played": 18,
-        "won": 5,
+        "played": 19,
+        "won": 6,
         "drawn": 5,
         "lost": 8,
-        "gf": 18,
-        "ga": 26,
-        "gd": -8,
-        "points": 20,
+        "gf": 20,
+        "ga": 27,
+        "gd": -7,
+        "points": 23,
         "position": 16
       },
       {
-        "slug": "bristol-city",
-        "played": 18,
-        "won": 5,
-        "drawn": 4,
-        "lost": 9,
-        "gf": 17,
-        "ga": 28,
-        "gd": -11,
-        "points": 19,
+        "slug": "millwall",
+        "played": 19,
+        "won": 6,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 26,
+        "ga": 32,
+        "gd": -6,
+        "points": 21,
         "position": 17
       },
       {
-        "slug": "millwall",
-        "played": 18,
+        "slug": "cardiff-city",
+        "played": 19,
         "won": 5,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 24,
-        "ga": 31,
+        "drawn": 6,
+        "lost": 8,
+        "gf": 31,
+        "ga": 38,
         "gd": -7,
-        "points": 18,
+        "points": 21,
         "position": 18
       },
       {
-        "slug": "cardiff-city",
-        "played": 18,
-        "won": 4,
-        "drawn": 6,
-        "lost": 8,
-        "gf": 28,
-        "ga": 36,
-        "gd": -8,
-        "points": 18,
+        "slug": "bristol-city",
+        "played": 19,
+        "won": 5,
+        "drawn": 4,
+        "lost": 10,
+        "gf": 19,
+        "ga": 32,
+        "gd": -13,
+        "points": 19,
         "position": 19
       },
       {
         "slug": "watford",
-        "played": 18,
+        "played": 19,
         "won": 4,
         "drawn": 4,
-        "lost": 10,
-        "gf": 13,
-        "ga": 28,
-        "gd": -15,
+        "lost": 11,
+        "gf": 14,
+        "ga": 30,
+        "gd": -16,
         "points": 16,
         "position": 20
       },
       {
         "slug": "lincoln-city",
-        "played": 18,
+        "played": 19,
         "won": 4,
         "drawn": 4,
-        "lost": 10,
-        "gf": 15,
-        "ga": 31,
-        "gd": -16,
+        "lost": 11,
+        "gf": 17,
+        "ga": 34,
+        "gd": -17,
         "points": 16,
         "position": 21
       },
@@ -847,44 +847,44 @@
       },
       {
         "slug": "derby-county",
-        "played": 18,
+        "played": 19,
         "won": 2,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 11,
-        "gf": 14,
-        "ga": 35,
+        "gf": 15,
+        "ga": 36,
         "gd": -21,
-        "points": 11,
+        "points": 12,
         "position": 24
       }
     ],
     "last_result": {
       "wolverhampton-wanderers": {
-        "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "lincoln-city",
-        "opponent_name": "Lincoln",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "result": "W",
+        "gf": 4,
+        "ga": 1,
+        "opponent_slug": "southampton",
+        "opponent_name": "Southampton",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "blackburn-rovers": {
-        "result": "W",
+        "result": "L",
         "gf": 1,
-        "ga": 0,
-        "opponent_slug": "charlton-athletic",
-        "opponent_name": "Charlton",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "ga": 3,
+        "opponent_slug": "bolton-wanderers",
+        "opponent_name": "Bolton Wanderers",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "bolton-wanderers": {
         "result": "W",
-        "gf": 4,
-        "ga": 2,
-        "opponent_slug": "birmingham-city",
-        "opponent_name": "Birmingham",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "gf": 3,
+        "ga": 1,
+        "opponent_slug": "blackburn-rovers",
+        "opponent_name": "Blackburn Rovers",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "preston-north-end": {
         "result": "D",
@@ -897,111 +897,111 @@
       },
       "bristol-city": {
         "result": "L",
-        "gf": 0,
-        "ga": 1,
-        "opponent_slug": "west-bromwich-albion",
-        "opponent_name": "West Brom",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "gf": 2,
+        "ga": 4,
+        "opponent_slug": "swansea-city",
+        "opponent_name": "Swansea City",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "millwall": {
-        "result": "L",
-        "gf": 0,
+        "result": "W",
+        "gf": 2,
         "ga": 1,
-        "opponent_slug": "burnley",
-        "opponent_name": "Burnley",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "opponent_slug": "watford",
+        "opponent_name": "Watford",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "charlton-athletic": {
-        "result": "L",
-        "gf": 0,
+        "result": "W",
+        "gf": 2,
         "ga": 1,
-        "opponent_slug": "blackburn-rovers",
-        "opponent_name": "Blackburn",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "opponent_slug": "birmingham-city",
+        "opponent_name": "Birmingham City",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "derby-county": {
         "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "watford",
-        "opponent_name": "Watford",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "middlesbrough",
+        "opponent_name": "Middlesbrough",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "middlesbrough": {
-        "result": "L",
-        "gf": 0,
-        "ga": 2,
-        "opponent_slug": "southampton",
-        "opponent_name": "Southampton",
-        "home_away": "A",
-        "date": "2026-11-27"
+        "result": "D",
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "derby-county",
+        "opponent_name": "Derby County",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "lincoln-city": {
-        "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "wolverhampton-wanderers",
-        "opponent_name": "Wolves",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "result": "L",
+        "gf": 2,
+        "ga": 3,
+        "opponent_slug": "cardiff-city",
+        "opponent_name": "Cardiff City",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "norwich-city": {
         "result": "D",
         "gf": 1,
         "ga": 1,
-        "opponent_slug": "preston-north-end",
-        "opponent_name": "Preston",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "opponent_slug": "wrexham",
+        "opponent_name": "Wrexham",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "west-bromwich-albion": {
         "result": "W",
-        "gf": 1,
+        "gf": 2,
         "ga": 0,
-        "opponent_slug": "bristol-city",
-        "opponent_name": "Bristol City",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "opponent_slug": "portsmouth",
+        "opponent_name": "Portsmouth",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "portsmouth": {
         "result": "L",
         "gf": 0,
-        "ga": 1,
-        "opponent_slug": "wrexham",
-        "opponent_name": "Wrexham",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "ga": 2,
+        "opponent_slug": "west-bromwich-albion",
+        "opponent_name": "West Bromwich Albion",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "queens-park-rangers": {
-        "result": "D",
-        "gf": 1,
-        "ga": 1,
-        "opponent_slug": "sheffield-united",
-        "opponent_name": "Sheffield United",
-        "home_away": "H",
-        "date": "2026-11-28"
-      },
-      "stoke-city": {
         "result": "L",
         "gf": 0,
         "ga": 1,
-        "opponent_slug": "west-ham-united",
-        "opponent_name": "West Ham",
+        "opponent_slug": "stoke-city",
+        "opponent_name": "Stoke City",
         "home_away": "A",
-        "date": "2026-11-28"
+        "date": "2026-12-05"
+      },
+      "stoke-city": {
+        "result": "W",
+        "gf": 1,
+        "ga": 0,
+        "opponent_slug": "queens-park-rangers",
+        "opponent_name": "Queens Park Rangers",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "swansea-city": {
         "result": "W",
-        "gf": 3,
-        "ga": 0,
-        "opponent_slug": "cardiff-city",
-        "opponent_name": "Cardiff",
-        "home_away": "H",
-        "date": "2026-11-29"
+        "gf": 4,
+        "ga": 2,
+        "opponent_slug": "bristol-city",
+        "opponent_name": "Bristol City",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "sheffield-united": {
         "result": "D",
@@ -1014,30 +1014,30 @@
       },
       "birmingham-city": {
         "result": "L",
-        "gf": 2,
-        "ga": 4,
-        "opponent_slug": "bolton-wanderers",
-        "opponent_name": "Bolton",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "gf": 1,
+        "ga": 2,
+        "opponent_slug": "charlton-athletic",
+        "opponent_name": "Charlton Athletic",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "watford": {
-        "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "derby-county",
-        "opponent_name": "Derby",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "result": "L",
+        "gf": 1,
+        "ga": 2,
+        "opponent_slug": "millwall",
+        "opponent_name": "Millwall",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "southampton": {
-        "result": "W",
-        "gf": 2,
-        "ga": 0,
-        "opponent_slug": "middlesbrough",
-        "opponent_name": "Middlesbrough",
-        "home_away": "H",
-        "date": "2026-11-27"
+        "result": "L",
+        "gf": 1,
+        "ga": 4,
+        "opponent_slug": "wolverhampton-wanderers",
+        "opponent_name": "Wolverhampton Wanderers",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "burnley": {
         "result": "W",
@@ -1058,44 +1058,44 @@
         "date": "2026-12-04"
       },
       "cardiff-city": {
-        "result": "L",
-        "gf": 0,
-        "ga": 3,
-        "opponent_slug": "swansea-city",
-        "opponent_name": "Swansea",
-        "home_away": "A",
-        "date": "2026-11-29"
+        "result": "W",
+        "gf": 3,
+        "ga": 2,
+        "opponent_slug": "lincoln-city",
+        "opponent_name": "Lincoln City",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "wrexham": {
-        "result": "W",
+        "result": "D",
         "gf": 1,
-        "ga": 0,
-        "opponent_slug": "portsmouth",
-        "opponent_name": "Portsmouth",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "ga": 1,
+        "opponent_slug": "norwich-city",
+        "opponent_name": "Norwich City",
+        "home_away": "A",
+        "date": "2026-12-05"
       }
     },
     "form": {
       "wolverhampton-wanderers": [
-        "W",
         "D",
         "W",
         "W",
-        "D"
-      ],
-      "blackburn-rovers": [
-        "L",
-        "W",
         "D",
-        "W",
         "W"
       ],
-      "bolton-wanderers": [
+      "blackburn-rovers": [
         "W",
+        "D",
+        "W",
+        "W",
+        "L"
+      ],
+      "bolton-wanderers": [
         "L",
         "D",
         "L",
+        "W",
         "W"
       ],
       "preston-north-end": [
@@ -1108,8 +1108,8 @@
       "bristol-city": [
         "L",
         "L",
-        "L",
         "D",
+        "L",
         "L"
       ],
       "millwall": [
@@ -1117,76 +1117,76 @@
         "L",
         "L",
         "L",
-        "L"
+        "W"
       ],
       "charlton-athletic": [
-        "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "derby-county": [
-        "L",
         "W",
         "L",
         "L",
+        "D",
         "D"
       ],
       "middlesbrough": [
-        "L",
         "D",
         "W",
         "W",
-        "L"
+        "L",
+        "D"
       ],
       "lincoln-city": [
         "L",
         "L",
         "L",
-        "L",
-        "D"
+        "D",
+        "L"
       ],
       "norwich-city": [
         "W",
         "W",
-        "W",
+        "D",
         "D",
         "D"
       ],
       "west-bromwich-albion": [
-        "D",
         "W",
         "D",
+        "W",
         "W",
         "W"
       ],
       "portsmouth": [
-        "W",
         "L",
         "D",
         "W",
+        "L",
         "L"
       ],
       "queens-park-rangers": [
-        "D",
         "W",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "stoke-city": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ],
       "swansea-city": [
         "L",
-        "L",
         "D",
         "L",
+        "W",
         "W"
       ],
       "sheffield-united": [
@@ -1198,24 +1198,24 @@
       ],
       "birmingham-city": [
         "W",
-        "W",
         "L",
         "W",
+        "L",
         "L"
       ],
       "watford": [
-        "W",
         "D",
         "L",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "southampton": [
-        "D",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "burnley": [
         "D",
@@ -1232,18 +1232,18 @@
         "D"
       ],
       "cardiff-city": [
-        "D",
         "W",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "wrexham": [
-        "W",
         "D",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     }
   },
@@ -1275,14 +1275,14 @@
       },
       {
         "slug": "oxford-united",
-        "played": 16,
+        "played": 17,
         "won": 9,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 1,
-        "gf": 30,
-        "ga": 17,
+        "gf": 31,
+        "ga": 18,
         "gd": 13,
-        "points": 33,
+        "points": 34,
         "position": 3
       },
       {
@@ -1502,6 +1502,18 @@
         "position": 21
       },
       {
+        "slug": "peterborough-united",
+        "played": 17,
+        "won": 3,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 16,
+        "ga": 28,
+        "gd": -12,
+        "points": 14,
+        "position": 22
+      },
+      {
         "slug": "bromley",
         "played": 17,
         "won": 3,
@@ -1511,18 +1523,6 @@
         "ga": 39,
         "gd": -22,
         "points": 14,
-        "position": 22
-      },
-      {
-        "slug": "peterborough-united",
-        "played": 16,
-        "won": 3,
-        "drawn": 4,
-        "lost": 9,
-        "gf": 15,
-        "ga": 27,
-        "gd": -12,
-        "points": 13,
         "position": 23
       },
       {
@@ -1558,13 +1558,13 @@
         "date": "2026-12-01"
       },
       "oxford-united": {
-        "result": "W",
-        "gf": 2,
+        "result": "D",
+        "gf": 1,
         "ga": 1,
-        "opponent_slug": "sheffield-wednesday",
-        "opponent_name": "Sheffield Weds",
-        "home_away": "H",
-        "date": "2026-12-01"
+        "opponent_slug": "peterborough-united",
+        "opponent_name": "Peterborough United",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "milton-keynes-dons": {
         "result": "D",
@@ -1639,13 +1639,13 @@
         "date": "2026-12-01"
       },
       "peterborough-united": {
-        "result": "L",
+        "result": "D",
         "gf": 1,
-        "ga": 2,
-        "opponent_slug": "leyton-orient",
-        "opponent_name": "Leyton Orient",
-        "home_away": "A",
-        "date": "2026-12-01"
+        "ga": 1,
+        "opponent_slug": "oxford-united",
+        "opponent_name": "Oxford United",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "burton-albion": {
         "result": "D",
@@ -1772,11 +1772,11 @@
         "L"
       ],
       "oxford-united": [
-        "D",
         "W",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ],
       "milton-keynes-dons": [
         "W",
@@ -1835,11 +1835,11 @@
         "D"
       ],
       "peterborough-united": [
-        "D",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "D"
       ],
       "burton-albion": [
         "L",
@@ -1943,13 +1943,13 @@
       },
       {
         "slug": "salford-city",
-        "played": 17,
+        "played": 18,
         "won": 10,
         "drawn": 3,
-        "lost": 4,
-        "gf": 28,
-        "ga": 19,
-        "gd": 9,
+        "lost": 5,
+        "gf": 29,
+        "ga": 21,
+        "gd": 8,
         "points": 33,
         "position": 2
       },
@@ -1978,16 +1978,28 @@
         "position": 4
       },
       {
+        "slug": "tranmere-rovers",
+        "played": 18,
+        "won": 7,
+        "drawn": 7,
+        "lost": 4,
+        "gf": 26,
+        "ga": 21,
+        "gd": 5,
+        "points": 28,
+        "position": 5
+      },
+      {
         "slug": "walsall",
-        "played": 16,
+        "played": 17,
         "won": 6,
         "drawn": 9,
-        "lost": 1,
+        "lost": 2,
         "gf": 26,
-        "ga": 14,
-        "gd": 12,
+        "ga": 16,
+        "gd": 10,
         "points": 27,
-        "position": 5
+        "position": 6
       },
       {
         "slug": "york-city",
@@ -1999,7 +2011,7 @@
         "ga": 24,
         "gd": 6,
         "points": 27,
-        "position": 6
+        "position": 7
       },
       {
         "slug": "crewe-alexandra",
@@ -2011,7 +2023,7 @@
         "ga": 25,
         "gd": 1,
         "points": 27,
-        "position": 7
+        "position": 8
       },
       {
         "slug": "gillingham",
@@ -2023,18 +2035,6 @@
         "ga": 25,
         "gd": 1,
         "points": 27,
-        "position": 8
-      },
-      {
-        "slug": "tranmere-rovers",
-        "played": 17,
-        "won": 6,
-        "drawn": 7,
-        "lost": 4,
-        "gf": 24,
-        "ga": 20,
-        "gd": 4,
-        "points": 25,
         "position": 9
       },
       {
@@ -2182,6 +2182,18 @@
         "position": 21
       },
       {
+        "slug": "crawley-town",
+        "played": 17,
+        "won": 4,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 17,
+        "ga": 25,
+        "gd": -8,
+        "points": 17,
+        "position": 22
+      },
+      {
         "slug": "oldham-athletic",
         "played": 18,
         "won": 4,
@@ -2191,7 +2203,7 @@
         "ga": 27,
         "gd": -10,
         "points": 17,
-        "position": 22
+        "position": 23
       },
       {
         "slug": "rotherham-united",
@@ -2203,18 +2215,6 @@
         "ga": 28,
         "gd": -5,
         "points": 16,
-        "position": 23
-      },
-      {
-        "slug": "crawley-town",
-        "played": 16,
-        "won": 3,
-        "drawn": 5,
-        "lost": 8,
-        "gf": 15,
-        "ga": 25,
-        "gd": -10,
-        "points": 14,
         "position": 24
       }
     ],
@@ -2286,10 +2286,10 @@
         "result": "L",
         "gf": 1,
         "ga": 2,
-        "opponent_slug": "gillingham",
-        "opponent_name": "Gillingham",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "opponent_slug": "tranmere-rovers",
+        "opponent_name": "Tranmere Rovers",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "cheltenham-town": {
         "result": "L",
@@ -2328,13 +2328,13 @@
         "date": "2026-12-01"
       },
       "crawley-town": {
-        "result": "L",
-        "gf": 0,
-        "ga": 3,
-        "opponent_slug": "port-vale",
-        "opponent_name": "Port Vale",
-        "home_away": "H",
-        "date": "2026-12-01"
+        "result": "W",
+        "gf": 2,
+        "ga": 0,
+        "opponent_slug": "walsall",
+        "opponent_name": "Walsall",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "crewe-alexandra": {
         "result": "W",
@@ -2355,13 +2355,13 @@
         "date": "2026-12-01"
       },
       "walsall": {
-        "result": "D",
-        "gf": 2,
+        "result": "L",
+        "gf": 0,
         "ga": 2,
-        "opponent_slug": "newport-county",
-        "opponent_name": "Newport County",
-        "home_away": "A",
-        "date": "2026-12-01"
+        "opponent_slug": "crawley-town",
+        "opponent_name": "Crawley Town",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "grimsby-town": {
         "result": "W",
@@ -2401,12 +2401,12 @@
       },
       "tranmere-rovers": {
         "result": "W",
-        "gf": 3,
+        "gf": 2,
         "ga": 1,
-        "opponent_slug": "bristol-rovers",
-        "opponent_name": "Bristol Rvs",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "opponent_slug": "salford-city",
+        "opponent_name": "Salford City",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "shrewsbury-town": {
         "result": "L",
@@ -2488,9 +2488,9 @@
       ],
       "salford-city": [
         "W",
-        "W",
         "D",
         "D",
+        "L",
         "L"
       ],
       "cheltenham-town": [
@@ -2523,10 +2523,10 @@
       ],
       "crawley-town": [
         "W",
-        "W",
         "D",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "crewe-alexandra": [
         "D",
@@ -2543,11 +2543,11 @@
         "W"
       ],
       "walsall": [
-        "L",
         "W",
         "D",
         "W",
-        "D"
+        "D",
+        "L"
       ],
       "grimsby-town": [
         "W",
@@ -2578,9 +2578,9 @@
         "L"
       ],
       "tranmere-rovers": [
-        "D",
         "W",
         "L",
+        "W",
         "W",
         "W"
       ],
