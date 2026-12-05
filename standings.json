@@ -666,6 +666,30 @@
         "position": 8
       },
       {
+        "slug": "west-ham-united",
+        "played": 19,
+        "won": 7,
+        "drawn": 7,
+        "lost": 5,
+        "gf": 40,
+        "ga": 26,
+        "gd": 14,
+        "points": 28,
+        "position": 9
+      },
+      {
+        "slug": "sheffield-united",
+        "played": 19,
+        "won": 7,
+        "drawn": 7,
+        "lost": 5,
+        "gf": 28,
+        "ga": 22,
+        "gd": 6,
+        "points": 28,
+        "position": 10
+      },
+      {
         "slug": "blackburn-rovers",
         "played": 18,
         "won": 8,
@@ -675,30 +699,6 @@
         "ga": 25,
         "gd": 1,
         "points": 28,
-        "position": 9
-      },
-      {
-        "slug": "west-ham-united",
-        "played": 18,
-        "won": 7,
-        "drawn": 6,
-        "lost": 5,
-        "gf": 39,
-        "ga": 25,
-        "gd": 14,
-        "points": 27,
-        "position": 10
-      },
-      {
-        "slug": "sheffield-united",
-        "played": 18,
-        "won": 7,
-        "drawn": 6,
-        "lost": 5,
-        "gf": 27,
-        "ga": 21,
-        "gd": 6,
-        "points": 27,
         "position": 11
       },
       {
@@ -1007,10 +1007,10 @@
         "result": "D",
         "gf": 1,
         "ga": 1,
-        "opponent_slug": "queens-park-rangers",
-        "opponent_name": "QPR",
-        "home_away": "A",
-        "date": "2026-11-28"
+        "opponent_slug": "west-ham-united",
+        "opponent_name": "West Ham United",
+        "home_away": "H",
+        "date": "2026-12-04"
       },
       "birmingham-city": {
         "result": "L",
@@ -1049,13 +1049,13 @@
         "date": "2026-11-28"
       },
       "west-ham-united": {
-        "result": "W",
+        "result": "D",
         "gf": 1,
-        "ga": 0,
-        "opponent_slug": "stoke-city",
-        "opponent_name": "Stoke",
-        "home_away": "H",
-        "date": "2026-11-28"
+        "ga": 1,
+        "opponent_slug": "sheffield-united",
+        "opponent_name": "Sheffield United",
+        "home_away": "A",
+        "date": "2026-12-04"
       },
       "cardiff-city": {
         "result": "L",
@@ -1190,9 +1190,9 @@
         "W"
       ],
       "sheffield-united": [
-        "W",
         "L",
         "W",
+        "D",
         "D",
         "D"
       ],
@@ -1225,11 +1225,11 @@
         "W"
       ],
       "west-ham-united": [
-        "D",
         "L",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "cardiff-city": [
         "D",
