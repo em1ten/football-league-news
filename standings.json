@@ -15,14 +15,14 @@
       },
       {
         "slug": "manchester-city",
-        "played": 13,
+        "played": 14,
         "won": 8,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 3,
-        "gf": 26,
-        "ga": 16,
+        "gf": 27,
+        "ga": 17,
         "gd": 10,
-        "points": 26,
+        "points": 27,
         "position": 2
       },
       {
@@ -39,14 +39,14 @@
       },
       {
         "slug": "brighton-and-hove-albion",
-        "played": 13,
+        "played": 14,
         "won": 7,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 4,
         "gf": 26,
         "ga": 10,
         "gd": 16,
-        "points": 23,
+        "points": 24,
         "position": 4
       },
       {
@@ -62,6 +62,18 @@
         "position": 5
       },
       {
+        "slug": "brentford",
+        "played": 14,
+        "won": 5,
+        "drawn": 7,
+        "lost": 2,
+        "gf": 26,
+        "ga": 13,
+        "gd": 13,
+        "points": 22,
+        "position": 6
+      },
+      {
         "slug": "chelsea",
         "played": 14,
         "won": 7,
@@ -71,7 +83,7 @@
         "ga": 24,
         "gd": 3,
         "points": 22,
-        "position": 6
+        "position": 7
       },
       {
         "slug": "bournemouth",
@@ -83,18 +95,6 @@
         "ga": 17,
         "gd": 3,
         "points": 22,
-        "position": 7
-      },
-      {
-        "slug": "brentford",
-        "played": 13,
-        "won": 5,
-        "drawn": 6,
-        "lost": 2,
-        "gf": 25,
-        "ga": 12,
-        "gd": 13,
-        "points": 21,
         "position": 8
       },
       {
@@ -171,14 +171,14 @@
       },
       {
         "slug": "nottingham-forest",
-        "played": 13,
+        "played": 14,
         "won": 3,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 6,
         "gf": 13,
         "ga": 18,
         "gd": -5,
-        "points": 13,
+        "points": 14,
         "position": 15
       },
       {
@@ -317,12 +317,12 @@
       },
       "nottingham-forest": {
         "result": "D",
-        "gf": 1,
-        "ga": 1,
-        "opponent_slug": "hull-city",
-        "opponent_name": "Hull",
-        "home_away": "A",
-        "date": "2026-12-02"
+        "gf": 0,
+        "ga": 0,
+        "opponent_slug": "brighton-and-hove-albion",
+        "opponent_name": "Brighton & Hove Albion",
+        "home_away": "H",
+        "date": "2026-12-05"
       },
       "leeds-united": {
         "result": "W",
@@ -337,10 +337,10 @@
         "result": "D",
         "gf": 1,
         "ga": 1,
-        "opponent_slug": "arsenal",
-        "opponent_name": "Arsenal",
+        "opponent_slug": "manchester-city",
+        "opponent_name": "Manchester City",
         "home_away": "H",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       },
       "tottenham-hotspur": {
         "result": "D",
@@ -355,10 +355,10 @@
         "result": "D",
         "gf": 0,
         "ga": 0,
-        "opponent_slug": "bournemouth",
-        "opponent_name": "Bournemouth",
+        "opponent_slug": "nottingham-forest",
+        "opponent_name": "Nottingham Forest",
         "home_away": "A",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       },
       "aston-villa": {
         "result": "D",
@@ -370,13 +370,13 @@
         "date": "2026-12-05"
       },
       "manchester-city": {
-        "result": "W",
-        "gf": 2,
-        "ga": 0,
-        "opponent_slug": "leeds-united",
-        "opponent_name": "Leeds",
-        "home_away": "H",
-        "date": "2026-12-02"
+        "result": "D",
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "brentford",
+        "opponent_name": "Brentford",
+        "home_away": "A",
+        "date": "2026-12-05"
       },
       "bournemouth": {
         "result": "L",
@@ -482,10 +482,10 @@
         "L"
       ],
       "nottingham-forest": [
-        "L",
         "W",
         "L",
         "W",
+        "D",
         "D"
       ],
       "leeds-united": [
@@ -496,10 +496,10 @@
         "W"
       ],
       "brentford": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ],
       "tottenham-hotspur": [
@@ -511,9 +511,9 @@
       ],
       "brighton-and-hove-albion": [
         "W",
-        "W",
         "L",
         "L",
+        "D",
         "D"
       ],
       "aston-villa": [
@@ -525,10 +525,10 @@
       ],
       "manchester-city": [
         "L",
-        "L",
         "D",
         "D",
-        "W"
+        "W",
+        "D"
       ],
       "bournemouth": [
         "W",
