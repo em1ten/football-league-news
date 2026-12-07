@@ -3,14 +3,14 @@
     "table": [
       {
         "slug": "arsenal",
-        "played": 13,
+        "played": 14,
         "won": 9,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 1,
-        "gf": 20,
-        "ga": 10,
+        "gf": 21,
+        "ga": 11,
         "gd": 10,
-        "points": 30,
+        "points": 31,
         "position": 1
       },
       {
@@ -111,14 +111,14 @@
       },
       {
         "slug": "tottenham-hotspur",
-        "played": 13,
+        "played": 14,
         "won": 5,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 4,
-        "gf": 15,
-        "ga": 12,
+        "gf": 16,
+        "ga": 13,
         "gd": 3,
-        "points": 19,
+        "points": 20,
         "position": 10
       },
       {
@@ -247,10 +247,10 @@
         "result": "D",
         "gf": 1,
         "ga": 1,
-        "opponent_slug": "brentford",
-        "opponent_name": "Brentford",
+        "opponent_slug": "tottenham-hotspur",
+        "opponent_name": "Tottenham Hotspur",
         "home_away": "A",
-        "date": "2026-12-02"
+        "date": "2026-12-06"
       },
       "coventry-city": {
         "result": "L",
@@ -346,10 +346,10 @@
         "result": "D",
         "gf": 1,
         "ga": 1,
-        "opponent_slug": "fulham",
-        "opponent_name": "Fulham",
+        "opponent_slug": "arsenal",
+        "opponent_name": "Arsenal",
         "home_away": "H",
-        "date": "2026-12-03"
+        "date": "2026-12-06"
       },
       "brighton-and-hove-albion": {
         "result": "D",
@@ -427,7 +427,7 @@
     "form": {
       "arsenal": [
         "W",
-        "W",
+        "D",
         "D",
         "D",
         "D"
@@ -503,10 +503,10 @@
         "D"
       ],
       "tottenham-hotspur": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ],
       "brighton-and-hove-albion": [
