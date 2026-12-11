@@ -1298,6 +1298,18 @@
         "position": 4
       },
       {
+        "slug": "leicester-city",
+        "played": 18,
+        "won": 8,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 27,
+        "ga": 23,
+        "gd": 4,
+        "points": 29,
+        "position": 5
+      },
+      {
         "slug": "bradford-city",
         "played": 17,
         "won": 7,
@@ -1307,19 +1319,19 @@
         "ga": 13,
         "gd": 5,
         "points": 28,
-        "position": 5
+        "position": 6
       },
       {
         "slug": "sheffield-wednesday",
-        "played": 18,
+        "played": 19,
         "won": 7,
         "drawn": 6,
-        "lost": 5,
+        "lost": 6,
         "gf": 29,
-        "ga": 21,
-        "gd": 8,
+        "ga": 23,
+        "gd": 6,
         "points": 27,
-        "position": 6
+        "position": 7
       },
       {
         "slug": "cambridge-united",
@@ -1331,7 +1343,7 @@
         "ga": 25,
         "gd": 1,
         "points": 27,
-        "position": 7
+        "position": 8
       },
       {
         "slug": "leyton-orient",
@@ -1342,18 +1354,6 @@
         "gf": 27,
         "ga": 17,
         "gd": 10,
-        "points": 26,
-        "position": 8
-      },
-      {
-        "slug": "leicester-city",
-        "played": 17,
-        "won": 7,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 25,
-        "ga": 23,
-        "gd": 2,
         "points": 26,
         "position": 9
       },
@@ -1549,13 +1549,13 @@
         "date": "2026-12-01"
       },
       "leicester-city": {
-        "result": "L",
-        "gf": 0,
-        "ga": 3,
-        "opponent_slug": "cambridge-united",
-        "opponent_name": "Cambridge",
-        "home_away": "A",
-        "date": "2026-12-01"
+        "result": "W",
+        "gf": 2,
+        "ga": 0,
+        "opponent_slug": "sheffield-wednesday",
+        "opponent_name": "Sheffield Wednesday",
+        "home_away": "H",
+        "date": "2026-12-10"
       },
       "oxford-united": {
         "result": "D",
@@ -1712,12 +1712,12 @@
       },
       "sheffield-wednesday": {
         "result": "L",
-        "gf": 1,
+        "gf": 0,
         "ga": 2,
-        "opponent_slug": "oxford-united",
-        "opponent_name": "Oxford",
+        "opponent_slug": "leicester-city",
+        "opponent_name": "Leicester City",
         "home_away": "A",
-        "date": "2026-12-01"
+        "date": "2026-12-10"
       },
       "mansfield-town": {
         "result": "L",
@@ -1765,11 +1765,11 @@
         "D"
       ],
       "leicester-city": [
-        "D",
         "W",
         "D",
         "W",
-        "L"
+        "L",
+        "W"
       ],
       "oxford-united": [
         "W",
@@ -1892,8 +1892,8 @@
       ],
       "sheffield-wednesday": [
         "W",
-        "W",
         "D",
+        "L",
         "L",
         "L"
       ],
