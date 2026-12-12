@@ -654,6 +654,18 @@
         "position": 7
       },
       {
+        "slug": "bolton-wanderers",
+        "played": 21,
+        "won": 9,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 32,
+        "ga": 37,
+        "gd": -5,
+        "points": 30,
+        "position": 8
+      },
+      {
         "slug": "sheffield-united",
         "played": 20,
         "won": 7,
@@ -663,7 +675,7 @@
         "ga": 24,
         "gd": 6,
         "points": 29,
-        "position": 8
+        "position": 9
       },
       {
         "slug": "queens-park-rangers",
@@ -675,19 +687,19 @@
         "ga": 22,
         "gd": 5,
         "points": 29,
-        "position": 9
+        "position": 10
       },
       {
         "slug": "wrexham",
-        "played": 20,
+        "played": 21,
         "won": 7,
         "drawn": 8,
-        "lost": 5,
+        "lost": 6,
         "gf": 24,
-        "ga": 22,
-        "gd": 2,
+        "ga": 23,
+        "gd": 1,
         "points": 29,
-        "position": 10
+        "position": 11
       },
       {
         "slug": "portsmouth",
@@ -699,7 +711,7 @@
         "ga": 22,
         "gd": 1,
         "points": 29,
-        "position": 11
+        "position": 12
       },
       {
         "slug": "blackburn-rovers",
@@ -711,7 +723,7 @@
         "ga": 30,
         "gd": -1,
         "points": 29,
-        "position": 12
+        "position": 13
       },
       {
         "slug": "west-ham-united",
@@ -723,7 +735,7 @@
         "ga": 28,
         "gd": 12,
         "points": 28,
-        "position": 13
+        "position": 14
       },
       {
         "slug": "norwich-city",
@@ -735,18 +747,6 @@
         "ga": 30,
         "gd": 9,
         "points": 28,
-        "position": 14
-      },
-      {
-        "slug": "bolton-wanderers",
-        "played": 20,
-        "won": 8,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 31,
-        "ga": 37,
-        "gd": -6,
-        "points": 27,
         "position": 15
       },
       {
@@ -879,12 +879,12 @@
       },
       "bolton-wanderers": {
         "result": "W",
-        "gf": 2,
-        "ga": 1,
-        "opponent_slug": "swansea-city",
-        "opponent_name": "Swansea",
-        "home_away": "A",
-        "date": "2026-12-08"
+        "gf": 1,
+        "ga": 0,
+        "opponent_slug": "wrexham",
+        "opponent_name": "Wrexham",
+        "home_away": "H",
+        "date": "2026-12-11"
       },
       "preston-north-end": {
         "result": "L",
@@ -1067,13 +1067,13 @@
         "date": "2026-12-08"
       },
       "wrexham": {
-        "result": "W",
-        "gf": 2,
-        "ga": 0,
-        "opponent_slug": "charlton-athletic",
-        "opponent_name": "Charlton",
-        "home_away": "H",
-        "date": "2026-12-08"
+        "result": "L",
+        "gf": 0,
+        "ga": 1,
+        "opponent_slug": "bolton-wanderers",
+        "opponent_name": "Bolton Wanderers",
+        "home_away": "A",
+        "date": "2026-12-11"
       }
     },
     "form": {
@@ -1092,8 +1092,8 @@
         "D"
       ],
       "bolton-wanderers": [
-        "D",
         "L",
+        "W",
         "W",
         "W",
         "W"
@@ -1239,11 +1239,11 @@
         "D"
       ],
       "wrexham": [
-        "W",
         "D",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ]
     }
   },
