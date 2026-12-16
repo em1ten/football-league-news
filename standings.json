@@ -1263,13 +1263,13 @@
       },
       {
         "slug": "oxford-united",
-        "played": 18,
+        "played": 19,
         "won": 10,
         "drawn": 7,
-        "lost": 1,
+        "lost": 2,
         "gf": 34,
-        "ga": 19,
-        "gd": 15,
+        "ga": 20,
+        "gd": 14,
         "points": 37,
         "position": 2
       },
@@ -1335,14 +1335,14 @@
       },
       {
         "slug": "milton-keynes-dons",
-        "played": 18,
+        "played": 19,
         "won": 6,
-        "drawn": 9,
+        "drawn": 10,
         "lost": 3,
-        "gf": 34,
-        "ga": 25,
+        "gf": 35,
+        "ga": 26,
         "gd": 9,
-        "points": 27,
+        "points": 28,
         "position": 8
       },
       {
@@ -1418,6 +1418,18 @@
         "position": 14
       },
       {
+        "slug": "notts-county",
+        "played": 17,
+        "won": 5,
+        "drawn": 7,
+        "lost": 5,
+        "gf": 19,
+        "ga": 17,
+        "gd": 2,
+        "points": 22,
+        "position": 15
+      },
+      {
         "slug": "wigan-athletic",
         "played": 19,
         "won": 6,
@@ -1427,7 +1439,7 @@
         "ga": 27,
         "gd": -7,
         "points": 22,
-        "position": 15
+        "position": 16
       },
       {
         "slug": "burton-albion",
@@ -1439,7 +1451,7 @@
         "ga": 35,
         "gd": -8,
         "points": 21,
-        "position": 16
+        "position": 17
       },
       {
         "slug": "mansfield-town",
@@ -1451,7 +1463,19 @@
         "ga": 23,
         "gd": -2,
         "points": 20,
-        "position": 17
+        "position": 18
+      },
+      {
+        "slug": "doncaster-rovers",
+        "played": 18,
+        "won": 5,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 22,
+        "ga": 29,
+        "gd": -7,
+        "points": 20,
+        "position": 19
       },
       {
         "slug": "afc-wimbledon",
@@ -1463,41 +1487,17 @@
         "ga": 28,
         "gd": -13,
         "points": 20,
-        "position": 18
-      },
-      {
-        "slug": "notts-county",
-        "played": 16,
-        "won": 4,
-        "drawn": 7,
-        "lost": 5,
-        "gf": 15,
-        "ga": 16,
-        "gd": -1,
-        "points": 19,
-        "position": 19
-      },
-      {
-        "slug": "doncaster-rovers",
-        "played": 17,
-        "won": 4,
-        "drawn": 5,
-        "lost": 8,
-        "gf": 21,
-        "ga": 29,
-        "gd": -8,
-        "points": 17,
         "position": 20
       },
       {
         "slug": "peterborough-united",
-        "played": 18,
+        "played": 19,
         "won": 3,
         "drawn": 6,
-        "lost": 9,
-        "gf": 16,
-        "ga": 28,
-        "gd": -12,
+        "lost": 10,
+        "gf": 17,
+        "ga": 32,
+        "gd": -15,
         "points": 15,
         "position": 21
       },
@@ -1527,26 +1527,26 @@
       },
       {
         "slug": "barnsley",
-        "played": 18,
+        "played": 19,
         "won": 2,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 11,
-        "gf": 16,
-        "ga": 33,
+        "gf": 17,
+        "ga": 34,
         "gd": -17,
-        "points": 11,
+        "points": 12,
         "position": 24
       }
     ],
     "last_result": {
       "notts-county": {
         "result": "W",
-        "gf": 1,
-        "ga": 0,
-        "opponent_slug": "plymouth-argyle",
-        "opponent_name": "Plymouth",
-        "home_away": "H",
-        "date": "2026-12-12"
+        "gf": 4,
+        "ga": 1,
+        "opponent_slug": "peterborough-united",
+        "opponent_name": "Peterborough United",
+        "home_away": "A",
+        "date": "2026-12-15"
       },
       "leicester-city": {
         "result": "W",
@@ -1558,22 +1558,22 @@
         "date": "2026-12-10"
       },
       "oxford-united": {
-        "result": "W",
-        "gf": 3,
+        "result": "L",
+        "gf": 0,
         "ga": 1,
-        "opponent_slug": "blackpool",
-        "opponent_name": "Blackpool",
-        "home_away": "H",
-        "date": "2026-12-12"
+        "opponent_slug": "doncaster-rovers",
+        "opponent_name": "Doncaster Rovers",
+        "home_away": "A",
+        "date": "2026-12-15"
       },
       "milton-keynes-dons": {
-        "result": "W",
-        "gf": 4,
+        "result": "D",
+        "gf": 1,
         "ga": 1,
-        "opponent_slug": "cambridge-united",
-        "opponent_name": "Cambridge",
-        "home_away": "H",
-        "date": "2026-12-12"
+        "opponent_slug": "barnsley",
+        "opponent_name": "Barnsley",
+        "home_away": "A",
+        "date": "2026-12-15"
       },
       "reading": {
         "result": "W",
@@ -1595,12 +1595,12 @@
       },
       "barnsley": {
         "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "peterborough-united",
-        "opponent_name": "Peterboro",
-        "home_away": "A",
-        "date": "2026-12-12"
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "milton-keynes-dons",
+        "opponent_name": "Milton Keynes Dons",
+        "home_away": "H",
+        "date": "2026-12-15"
       },
       "bromley": {
         "result": "D",
@@ -1639,13 +1639,13 @@
         "date": "2026-12-12"
       },
       "peterborough-united": {
-        "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "barnsley",
-        "opponent_name": "Barnsley",
+        "result": "L",
+        "gf": 1,
+        "ga": 4,
+        "opponent_slug": "notts-county",
+        "opponent_name": "Notts County",
         "home_away": "H",
-        "date": "2026-12-12"
+        "date": "2026-12-15"
       },
       "burton-albion": {
         "result": "L",
@@ -1729,13 +1729,13 @@
         "date": "2026-12-12"
       },
       "doncaster-rovers": {
-        "result": "D",
+        "result": "W",
         "gf": 1,
-        "ga": 1,
-        "opponent_slug": "bromley",
-        "opponent_name": "Bromley",
+        "ga": 0,
+        "opponent_slug": "oxford-united",
+        "opponent_name": "Oxford United",
         "home_away": "H",
-        "date": "2026-12-12"
+        "date": "2026-12-15"
       },
       "plymouth-argyle": {
         "result": "L",
@@ -1758,10 +1758,10 @@
     },
     "form": {
       "notts-county": [
-        "W",
         "L",
         "D",
         "D",
+        "W",
         "W"
       ],
       "leicester-city": [
@@ -1772,18 +1772,18 @@
         "W"
       ],
       "oxford-united": [
-        "W",
         "D",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
       "milton-keynes-dons": [
+        "D",
+        "D",
+        "D",
         "W",
-        "D",
-        "D",
-        "D",
-        "W"
+        "D"
       ],
       "reading": [
         "L",
@@ -1802,7 +1802,7 @@
       "barnsley": [
         "L",
         "L",
-        "L",
+        "D",
         "D",
         "D"
       ],
@@ -1835,11 +1835,11 @@
         "W"
       ],
       "peterborough-united": [
-        "W",
         "L",
         "L",
         "D",
-        "D"
+        "D",
+        "L"
       ],
       "burton-albion": [
         "L",
@@ -1905,11 +1905,11 @@
         "L"
       ],
       "doncaster-rovers": [
-        "L",
         "D",
         "L",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "plymouth-argyle": [
         "L",
@@ -2003,13 +2003,13 @@
       },
       {
         "slug": "port-vale",
-        "played": 18,
+        "played": 19,
         "won": 8,
         "drawn": 4,
-        "lost": 6,
-        "gf": 25,
-        "ga": 23,
-        "gd": 2,
+        "lost": 7,
+        "gf": 26,
+        "ga": 25,
+        "gd": 1,
         "points": 28,
         "position": 7
       },
@@ -2110,6 +2110,18 @@
         "position": 15
       },
       {
+        "slug": "colchester-united",
+        "played": 19,
+        "won": 5,
+        "drawn": 6,
+        "lost": 8,
+        "gf": 20,
+        "ga": 26,
+        "gd": -6,
+        "points": 21,
+        "position": 16
+      },
+      {
         "slug": "rochdale",
         "played": 19,
         "won": 6,
@@ -2119,7 +2131,7 @@
         "ga": 35,
         "gd": -10,
         "points": 21,
-        "position": 16
+        "position": 17
       },
       {
         "slug": "shrewsbury-town",
@@ -2131,7 +2143,7 @@
         "ga": 37,
         "gd": -13,
         "points": 21,
-        "position": 17
+        "position": 18
       },
       {
         "slug": "oldham-athletic",
@@ -2143,7 +2155,7 @@
         "ga": 28,
         "gd": -8,
         "points": 20,
-        "position": 18
+        "position": 19
       },
       {
         "slug": "bristol-rovers",
@@ -2155,7 +2167,7 @@
         "ga": 30,
         "gd": -9,
         "points": 20,
-        "position": 19
+        "position": 20
       },
       {
         "slug": "northampton-town",
@@ -2167,7 +2179,7 @@
         "ga": 19,
         "gd": -5,
         "points": 19,
-        "position": 20
+        "position": 21
       },
       {
         "slug": "swindon-town",
@@ -2179,18 +2191,6 @@
         "ga": 28,
         "gd": -12,
         "points": 19,
-        "position": 21
-      },
-      {
-        "slug": "colchester-united",
-        "played": 18,
-        "won": 4,
-        "drawn": 6,
-        "lost": 8,
-        "gf": 18,
-        "ga": 25,
-        "gd": -7,
-        "points": 18,
         "position": 22
       },
       {
@@ -2247,13 +2247,13 @@
         "date": "2026-12-12"
       },
       "port-vale": {
-        "result": "W",
-        "gf": 3,
+        "result": "L",
+        "gf": 1,
         "ga": 2,
-        "opponent_slug": "shrewsbury-town",
-        "opponent_name": "Shrewsbury",
+        "opponent_slug": "colchester-united",
+        "opponent_name": "Colchester United",
         "home_away": "A",
-        "date": "2026-12-12"
+        "date": "2026-12-15"
       },
       "accrington-stanley": {
         "result": "W",
@@ -2265,13 +2265,13 @@
         "date": "2026-12-12"
       },
       "colchester-united": {
-        "result": "L",
-        "gf": 0,
+        "result": "W",
+        "gf": 2,
         "ga": 1,
-        "opponent_slug": "salford-city",
-        "opponent_name": "Salford",
-        "home_away": "A",
-        "date": "2026-12-12"
+        "opponent_slug": "port-vale",
+        "opponent_name": "Port Vale",
+        "home_away": "H",
+        "date": "2026-12-15"
       },
       "barnet": {
         "result": "W",
@@ -2459,11 +2459,11 @@
         "W"
       ],
       "port-vale": [
-        "L",
         "D",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "accrington-stanley": [
         "L",
@@ -2473,11 +2473,11 @@
         "W"
       ],
       "colchester-united": [
-        "W",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "barnet": [
         "W",
