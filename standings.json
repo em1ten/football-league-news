@@ -1930,6 +1930,18 @@
   "league-two": {
     "table": [
       {
+        "slug": "salford-city",
+        "played": 20,
+        "won": 11,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 31,
+        "ga": 22,
+        "gd": 9,
+        "points": 37,
+        "position": 1
+      },
+      {
         "slug": "barnet",
         "played": 18,
         "won": 10,
@@ -1938,18 +1950,6 @@
         "gf": 35,
         "ga": 21,
         "gd": 14,
-        "points": 36,
-        "position": 1
-      },
-      {
-        "slug": "salford-city",
-        "played": 19,
-        "won": 11,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 30,
-        "ga": 21,
-        "gd": 9,
         "points": 36,
         "position": 2
       },
@@ -2014,6 +2014,18 @@
         "position": 7
       },
       {
+        "slug": "crewe-alexandra",
+        "played": 20,
+        "won": 6,
+        "drawn": 10,
+        "lost": 4,
+        "gf": 29,
+        "ga": 30,
+        "gd": -1,
+        "points": 28,
+        "position": 8
+      },
+      {
         "slug": "york-city",
         "played": 19,
         "won": 7,
@@ -2023,7 +2035,7 @@
         "ga": 27,
         "gd": 4,
         "points": 27,
-        "position": 8
+        "position": 9
       },
       {
         "slug": "fleetwood-town",
@@ -2035,7 +2047,7 @@
         "ga": 21,
         "gd": 3,
         "points": 27,
-        "position": 9
+        "position": 10
       },
       {
         "slug": "exeter-city",
@@ -2046,18 +2058,6 @@
         "gf": 16,
         "ga": 13,
         "gd": 3,
-        "points": 27,
-        "position": 10
-      },
-      {
-        "slug": "crewe-alexandra",
-        "played": 19,
-        "won": 6,
-        "drawn": 9,
-        "lost": 4,
-        "gf": 28,
-        "ga": 29,
-        "gd": -1,
         "points": 27,
         "position": 11
       },
@@ -2283,13 +2283,13 @@
         "date": "2026-12-12"
       },
       "salford-city": {
-        "result": "W",
+        "result": "D",
         "gf": 1,
-        "ga": 0,
-        "opponent_slug": "colchester-united",
-        "opponent_name": "Colchester",
-        "home_away": "H",
-        "date": "2026-12-12"
+        "ga": 1,
+        "opponent_slug": "crewe-alexandra",
+        "opponent_name": "Crewe Alexandra",
+        "home_away": "A",
+        "date": "2026-12-17"
       },
       "cheltenham-town": {
         "result": "W",
@@ -2337,13 +2337,13 @@
         "date": "2026-12-12"
       },
       "crewe-alexandra": {
-        "result": "L",
-        "gf": 2,
-        "ga": 4,
-        "opponent_slug": "cheltenham-town",
-        "opponent_name": "Cheltenham",
-        "home_away": "A",
-        "date": "2026-12-12"
+        "result": "D",
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "salford-city",
+        "opponent_name": "Salford City",
+        "home_away": "H",
+        "date": "2026-12-17"
       },
       "gillingham": {
         "result": "L",
@@ -2488,10 +2488,10 @@
       ],
       "salford-city": [
         "D",
-        "D",
         "L",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "cheltenham-town": [
         "L",
@@ -2530,10 +2530,10 @@
       ],
       "crewe-alexandra": [
         "D",
-        "D",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ],
       "gillingham": [
         "L",
