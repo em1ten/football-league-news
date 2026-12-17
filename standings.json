@@ -1544,7 +1544,7 @@
         "gf": 4,
         "ga": 1,
         "opponent_slug": "peterborough-united",
-        "opponent_name": "Peterborough United",
+        "opponent_name": "Peterboro",
         "home_away": "A",
         "date": "2026-12-15"
       },
@@ -1562,7 +1562,7 @@
         "gf": 0,
         "ga": 1,
         "opponent_slug": "doncaster-rovers",
-        "opponent_name": "Doncaster Rovers",
+        "opponent_name": "Doncaster",
         "home_away": "A",
         "date": "2026-12-15"
       },
@@ -1733,7 +1733,7 @@
         "gf": 1,
         "ga": 0,
         "opponent_slug": "oxford-united",
-        "opponent_name": "Oxford United",
+        "opponent_name": "Oxford",
         "home_away": "H",
         "date": "2026-12-15"
       },
@@ -2251,7 +2251,7 @@
         "gf": 1,
         "ga": 2,
         "opponent_slug": "colchester-united",
-        "opponent_name": "Colchester United",
+        "opponent_name": "Colchester",
         "home_away": "A",
         "date": "2026-12-15"
       },
