@@ -594,6 +594,18 @@
         "position": 2
       },
       {
+        "slug": "west-bromwich-albion",
+        "played": 22,
+        "won": 12,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 34,
+        "ga": 20,
+        "gd": 14,
+        "points": 42,
+        "position": 3
+      },
+      {
         "slug": "stoke-city",
         "played": 21,
         "won": 13,
@@ -603,18 +615,6 @@
         "ga": 22,
         "gd": 7,
         "points": 41,
-        "position": 3
-      },
-      {
-        "slug": "west-bromwich-albion",
-        "played": 21,
-        "won": 11,
-        "drawn": 6,
-        "lost": 4,
-        "gf": 32,
-        "ga": 20,
-        "gd": 12,
-        "points": 39,
         "position": 4
       },
       {
@@ -655,13 +655,13 @@
       },
       {
         "slug": "sheffield-united",
-        "played": 21,
+        "played": 22,
         "won": 8,
         "drawn": 8,
-        "lost": 5,
+        "lost": 6,
         "gf": 33,
-        "ga": 24,
-        "gd": 9,
+        "ga": 26,
+        "gd": 7,
         "points": 32,
         "position": 8
       },
@@ -959,13 +959,13 @@
         "date": "2026-12-13"
       },
       "west-bromwich-albion": {
-        "result": "L",
-        "gf": 0,
-        "ga": 1,
-        "opponent_slug": "stoke-city",
-        "opponent_name": "Stoke",
-        "home_away": "A",
-        "date": "2026-12-12"
+        "result": "W",
+        "gf": 2,
+        "ga": 0,
+        "opponent_slug": "sheffield-united",
+        "opponent_name": "Sheffield United",
+        "home_away": "H",
+        "date": "2026-12-18"
       },
       "portsmouth": {
         "result": "L",
@@ -1004,13 +1004,13 @@
         "date": "2026-12-12"
       },
       "sheffield-united": {
-        "result": "W",
-        "gf": 3,
-        "ga": 0,
-        "opponent_slug": "burnley",
-        "opponent_name": "Burnley",
-        "home_away": "H",
-        "date": "2026-12-12"
+        "result": "L",
+        "gf": 0,
+        "ga": 2,
+        "opponent_slug": "west-bromwich-albion",
+        "opponent_name": "West Bromwich Albion",
+        "home_away": "A",
+        "date": "2026-12-18"
       },
       "birmingham-city": {
         "result": "W",
@@ -1157,9 +1157,9 @@
       "west-bromwich-albion": [
         "W",
         "W",
-        "W",
         "D",
-        "L"
+        "L",
+        "W"
       ],
       "portsmouth": [
         "W",
@@ -1193,8 +1193,8 @@
         "D",
         "D",
         "D",
-        "D",
-        "W"
+        "W",
+        "L"
       ],
       "birmingham-city": [
         "W",
@@ -1310,6 +1310,18 @@
         "position": 5
       },
       {
+        "slug": "cambridge-united",
+        "played": 19,
+        "won": 8,
+        "drawn": 6,
+        "lost": 5,
+        "gf": 28,
+        "ga": 29,
+        "gd": -1,
+        "points": 30,
+        "position": 6
+      },
+      {
         "slug": "leicester-city",
         "played": 18,
         "won": 8,
@@ -1319,7 +1331,7 @@
         "ga": 23,
         "gd": 4,
         "points": 29,
-        "position": 6
+        "position": 7
       },
       {
         "slug": "reading",
@@ -1331,7 +1343,7 @@
         "ga": 24,
         "gd": 12,
         "points": 28,
-        "position": 7
+        "position": 8
       },
       {
         "slug": "milton-keynes-dons",
@@ -1343,7 +1355,7 @@
         "ga": 26,
         "gd": 9,
         "points": 28,
-        "position": 8
+        "position": 9
       },
       {
         "slug": "sheffield-wednesday",
@@ -1354,18 +1366,6 @@
         "gf": 29,
         "ga": 23,
         "gd": 6,
-        "points": 27,
-        "position": 9
-      },
-      {
-        "slug": "cambridge-united",
-        "played": 18,
-        "won": 7,
-        "drawn": 6,
-        "lost": 5,
-        "gf": 27,
-        "ga": 29,
-        "gd": -2,
         "points": 27,
         "position": 10
       },
@@ -1407,13 +1407,13 @@
       },
       {
         "slug": "stevenage",
-        "played": 17,
+        "played": 18,
         "won": 5,
         "drawn": 7,
-        "lost": 5,
+        "lost": 6,
         "gf": 19,
-        "ga": 15,
-        "gd": 4,
+        "ga": 16,
+        "gd": 3,
         "points": 22,
         "position": 14
       },
@@ -1657,22 +1657,22 @@
         "date": "2026-12-12"
       },
       "stevenage": {
-        "result": "D",
-        "gf": 1,
+        "result": "L",
+        "gf": 0,
         "ga": 1,
-        "opponent_slug": "stockport-county",
-        "opponent_name": "Stockport",
-        "home_away": "H",
-        "date": "2026-12-12"
+        "opponent_slug": "cambridge-united",
+        "opponent_name": "Cambridge United",
+        "home_away": "A",
+        "date": "2026-12-18"
       },
       "cambridge-united": {
-        "result": "L",
+        "result": "W",
         "gf": 1,
-        "ga": 4,
-        "opponent_slug": "milton-keynes-dons",
-        "opponent_name": "Milton Keynes Dons",
-        "home_away": "A",
-        "date": "2026-12-12"
+        "ga": 0,
+        "opponent_slug": "stevenage",
+        "opponent_name": "Stevenage",
+        "home_away": "H",
+        "date": "2026-12-18"
       },
       "wigan-athletic": {
         "result": "W",
@@ -1849,18 +1849,18 @@
         "L"
       ],
       "stevenage": [
-        "W",
         "D",
         "D",
         "L",
-        "D"
+        "D",
+        "L"
       ],
       "cambridge-united": [
         "L",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "L"
+        "W"
       ],
       "wigan-athletic": [
         "W",
