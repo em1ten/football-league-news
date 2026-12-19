@@ -26,6 +26,18 @@
         "position": 2
       },
       {
+        "slug": "liverpool",
+        "played": 16,
+        "won": 8,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 23,
+        "ga": 16,
+        "gd": 7,
+        "points": 29,
+        "position": 3
+      },
+      {
         "slug": "brighton-and-hove-albion",
         "played": 15,
         "won": 8,
@@ -35,7 +47,7 @@
         "ga": 11,
         "gd": 17,
         "points": 27,
-        "position": 3
+        "position": 4
       },
       {
         "slug": "leeds-united",
@@ -47,18 +59,6 @@
         "ga": 12,
         "gd": 10,
         "points": 27,
-        "position": 4
-      },
-      {
-        "slug": "liverpool",
-        "played": 15,
-        "won": 7,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 21,
-        "ga": 15,
-        "gd": 6,
-        "points": 26,
         "position": 5
       },
       {
@@ -135,13 +135,13 @@
       },
       {
         "slug": "tottenham-hotspur",
-        "played": 15,
+        "played": 16,
         "won": 5,
         "drawn": 5,
-        "lost": 5,
-        "gf": 16,
-        "ga": 15,
-        "gd": 1,
+        "lost": 6,
+        "gf": 17,
+        "ga": 17,
+        "gd": 0,
         "points": 20,
         "position": 12
       },
@@ -344,12 +344,12 @@
       },
       "tottenham-hotspur": {
         "result": "L",
-        "gf": 0,
+        "gf": 1,
         "ga": 2,
-        "opponent_slug": "hull-city",
-        "opponent_name": "Hull",
+        "opponent_slug": "liverpool",
+        "opponent_name": "Liverpool",
         "home_away": "A",
-        "date": "2026-12-14"
+        "date": "2026-12-19"
       },
       "brighton-and-hove-albion": {
         "result": "W",
@@ -397,13 +397,13 @@
         "date": "2026-12-19"
       },
       "liverpool": {
-        "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "leeds-united",
-        "opponent_name": "Leeds",
+        "result": "W",
+        "gf": 2,
+        "ga": 1,
+        "opponent_slug": "tottenham-hotspur",
+        "opponent_name": "Tottenham Hotspur",
         "home_away": "H",
-        "date": "2026-12-12"
+        "date": "2026-12-19"
       },
       "fulham": {
         "result": "L",
@@ -504,9 +504,9 @@
       ],
       "tottenham-hotspur": [
         "W",
-        "W",
         "D",
         "D",
+        "L",
         "L"
       ],
       "brighton-and-hove-albion": [
@@ -545,11 +545,11 @@
         "W"
       ],
       "liverpool": [
-        "W",
         "D",
         "W",
         "L",
-        "D"
+        "D",
+        "W"
       ],
       "fulham": [
         "L",
