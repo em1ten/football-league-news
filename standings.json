@@ -3,14 +3,14 @@
     "table": [
       {
         "slug": "arsenal",
-        "played": 15,
-        "won": 10,
+        "played": 16,
+        "won": 11,
         "drawn": 4,
         "lost": 1,
-        "gf": 25,
-        "ga": 12,
-        "gd": 13,
-        "points": 34,
+        "gf": 28,
+        "ga": 14,
+        "gd": 14,
+        "points": 37,
         "position": 1
       },
       {
@@ -231,13 +231,13 @@
       },
       {
         "slug": "manchester-united",
-        "played": 15,
+        "played": 16,
         "won": 2,
         "drawn": 5,
-        "lost": 8,
-        "gf": 19,
-        "ga": 32,
-        "gd": -13,
+        "lost": 9,
+        "gf": 21,
+        "ga": 35,
+        "gd": -14,
         "points": 11,
         "position": 20
       }
@@ -245,12 +245,12 @@
     "last_result": {
       "arsenal": {
         "result": "W",
-        "gf": 4,
-        "ga": 1,
-        "opponent_slug": "bournemouth",
-        "opponent_name": "Bournemouth",
+        "gf": 3,
+        "ga": 2,
+        "opponent_slug": "manchester-united",
+        "opponent_name": "Manchester United",
         "home_away": "H",
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       "coventry-city": {
         "result": "D",
@@ -272,12 +272,12 @@
       },
       "manchester-united": {
         "result": "L",
-        "gf": 1,
-        "ga": 2,
-        "opponent_slug": "crystal-palace",
-        "opponent_name": "Crystal Palace",
+        "gf": 2,
+        "ga": 3,
+        "opponent_slug": "arsenal",
+        "opponent_name": "Arsenal",
         "home_away": "A",
-        "date": "2026-12-13"
+        "date": "2026-12-20"
       },
       "everton": {
         "result": "L",
@@ -429,7 +429,7 @@
         "D",
         "D",
         "D",
-        "D",
+        "W",
         "W"
       ],
       "coventry-city": [
@@ -449,8 +449,8 @@
       "manchester-united": [
         "L",
         "L",
-        "L",
         "W",
+        "L",
         "L"
       ],
       "everton": [
