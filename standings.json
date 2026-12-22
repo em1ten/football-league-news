@@ -1371,14 +1371,14 @@
       },
       {
         "slug": "leyton-orient",
-        "played": 18,
+        "played": 19,
         "won": 8,
-        "drawn": 2,
+        "drawn": 3,
         "lost": 8,
-        "gf": 27,
-        "ga": 19,
+        "gf": 28,
+        "ga": 20,
         "gd": 8,
-        "points": 26,
+        "points": 27,
         "position": 11
       },
       {
@@ -1467,14 +1467,14 @@
       },
       {
         "slug": "mansfield-town",
-        "played": 18,
+        "played": 19,
         "won": 5,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 7,
-        "gf": 23,
-        "ga": 25,
+        "gf": 24,
+        "ga": 26,
         "gd": -2,
-        "points": 21,
+        "points": 22,
         "position": 19
       },
       {
@@ -1702,13 +1702,13 @@
         "date": "2026-12-19"
       },
       "leyton-orient": {
-        "result": "L",
-        "gf": 0,
+        "result": "D",
+        "gf": 1,
         "ga": 1,
-        "opponent_slug": "notts-county",
-        "opponent_name": "Notts County",
-        "home_away": "H",
-        "date": "2026-12-19"
+        "opponent_slug": "mansfield-town",
+        "opponent_name": "Mansfield Town",
+        "home_away": "A",
+        "date": "2026-12-22"
       },
       "sheffield-wednesday": {
         "result": "D",
@@ -1721,12 +1721,12 @@
       },
       "mansfield-town": {
         "result": "D",
-        "gf": 2,
-        "ga": 2,
-        "opponent_slug": "plymouth-argyle",
-        "opponent_name": "Plymouth",
-        "home_away": "A",
-        "date": "2026-12-19"
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "leyton-orient",
+        "opponent_name": "Leyton Orient",
+        "home_away": "H",
+        "date": "2026-12-22"
       },
       "doncaster-rovers": {
         "result": "W",
@@ -1886,9 +1886,9 @@
       "leyton-orient": [
         "W",
         "W",
-        "W",
         "L",
-        "L"
+        "L",
+        "D"
       ],
       "sheffield-wednesday": [
         "D",
@@ -1898,10 +1898,10 @@
         "D"
       ],
       "mansfield-town": [
+        "L",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "L",
         "D"
       ],
       "doncaster-rovers": [
