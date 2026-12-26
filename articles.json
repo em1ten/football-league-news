@@ -1,5 +1,743 @@
 [
   {
+    "title": "Luton 5-0 Bromley",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91eklraGVKUHQxVTN0QXVEZ3J6NTkxZ3dZWnlWeGJlTGhrUzVqYXlsNWUzRnZzclJxaDlnaEFfSzVVcjhSVEJHVXdCZUFoSlR0YnAzSENpMUhuQXdjbjZ3aUhoZmJSZzYzc19XUDBHWm5hNjg?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:33:36+00:00",
+    "clubs": [
+      "bromley",
+      "luton-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Stevenage 0-3 Reading",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LWkdjeW4xcklZRjNIeWhxaVB6NS1kSEFiNmlVMWFteDJVYlhaZUFLaExUYk03b0dfMi1iQm5wWlNqNmJLSzRJS0Y5bVRtd1hBNGgxbmt0NXNLTG5FZnFENTlMbHJ4dDJDak9DbjRkeXUzZFJ0d0hNaA?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:33:35+00:00",
+    "clubs": [
+      "stevenage"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Oldham 5-1 York",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yYUhhampta3NiWkhhb0dnNTkzRG9uQnc3LThtTFQwSkxtSE9WNXRLUnRfVGkwSXdtQjJSN0ZQelYxU3lUbERBZ3JuZ0ZCZmdnUEFtTjVPYm05eFhheHBLVGhiZWJmRm1MMXI4a3BselI?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:32:15+00:00",
+    "clubs": [
+      "oldham-athletic"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Hull fan reveals secret to club's unbeaten league home run",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg17mxz1mo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Hull City fan reveals secret to unbeaten home run",
+    "source": "BBC",
+    "published": "2026-12-26T23:31:29+00:00",
+    "clubs": [
+      "hull-city"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Portsmouth 4-4 Watford: Hornets battle back for a point in eight-goal epic",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVI3REVFTnM2ejU0RjV1anVEckYwbDFhbFdWYkdoWk5OYlc0TzJFcnJFOGd2a3l1bGxUMjdRZzlpOE80ck00TnRrZWcwa3RGSk5xMGc2b2dsVWtyLXpTUzhBSU81THJfenZUeFBkUE5CcVFHOExTNHdzVnZ0WmhZT3A0czJxejJ5ZW84V2k1TElDaE1jaU16UlhXNEQ4WnBwOGxfOGFSUURESDJOQlVZY0k1bk1EQU83cVhoVGJsZw?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:29:31+00:00",
+    "clubs": [
+      "portsmouth",
+      "watford"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Doncaster 2-0 Wigan",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HZTVJNjRYaDQ0QWpGanBtQVpRTjhlaGVac2V4TVoxM2ZIV3ppRVF3cXFZNFp1X2ttcHZyVGdiVGhLMmJ0RUlnNUc2WHlMY0ZPWVIyckw0UWFxRkRXUFROWERpd3hnSERRaVlseldkUkdlNU1RSHc?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:29:29+00:00",
+    "clubs": [
+      "doncaster-rovers",
+      "wigan-athletic"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Oxford 0-2 Plymouth",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wX21fVEVHeVFTcmpmREhCT3pEa3NNa01KcXFRR1pSNkpJY0NiNW9DX3Y2d2prZzRSbHU3TEkyM3Q0TmNmeW9rM3cxNlcwbXc4UVhoRHlBTEZzWkZYejJna2UzYkNjTFRPdkFwRkNfLXVaNGl4bmc?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:29:29+00:00",
+    "clubs": [
+      "plymouth-argyle"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Peterborough 2-1 Wycombe",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BdFNnY3A5Vmk4b0NqYmdPWjBqck9mb2dEa25RNGNGOEhSMEJScVhEWmRicW1iNE1WVjBlVy1ZWGI0ZmtQMzBwc2ZHcW13dkpiQ2l1NkdQUGFTWGEtVUxVcU03UW5zeU9KVnM3VmZVZ2RuR2YtNFg5NjRkR1o?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:21:02+00:00",
+    "clubs": [
+      "peterborough-united",
+      "wycombe-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Charlton 2-1 Southampton: Matty Godden nets twice in Addicks win",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2xxVDk5VjdGbEhlTFlkZnRsREJDUVBzRC1vWUNOenpBSjZYMUNBR1VNLWxkUjZUeUhsaVJ4SzNXSENobDVVc2l3cV9kMjMyUmZObTZpQWlmSER4WWFVc1JXNUM5WEN1RjBDdWNpanR3aDJCa3hpek5GTGlsZnVEY2h5aThjTnpucWpaTFV2TmJSQkY2cW9UY0lhamZSRzl5SFktcGlTSTF6dnJrdHE5Snh3?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:19:10+00:00",
+    "clubs": [
+      "southampton",
+      "charlton-athletic"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Barnet 2-0 Colchester",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3Z1RhdUR4ekJ6NnpIclRXQnhkeFh3OC1rQ2FFY3N6Y0ZLekhob3Q3SUpzQzJUNmFhYU9hZUluYlhENlRYWUh0RlJ2WVpqcjRkYS1MU3NScEJoZ1RjbDViWnlCLTREXzBremtjSy1yTEFlUzlTOVNRbw?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:17:14+00:00",
+    "clubs": [
+      "colchester-united",
+      "barnet"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Leicester 4-1 AFC Wimbledon",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FY0FoRzA0RDNRMWdyaHlhaFN0RS14VGtMcGVIRms3elhaeEw0c05VTW8tSkYwR2tzSXZPX1F5cjNxNU9QUjllNXBYRFphbFY0UmtPb1Mwc1E2ck1oQjdXMjNjSENSMHZnMkNCNERjWE52bzMwdUt4QjNtNA?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:17:11+00:00",
+    "clubs": [
+      "afc-wimbledon",
+      "leicester-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Exeter 0-2 Newport",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBueVFmMmV0UGxodTZJZFY5NjJQUjNwZFJqTklGcXlPYkItYkNuaEFCSC0xX0c2VldvU0pDTEkzYTgtTmJ6Rjl3S2dSZVpEVGtYX2VIZFdzNE9zMkFxZUZIV3FBdVpWTWViN3ZveHFaUm1LLXlJ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T23:17:05+00:00",
+    "clubs": [
+      "exeter-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Match Gallery: Helm heads late winner at Colchester",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWdyM05kZ1dTMjZoWGwzNzhHODdVSGlmbktCREtFOEU4VTltWFNXRWFyb1MtcVc0dnFLSUlYU2RTNmh1cjZpazNYWnYwb1dwN1ZTek1IdGRJMEtsN1NZOC1UN29FYnF5T2R5Y3Z0UU80WHI2ZWtuSHVTTURESWFfVDBKT1RhYl9Bbm1LenRR?oc=5",
+    "excerpt": "",
+    "source": "Fleetwood Town",
+    "published": "2026-12-26T22:56:53+00:00",
+    "clubs": [
+      "colchester-united"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Gomez incident leaves Liverpool fan frustrated and confused",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cj2005vl6n1do?at_medium=RSS&at_campaign=rss",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T22:43:34+00:00",
+    "clubs": [
+      "liverpool"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "We Showed Grit And Determination – Ebanks-Landell",
+    "url": "https://rochdaleafc.co.uk/we-showed-grit-and-determination-ebanks-landell/",
+    "excerpt": "Captain and First Team Coach Ethan Ebanks-Landell praised the lads' fighting spirit in Saturday's win at Rotherham United. The post We Showed Grit And Determination – Ebanks-Landell appeared first on Rochdale AFC .",
+    "source": "Official site",
+    "published": "2026-12-26T22:42:24+00:00",
+    "clubs": [
+      "rochdale"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Match Highlights: Town 1-1 Crewe Alexandra",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hU2EzQ1lCOGY0QTRfaG9mME5sYmdRZTJZQUhPYWRiUEJMcUU4LTZqdGdySEhxWnhwZGI5ajJPYVRibFVrRHgwUEJ2X0hkeG51M2FseEl6UVZkaEdobE9YU1d2b0lUVVdVYlJaa09kcTk5MlludjJFaFBxRzNxelk?oc=5",
+    "excerpt": "",
+    "source": "Fleetwood Town",
+    "published": "2026-12-26T22:41:53+00:00",
+    "clubs": [
+      "crewe-alexandra"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Rotherham 2-3 Rochdale",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90VHh3bVFFNnk1Z1Iwa3N4VXRfUmRaLVFqMW5kaHpyLUVRWTlyRU5ILWFnSTVXZHZ0ay14WXhaZVcxTFlQbnVwQnVyU2tzTkw3Yld3dElaMmYwUkFSU0p0LTNEQW1sdWhwQ1M4bDYwTkpKTjdfZ0NrT2ZyOA?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:41:33+00:00",
+    "clubs": [
+      "rotherham-united",
+      "rochdale"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Tranmere 3-0 Accrington",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jWVRGdkdnVTRsdUNyclZkZnJDM3d2QmRpampSOTNYNVAxNDhhTHRiSnlkTUFwXzNLN1JoX2hDZjJaRTVVdWRuSUVJQUd6dU9QQ2ZkNFBqa1VSNXctWXEzZWZuNVdvTllScXdETGVUM2x1UUstUllnQ2ZPaw?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:37:33+00:00",
+    "clubs": [
+      "accrington-stanley",
+      "tranmere-rovers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Crawley 2-2 Gillingham",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DSzFmaTE0SS1mbEhHSDFoRHpTRkZFVVZpVXd0WjJhTGFPR2hxNlNhV0lHWXo3UVo5elFFQl8ySnliWGJrbDU5VU1VS3IwbWU3UWRfa0ZhV3ZVWWpEQVhnZ3dJQVc3bVNnemRwdXlwM3BJSjdRVnhfSHFzVQ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:37:29+00:00",
+    "clubs": [
+      "gillingham",
+      "crawley-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Gruev howler condemns Leeds to defeat at Villa",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+    "source": "BBC",
+    "published": "2026-12-26T22:37:06+00:00",
+    "clubs": [
+      "leeds-united"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Cardiff 0-1 Millwall: Mathis Servais nets early winner for Lions",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWZVVGU1czhIUWpxek14TzAxOWE5M1FHQ3I2WjRxNG9hUTVJb0NZWlRUMUV1WG9NbmUwNTJEdVhETnZRTWpJbUdIalZ3cGJNbkIzSl9STS1UbkdJRFRtME5pMnRwN3Z6eVpRa09qaTdRR05sSFBDb1ZLazZvaWcyYm9LaWVkUnFsVXFLOF9aQnN1akVoVFpWWjVmQ3l2R2dPanJJc0NKTlM2dzJRTk9BOXl3?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:31:30+00:00",
+    "clubs": [
+      "millwall",
+      "cardiff-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Highlights | Rotherham United 2-3 Dale",
+    "url": "https://rochdaleafc.co.uk/highlights-rotherham-united-2-3-dale/",
+    "excerpt": "Highlights from Dale's 1-0 win over Bristol Rovers in Sky Bet League Two. The post Highlights | Rotherham United 2-3 Dale appeared first on Rochdale AFC .",
+    "source": "Official site",
+    "published": "2026-12-26T22:18:20+00:00",
+    "clubs": [
+      "rochdale"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Fleetwood 1-1 Crewe",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xX3JvVVZYbjNRNG9YakhlTmhaQXBmNTFmaTRUQl9RMHF5S1JoWTVzQlBBdFF2U0dIaDFUSUljckVpdnVXMlFpbDFXamlZSWdhcHRoYlU0ajI1R2FfRVpoT2xRaE13bDJhOXowdUhfSmlaT0NfWHc?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:17:39+00:00",
+    "clubs": [
+      "fleetwood-town",
+      "crewe-alexandra"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Chesterfield 3-0 Northampton",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVM0cXdZSEhCV3JjYi1DMUI1eHVYbkhlTllaRmVUN19JRk1GaDhFUTg0MmlWS3FkUWRBd0IzbFo3Y2lDMXE3b2xTTHpzdUhFR1FJa0dwYnlJVEM0SDJVRGprVUpBYUdHeFRsNjN6TnRtdDVEVWFOeExHaVdOdWd0LVNB?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:15:38+00:00",
+    "clubs": [
+      "chesterfield",
+      "northampton-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Mansfield 1-3 Barnsley",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZVGktOG95Q01xOWZBWE5McWpLemlUNG1CWkxGX0J2WGhJV3g5YzFsOGI3WWdiV1JWc01aSEVxOUZFRVFZMHQzeXk5amtUZzR3SmFaVEhSTlpHTFRxY2JfR1QyRWgwSU1IM05zZWRhYXp5bmpnTTRWR0Fn?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:09:32+00:00",
+    "clubs": [
+      "mansfield-town",
+      "barnsley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Sheff Utd 1-0 Middlesbrough: Ben Brereton Diaz heads Blades to victory",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlBLVm1jWnNlU2tIQTE3b19RSDB3QmNzZTNWU1E2VGItaVZPTDhZUEZyT1JLNnVSb2VSbkNSS2c2YTR1c0k5MC1kNTBjOGlIUzVCcFAtUVJBNUFXT1BzZFRWVzF0bkNEZTlRc2JQVXpkelNuOXZZbEREbFk0RVU1akYyTXdmYTFGeF84dngyQzk1TmxOS19uMzZGMGhhSndKamN5RzNlNkZjY0lQdVZnUkRzQVJoN2lGaWc?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:07:16+00:00",
+    "clubs": [
+      "middlesbrough"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Cheltenham 1-1 Port Vale",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QUm00YXpPNExrcWVhOWpDd0NiWVAzODJLU1lzUk5tZmctNmFILUtEXy1DeWphNVM0emxfdzlCbVRlRDl2WFozTUl0WE13QkdXVjNFNzZNMUNnZVUwSko0R2MwSURXUnpiR0R0X3Nqd0w4Y2prNlNuRW1hTVE?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:05:45+00:00",
+    "clubs": [
+      "cheltenham-town",
+      "port-vale"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Bolton 2-1 Burnley: Clarets error gifts Trotters victory on Boxing Day",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWVSdkZ4V3ZrSHNyLWs0UnBDd2dSSHhNMjJoeU15T1dHbi1idFdOeEJfVkkzc0xPMEYtVVNqS0IyUWtlN0tuVlhzT3lfTEhVb1c1SVpoNjNIQ3lRbEUwZDI2TzNVUDF0TE5mZjREVVlFaXljMmhVRVlXZHA0UlJ2Z0pMbjA0cU1ZRU9hdE1NN29LZ0p3US1Mb043aklzOUpzd3VwdDJSZXdUZ0NHQURmUVJzTWkxdGhlemc?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T22:05:26+00:00",
+    "clubs": [
+      "burnley",
+      "bolton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Exeter City 0-2 Newport County: Exiles seal first away win of season",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkRmZnRGw2UGdhRURJdW5fQWJ3US1aalpCM1RPdzBJeUZZWnI4MGVTaFZEWkxKTEJwd0FDUnRzb3M0T29fTlB2Z211NjNSOVI1Z0M2dVJPbmxTdE5mMUtoVzVpMA?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T22:04:34+00:00",
+    "clubs": [
+      "newport-county",
+      "exeter-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Everton 'desperate' for January signings, says fan",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqn44x9ynjxeo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T22:04:31+00:00",
+    "clubs": [
+      "everton"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "How Newcastle and Man City players rated following their Premier League match.",
+    "source": "BBC",
+    "published": "2026-12-26T22:00:02+00:00",
+    "clubs": [
+      "manchester-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Notts County score on absurd sequence of play",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3BuZ1BEUnRuVXNBNDFSRTFaRDV0YTQ2cTB0eUdJNFVpbktTMVdueGR1UkhCbGlvYUpzU2xGa0tqeVZidUFxUTY2ZnAwc1cydHFBV3p0YTVwZjBRQ2JTVFM1RGxTUzNrLWNmUUtLRmx5RFZBTGtYeGRDcEhJWmI4anNCcDEyUWMwdjBjdk1n?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-26T21:42:24+00:00",
+    "clubs": [
+      "notts-county"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "I was fouled and didn't ask for treatment - Gomez",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqr77vdypyx1o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Liverpool's Joe Gomez expresses his confusion at being told to leave the pitch after play was stopped over an injury concern - resulting in his team being down to 10 players when Hull scored their equalising goal.",
+    "source": "BBC",
+    "published": "2026-12-26T21:33:27+00:00",
+    "clubs": [
+      "liverpool"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Reaction | \"It Had A Bit Of Everything\"",
+    "url": "https://salfordcityfc.co.uk/news/2026/december/26/reaction-peter-cklamovski-grimsby-town-h/",
+    "excerpt": "Fixtures Salford City Vs. Grimsby Town - Sat, Dec 26 2026, 15:00 Salford City boss Peter Cklamovski has been speaking following his side’s Boxing Day draw against Grimsby Town. In an entertaining encounter between two...",
+    "source": "Official site",
+    "published": "2026-12-26T21:30:00+00:00",
+    "clubs": [
+      "salford-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+    "source": "BBC",
+    "published": "2026-12-26T21:16:32+00:00",
+    "clubs": [
+      "liverpool"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Oldham Athletic talking points as Gus Scott-Morriss sparks comeback rout of York City",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemFUT1FLUHRySnZ5T3ViQ3B0WnR6MEtfR3NsQUotZHJrTVFWcC1wN3AzQm9IVFo2SFJ1OE1wR0p2U0xlSDlVdEZUQlc4X055WWFZOThKVUZqeFNtdU5GeG05UC03MC1hTEtsWmJDb2V5c3h2ZVZ3bU9NbkZISkdQb0J3M1FrNm1NUWRVbXBUR3VtNTNXN2lzQnJvZEFBZDFWQTY4TTBscmgtV1VGSWhxc0JwN0JtajUwS3JB?oc=5",
+    "excerpt": "",
+    "source": "VAVEL.com",
+    "published": "2026-12-26T21:13:59+00:00",
+    "clubs": [
+      "oldham-athletic",
+      "york-city"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Bournemouth 'toothless' without Evanilson, says fan",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr2kkxw8qpj5o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T20:55:46+00:00",
+    "clubs": [
+      "bournemouth"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Shrewsbury Town 0-1 Swindon Town",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90WE1VWGM1MnFfb0ZMWU5xVTJNQjZENm1fQjhCRW5nUWhfNVMyaUFyX2JzZmZTcDd2QnIyMUNDQVlGNGZ2Y1ZSaTJ1Q21RMkxRN25wZm52QkpMU1haUkJsOTlxNA?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T20:53:04+00:00",
+    "clubs": [
+      "shrewsbury-town",
+      "swindon-town"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Bradford City 0-2 Stockport County: League One match report",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XOTdVejZHLTQ5bnhQdlgxckcwZTZ6MkFxZEgxZHhlUHBHMnB3TVNQRnpSclBOWldmdm95REtuNGNxRDRsYk9KQmgwbGVIWm1nak1BQllkTjdMNmR4M3RxVVhwOA?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T20:51:28+00:00",
+    "clubs": [
+      "stockport-county",
+      "bradford-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Report: Dons defeated by Leicester resurgence",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSlNpMjdDeUd6ZnM1Zlpwbzhqb004VmFjb1V1SlR5MHhJa1FvUnJUSGE1RGM4UXZfSGxCMWNJUWZhdlRZZGc2dEdfbXZRaWd5by1nVWZUWEwwNi1jOE5MVmtrYlJvNS1MREh5QXR2TF9nMDZvaktEMWhwWVRhWklTYk1jejVuTU5ZQ1Z6blRQel9rN0ktRHhYY0Vxb1hzVTluQV9URTByLXNzQ1g3NVoxS1h4OE9ETndEdWlVWFNZOVhQSUU2NkxqTFFmWk4?oc=5",
+    "excerpt": "",
+    "source": "AFC Wimbledon",
+    "published": "2026-12-26T20:50:19+00:00",
+    "clubs": [
+      "leicester-city"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Cambridge concede DISASTROUS own goal at Notts County after comical air kick",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcE9pNHpHQzdIaUxXYlgtT19Ud0tfOUxEdHBya2FYWE1QazZnM3RYMnZoWlNzRmRXOWJRT1hYUllEcXZCVC1TOFAzRHFidmw4ejd3cjJkZWRrRjU1Ri0tMFBSRk5VQm1pdjh2OFdrX2VfMDNzc01YenJiUjBKYjRtQzFUM0tQaFI0bGdqYkRYMA?oc=5",
+    "excerpt": "",
+    "source": "The Sun",
+    "published": "2026-12-26T20:35:00+00:00",
+    "clubs": [
+      "notts-county",
+      "cambridge-united"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Luton Town talking points as Nahki Wells brace powers League One rout of Bromley",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeUd3c1BOVGVxRDRoSTBBc1RvSHJ1YWRUaEpvNV9CcVd4RGF6M3VfcWlpdmxCWHlTWVJwTzR3Y055X3VUMEkxYWZNT1hGX25MRzg4S0VfemNPMzhRaWhuNWpjVWpJSHhqQTNNZGJtNEtVc25iMm5hZkg1Z013bWd1WlFwTXFzazZRQVdUcVdvMUVCTXV2WFgwRDJNRGtuVWFJZzIyVm9RZVU4UQ?oc=5",
+    "excerpt": "",
+    "source": "VAVEL.com",
+    "published": "2026-12-26T20:33:54+00:00",
+    "clubs": [
+      "luton-town",
+      "bromley"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including Aaron Ramsey's future at Oxford United.",
+    "source": "BBC",
+    "published": "2026-12-26T20:32:11+00:00",
+    "clubs": [
+      "birmingham-city"
+    ],
+    "category": "opinion",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "USMNT Championship Recap (Matchday 23): Luca Bombino maintains strong form at Stoke City",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMS1RR09JUWtqWjI5WGNZYVM4NDNQb01DTnQxR3h4Q1RuTENKSW5wejg2OWM5WkZDQ3dfTlZ5UTZDa3BackF6YWpfb2RiNEtjd0ZQOTdQblBVY1ljdmpqNzJHeXlYVDA1eUdXcTM5c1FLa29kR2tNTUxNN2pPUnVTU3pPd2cwcmJkMzZQcVlieFdTREZYLTBqWHFETVRoZm1NNnhEZFZ6cVVKb1FweVU4akxPZVd3dnNCWFUzZDdvZnF3Qmw2bVFCeHc2QWJ5MlMtYzd4b3I1SWpRLUZzbUM5Rm9XUHVSazRqN292X3p0cHB0c3pvZ0k5M3p2b0hJdw?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2026-12-26T20:23:21+00:00",
+    "clubs": [
+      "stoke-city"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Ramsey responds to Bristol City interest and Oxford United’s current situation",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU3RfUm0tYmhNZk1GdnNhM1ZoNUtjRG1ybzZUTnNSUi01QTl0R1p2bVRRa3dFZUoybEpBT0ZudVItaEFDNTY2clFXbjB2VmhWQnM2c0VMdFgzcmlCMV9ENEQ0T0VXUEdnMFl5b0Jic3dZTzYza0JHb0s5ZHRYM25ZalprUUZuaEg4MDh5NXJhRFBZU2tSWU1fS3BINHY2c3lacWV3dnc1LUlmSWpPeFpNbW5fLXFLRU9zNzc1VFZnWGxGNl9mazR0QlVyZGpjbnA4eXhQb0FWUG5DcGZha19IX3Jn?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2026-12-26T20:23:17+00:00",
+    "clubs": [
+      "oxford-united"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "'Shocker' Ilia Gruev own goal summed up Leeds United, says fan",
+    "source": "BBC",
+    "published": "2026-12-26T20:18:01+00:00",
+    "clubs": [
+      "leeds-united"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Notts County win after bizarre own goal from ‘super football thick’ Cambridge United - The Athletic",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY01OeTMxZjJsODk2SkdXc0J6bnFqanhWc3VRSmw2eXFmVVFRcHFEd2ZZOEFjQk9DR1UzY3N1Z0M5eWhXVWR1U05kektRQU5nYWNtUUE2RE5xb2k5UEhWbC1XZjA1TGRpcjRRcG5GQ2RqRGpiY1hSLXJaX0Nuenp4ai1fUTEzYjVoWDFIeEF3R2p3TWlHQW1jMnZUS0p4TjZCVDcxWFY5a3dNcjFmbEFn?oc=5",
+    "excerpt": "",
+    "source": "The New York Times",
+    "published": "2026-12-26T20:12:07+00:00",
+    "clubs": [
+      "cambridge-united",
+      "notts-county"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Exeter 'embarrassed' by Newport County loss - Taylor",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq2eexlxd11jo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Exeter City manager Matt Taylor says his side will have been \"embarrassed\" by their 2-0 Boxing Day loss to Newport County.",
+    "source": "BBC",
+    "published": "2026-12-26T20:04:23+00:00",
+    "clubs": [
+      "exeter-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Talking Points as Sheffield United beat championship leaders Middlesbrough",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa2tiZHdDeUVKcVdnSEk1MXBoOWJvTG9tWGNYeU03V2hCeGtRbXNxNlpINEV0ajBWdHp6b1BTSXYxa25kMkFCU0pNSkpsMG94UjR2ajFwcnRVUmZBMUtEdVFiYXJLSWw4bzBmU1lhMmtqT2xEcEJsUjlDQ2lQeDRqVVVMbFhBMnphcFdDNW5ZY05lMHdTLXV5RlJJaTh5Zi1KZ2xwRENJUkN6V09takF1UUNUemlIRUVZSl9fRDh3dW8zQWJTcEZRQ2t2cWc0TXV2aldtMkpuZXd3a1UyRlE?oc=5",
+    "excerpt": "",
+    "source": "VAVEL.com",
+    "published": "2026-12-26T20:03:33+00:00",
+    "clubs": [
+      "sheffield-united",
+      "middlesbrough"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Highlights | Salford City 1-1 Grimsby Town",
+    "url": "https://salfordcityfc.co.uk/news/2026/december/26/highlights-salford-city-1-1-grimsby-town/",
+    "excerpt": "Fixtures Salford City Vs. Grimsby Town - Sat, Dec 26 2026, 15:00 It was honours even on Boxing Day as Salford City and Grimsby Town played out a 1-1 draw at AIG Stadium. Macaulay Langstaff netted Salford's equaliser...",
+    "source": "Official site",
+    "published": "2026-12-26T20:00:00+00:00",
+    "clubs": [
+      "salford-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Jack Moylan: Cardiff City forward's rise from Irish League to Championship star",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVW1EMVc3OXp0S2plTzlYUUJCa0ZBdGJZM1dwUVNITUhpLUJjTWNUWndUSU9MR1dEOTRFaEx4WDB4YTZrWWQ1a1phWHNXZ3ZMbjkxU00xcExidW53ZXdFQ2RmenFSYUlfeHZDXzVSUFBseUJZQVNWSTFxaGFpUTlYSXdVZEZDem1NYjNJU2tvdElCWW80djA4ZVk1TzdKQjZlOHJyZFh0T2I5TF9PNlpJNF9lSnd4NmhKX3RJUzZ1Sk9KeDRN?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T19:45:32+00:00",
+    "clubs": [
+      "cardiff-city"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Watch: ‘Most ridiculous’ own goal falls for Notts County",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ19FbDU3VThBTVA1MGxKMzIxbFNwT1Mxb044WEZuVHl6U2dFNGgxZzRmUldVRFptOGpaUDh6OGctRjVXdXVfSVROWlFwMzRwbGtsV29rWHRYQklYX0xQcHRYMElxSjMyaFc0SFctZDFuZ1BEa0piQm1PaG5rZEMxQTZjUHFKb0RwMi1Hb2RCVUtVbEttQkhTaURCNWUwXzA3MGlkWg?oc=5",
     "excerpt": "",
@@ -57,23 +795,8 @@
     "scope": "club"
   },
   {
-    "title": "Cardiff 0-1 Millwall: Mathis Servais nets early winner for Lions",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWZVVGU1czhIUWpxek14TzAxOWE5M1FHQ3I2WjRxNG9hUTVJb0NZWlRUMUV1WG9NbmUwNTJEdVhETnZRTWpJbUdIalZ3cGJNbkIzSl9STS1UbkdJRFRtME5pMnRwN3Z6eVpRa09qaTdRR05sSFBDb1ZLazZvaWcyYm9LaWVkUnFsVXFLOF9aQnN1akVoVFpWWjVmQ3l2R2dPanJJc0NKTlM2dzJRTk9BOXl3?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T19:31:29+00:00",
-    "clubs": [
-      "millwall",
-      "cardiff-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Rotherham United apologise after music played during medical emergency",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wZmFMaldTR0ZueVotZVdTOUVEdkpQR2VENFlhcnhwaG9RbXhYM05kTlRZakc0YjVzV2hHX242N0Z2ODVRaVhzTjI4VEVOVjJISk5GOThJeEl2X2doVlhjUnpwRC12bEMxODNv?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RcTlsV3JaX0JKbndmYm8zSlBXNHVYN0RPbGhkbS13cVhrMy1yV1VISFMxS21idHF2WEdvRWZXZEtpdGRERUY2a0I4RGx6MGxKRk9OWW96d0o1c05tRnB4OXJpN1hQYUI5?oc=5",
     "excerpt": "",
     "source": "BBC",
     "published": "2026-12-26T19:27:08+00:00",
@@ -97,21 +820,6 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Rotherham 2-3 Rochdale",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90VHh3bVFFNnk1Z1Iwa3N4VXRfUmRaLVFqMW5kaHpyLUVRWTlyRU5ILWFnSTVXZHZ0ay14WXhaZVcxTFlQbnVwQnVyU2tzTkw3Yld3dElaMmYwUkFSU0p0LTNEQW1sdWhwQ1M4bDYwTkpKTjdfZ0NrT2ZyOA?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T19:24:47+00:00",
-    "clubs": [
-      "rotherham-united",
-      "rochdale"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -145,6 +853,21 @@
     "scope": "club"
   },
   {
+    "title": "Barnet 2-0 Colchester United | League Two highlights",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVdpeDhCblhnaGVIUm1TU04yYzRMNXJNc2c1d2NzR3Z6QllWV2JMbUFoMXVZOFpxV01ISmJiVndmcTExNFUwMUdUVXF0NHBxcGFQVDRyMS1qUkpHb2w5cVprcEV6RkJnbVAtTnNWNDl3eURJaEgtRDlpSS00THlaMEZWWmNxUHM1RlRKMjRFLXdMNFcxZkFxOHdZanFRaXRNUmc?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T19:22:45+00:00",
+    "clubs": [
+      "colchester-united",
+      "barnet"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
     "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
     "excerpt": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
@@ -156,21 +879,6 @@
     "category": "news",
     "tier": "trusted",
     "division": "premier-league",
-    "scope": "club"
-  },
-  {
-    "title": "Fleetwood 1-1 Crewe",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xX3JvVVZYbjNRNG9YakhlTmhaQXBmNTFmaTRUQl9RMHF5S1JoWTVzQlBBdFF2U0dIaDFUSUljckVpdnVXMlFpbDFXamlZSWdhcHRoYlU0ajI1R2FfRVpoT2xRaE13bDJhOXowdUhfSmlaT0NfWHc?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T19:17:39+00:00",
-    "clubs": [
-      "fleetwood-town",
-      "crewe-alexandra"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -189,6 +897,20 @@
     "scope": "club"
   },
   {
+    "title": "Rovers defeated by Walsall",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qOXNmZWV0VWtRM1N0a0hIS05LM1lpX2hzYi1lVDZhWkxGZ2NNRi1MX3VobERXMm9RUkhoRVNOUllUdUctRTc4eWQ2Yjh3dHVaQUJNUUswS2JZSnN4Rk5KSmlFcVgwLWJZMW1yRw?oc=5",
+    "excerpt": "",
+    "source": "Bristol Rovers",
+    "published": "2026-12-26T19:11:09+00:00",
+    "clubs": [
+      "walsall"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "The Boys Put In Effort – Henderson",
     "url": "https://rochdaleafc.co.uk/the-boys-put-in-effort-henderson/",
     "excerpt": "Ian Henderson commended the lads' effort levels following a 3-2 victory at Rotherham United on Boxing Day. The post The Boys Put In Effort – Henderson appeared first on Rochdale AFC .",
@@ -199,6 +921,21 @@
     ],
     "category": "match",
     "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Rotherham United 2-3 Rochdale | League Two highlights",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTNzeDlxcm1VY2FNYWtmSGZVb0cteTFKVFRFYTJkb2JRVGhjRnF5eHFFRnpudFdZbHp3b3J0VjRnRW5hcDVtNGNHd3JVM3lfWHViTG8ycnMybDgydkM0UndSU0VuWmttamZMZ1dRZXdJenVweThFUnpGUGRPcVgtWDBubFVKUm1BNG1SOGQ0YTV0dkFreUNZYXZtX29yd3JqdElR?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T19:10:45+00:00",
+    "clubs": [
+      "rotherham-united",
+      "rochdale"
+    ],
+    "category": "match",
+    "tier": "normal",
     "division": "league-two",
     "scope": "club"
   },
@@ -246,32 +983,18 @@
     "scope": "club"
   },
   {
-    "title": "Sheff Utd 1-0 Middlesbrough: Ben Brereton Diaz heads Blades to victory",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlBLVm1jWnNlU2tIQTE3b19RSDB3QmNzZTNWU1E2VGItaVZPTDhZUEZyT1JLNnVSb2VSbkNSS2c2YTR1c0k5MC1kNTBjOGlIUzVCcFAtUVJBNUFXT1BzZFRWVzF0bkNEZTlRc2JQVXpkelNuOXZZbEREbFk0RVU1akYyTXdmYTFGeF84dngyQzk1TmxOS19uMzZGMGhhSndKamN5RzNlNkZjY0lQdVZnUkRzQVJoN2lGaWc?oc=5",
+    "title": "Bristol Rovers player ratings vs Walsall as the Gas suffer third straight defeat under Ian Evatt",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUZhaHZqMXNpS1lYYlU1V1FVSF9jeW83QnVPdlpyY0lKN1NtaHd1ZGtlMU9KT0o0UEpUaHZFYWJNM1dJVF9xZU9UMzdWMGc4MS02QjJfMVoyUWN0ODNveGlmdWFTVktoblBwZE0zcWozek95RERYb2VrTkRJcjVrMGZwUGRDMXlWOVhUbVNHOVZRb3hUd1FCSkZFQV80bXExVWc?oc=5",
     "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T19:07:16+00:00",
+    "source": "Bristol Live",
+    "published": "2026-12-26T19:07:00+00:00",
     "clubs": [
-      "middlesbrough"
+      "bristol-rovers",
+      "walsall"
     ],
     "category": "match",
     "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Bolton 2-1 Burnley: Clarets error gifts Trotters victory on Boxing Day",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWVSdkZ4V3ZrSHNyLWs0UnBDd2dSSHhNMjJoeU15T1dHbi1idFdOeEJfVkkzc0xPMEYtVVNqS0IyUWtlN0tuVlhzT3lfTEhVb1c1SVpoNjNIQ3lRbEUwZDI2TzNVUDF0TE5mZjREVVlFaXljMmhVRVlXZHA0UlJ2Z0pMbjA0cU1ZRU9hdE1NN29LZ0p3US1Mb043aklzOUpzd3VwdDJSZXdUZ0NHQURmUVJzTWkxdGhlemc?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T19:05:26+00:00",
-    "clubs": [
-      "burnley",
-      "bolton-wanderers"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -289,33 +1012,17 @@
     "scope": "club"
   },
   {
-    "title": "Exeter City 0-2 Newport County: Exiles seal first away win of season",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkRmZnRGw2UGdhRURJdW5fQWJ3US1aalpCM1RPdzBJeUZZWnI4MGVTaFZEWkxKTEJwd0FDUnRzb3M0T29fTlB2Z211NjNSOVI1Z0M2dVJPbmxTdE5mMUtoVzVpMA?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-26T19:03:51+00:00",
-    "clubs": [
-      "newport-county",
-      "exeter-city"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Luton 5-0 Bromley",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91eklraGVKUHQxVTN0QXVEZ3J6NTkxZ3dZWnlWeGJlTGhrUzVqYXlsNWUzRnZzclJxaDlnaEFfSzVVcjhSVEJHVXdCZUFoSlR0YnAzSENpMUhuQXdjbjZ3aUhoZmJSZzYzc19XUDBHWm5hNjg?oc=5",
+    "title": "Blackburn 0-2 Birmingham: Carlos Vicente and Demarai Gray net in Blues win",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWURyOWdZLXczWG13QzZLQVBUOGpqdzZLN3dNMFRaV2xONzJ5TVJzODFIeDltdmpBWFJva2xwNzdxMGVYWlpIMFFPaF8wQjVPVElySGxWNGh5SHdUVWlUaTMtWndfZ2hnTFNtZFdUT3pPbk9Geml2dkhrTWk0UGVaY0F5MXJ4bnNZWFdDNUpJS3Y1TXNrdXVWbkZfTWhCdkVtZGN1XzZJSVRJQkZqemk2MWRRUGJBZTVoX3JjUTJYSQ?oc=5",
     "excerpt": "",
     "source": "Google News",
-    "published": "2026-12-26T19:03:33+00:00",
+    "published": "2026-12-26T19:02:09+00:00",
     "clubs": [
-      "bromley",
-      "luton-town"
+      "blackburn-rovers"
     ],
     "category": "match",
     "tier": "normal",
-    "division": "league-one",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -333,64 +1040,6 @@
     "scope": "club"
   },
   {
-    "title": "Oldham 5-1 York",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yYUhhampta3NiWkhhb0dnNTkzRG9uQnc3LThtTFQwSkxtSE9WNXRLUnRfVGkwSXdtQjJSN0ZQelYxU3lUbERBZ3JuZ0ZCZmdnUEFtTjVPYm05eFhheHBLVGhiZWJmRm1MMXI4a3BselI?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T19:01:29+00:00",
-    "clubs": [
-      "oldham-athletic"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Portsmouth 4-4 Watford: Hornets battle back for a point in eight-goal epic",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVI3REVFTnM2ejU0RjV1anVEckYwbDFhbFdWYkdoWk5OYlc0TzJFcnJFOGd2a3l1bGxUMjdRZzlpOE80ck00TnRrZWcwa3RGSk5xMGc2b2dsVWtyLXpTUzhBSU81THJfenZUeFBkUE5CcVFHOExTNHdzVnZ0WmhZT3A0czJxejJ5ZW84V2k1TElDaE1jaU16UlhXNEQ4WnBwOGxfOGFSUURESDJOQlVZY0k1bk1EQU83cVhoVGJsZw?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:59:31+00:00",
-    "clubs": [
-      "portsmouth",
-      "watford"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Doncaster 2-0 Wigan",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HZTVJNjRYaDQ0QWpGanBtQVpRTjhlaGVac2V4TVoxM2ZIV3ppRVF3cXFZNFp1X2ttcHZyVGdiVGhLMmJ0RUlnNUc2WHlMY0ZPWVIyckw0UWFxRkRXUFROWERpd3hnSERRaVlseldkUkdlNU1RSHc?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:59:29+00:00",
-    "clubs": [
-      "doncaster-rovers",
-      "wigan-athletic"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Oxford 0-2 Plymouth",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wX21fVEVHeVFTcmpmREhCT3pEa3NNa01KcXFRR1pSNkpJY0NiNW9DX3Y2d2prZzRSbHU3TEkyM3Q0TmNmeW9rM3cxNlcwbXc4UVhoRHlBTEZzWkZYejJna2UzYkNjTFRPdkFwRkNfLXVaNGl4bmc?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:59:29+00:00",
-    "clubs": [
-      "plymouth-argyle"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
     "title": "Boxing Day in pictures",
     "url": "https://qprfc.co.uk/news/2026/december/26/boxing-day-pictures/",
     "excerpt": "LATE drama at both ends saw QPR share the spoils with Bristol City on Boxing Day. Isak Alemayehu's 87th-minute opener broke the deadlock but Sam Greenwood's stoppage-time leveller denied Rangers at the death...",
@@ -401,20 +1050,6 @@
     ],
     "category": "news",
     "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Blackburn 0-2 Birmingham: Carlos Vicente and Demarai Gray net in Blues win",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWURyOWdZLXczWG13QzZLQVBUOGpqdzZLN3dNMFRaV2xONzJ5TVJzODFIeDltdmpBWFJva2xwNzdxMGVYWlpIMFFPaF8wQjVPVElySGxWNGh5SHdUVWlUaTMtWndfZ2hnTFNtZFdUT3pPbk9Geml2dkhrTWk0UGVaY0F5MXJ4bnNZWFdDNUpJS3Y1TXNrdXVWbkZfTWhCdkVtZGN1XzZJSVRJQkZqemk2MWRRUGJBZTVoX3JjUTJYSQ?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:56:15+00:00",
-    "clubs": [
-      "blackburn-rovers"
-    ],
-    "category": "match",
-    "tier": "normal",
     "division": "championship",
     "scope": "club"
   },
@@ -444,21 +1079,6 @@
     "category": "transfer",
     "tier": "trusted",
     "division": "premier-league",
-    "scope": "club"
-  },
-  {
-    "title": "Crawley 2-2 Gillingham",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DSzFmaTE0SS1mbEhHSDFoRHpTRkZFVVZpVXd0WjJhTGFPR2hxNlNhV0lHWXo3UVo5elFFQl8ySnliWGJrbDU5VU1VS3IwbWU3UWRfa0ZhV3ZVWWpEQVhnZ3dJQVc3bVNnemRwdXlwM3BJSjdRVnhfSHFzVQ?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:54:07+00:00",
-    "clubs": [
-      "gillingham",
-      "crawley-town"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -506,36 +1126,6 @@
     "scope": "club"
   },
   {
-    "title": "Peterborough 2-1 Wycombe",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BdFNnY3A5Vmk4b0NqYmdPWjBqck9mb2dEa25RNGNGOEhSMEJScVhEWmRicW1iNE1WVjBlVy1ZWGI0ZmtQMzBwc2ZHcW13dkpiQ2l1NkdQUGFTWGEtVUxVcU03UW5zeU9KVnM3VmZVZ2RuR2YtNFg5NjRkR1o?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:51:00+00:00",
-    "clubs": [
-      "peterborough-united",
-      "wycombe-wanderers"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Charlton 2-1 Southampton: Matty Godden nets twice in Addicks win",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2xxVDk5VjdGbEhlTFlkZnRsREJDUVBzRC1vWUNOenpBSjZYMUNBR1VNLWxkUjZUeUhsaVJ4SzNXSENobDVVc2l3cV9kMjMyUmZObTZpQWlmSER4WWFVc1JXNUM5WEN1RjBDdWNpanR3aDJCa3hpek5GTGlsZnVEY2h5aThjTnpucWpaTFV2TmJSQkY2cW9UY0lhamZSRzl5SFktcGlTSTF6dnJrdHE5Snh3?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:49:10+00:00",
-    "clubs": [
-      "southampton",
-      "charlton-athletic"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Jones on magnificent' win for Charlton",
     "url": "https://www.bbc.co.uk/sport/football/articles/cqevvgmzkx4go?at_medium=RSS&at_campaign=rss",
     "excerpt": "Charlton Athletic head coach Nathan Jones gives his reaction after beating his former side Southampton.",
@@ -561,20 +1151,6 @@
     "category": "match",
     "tier": "trusted",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Exeter 0-2 Newport",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBueVFmMmV0UGxodTZJZFY5NjJQUjNwZFJqTklGcXlPYkItYkNuaEFCSC0xX0c2VldvU0pDTEkzYTgtTmJ6Rjl3S2dSZVpEVGtYX2VIZFdzNE9zMkFxZUZIV3FBdVpWTWViN3ZveHFaUm1LLXlJ?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:47:04+00:00",
-    "clubs": [
-      "exeter-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -634,6 +1210,21 @@
     "scope": "club"
   },
   {
+    "title": "The two winners and two losers as Leicester City survive AFC Wimbledon scare",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMUZPbFFvX2gySkxzZzZncUhieFh5TWtPUkhCVFZYSGhKSjUzSG5qWkJYei0yUDBxQVl1MXA1bGhxVW4tcG5oUEx6S1NwRG41d2VCb3pERXRMdVQ2Si0wTk00RHNVUWNuZ1pfNWJSU3NkbzV5Z3c5SG03QUlVT2RUdmpuVG5zeWgyRFdzdG9hcEFNWUpqRE4wam5mVlE0MFhpZjNXWlB2LUtNVE4tNkhXN0pXdzdhMHhuM3UwbS1yR0t6dUROXzlrZWJwWmFjOUhVem5fT0tkZFJCcGwyTEwtVE1oR0Y3YU42eFVBNEVxTQ?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2026-12-26T18:43:23+00:00",
+    "clubs": [
+      "leicester-city",
+      "afc-wimbledon"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Gary Caldwell | Doncaster Rovers (A) Reaction",
     "url": "https://wiganathletic.com/news/2026/december/26/Gary-Caldwell---Doncaster-Rovers--A--Reaction-/",
     "excerpt": "Gary Caldwell reacts following Latics’ 2-0 away at Doncaster Rovers in Sky Bet League One Gary Caldwell | Doncaster Rovers (A) reaction Latics’ eight-game unbeaten run comes to an end in South Yorkshire Caldwell...",
@@ -641,6 +1232,21 @@
     "published": "2026-12-26T18:43:18+00:00",
     "clubs": [
       "wigan-athletic"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "MK Dons 3-1 Leyton Orient: League One match report",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CQ0FzdEszY1l4bWh1cDQwQ1ktZE1KSUdIQzBFVkhYdk1PanR2d3ZoRzJ6R0ptSHpOOEY4NUJ3Z3FrWFlWdGFXX0RoVnhNb1E0QlRlRVNKZmdZYmxMTFd1MXZ1bw?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T18:41:30+00:00",
+    "clubs": [
+      "leyton-orient",
+      "milton-keynes-dons"
     ],
     "category": "match",
     "tier": "trusted",
@@ -748,6 +1354,20 @@
     "scope": "club"
   },
   {
+    "title": "'Game of two halves' - Ian Evatt on Bristol Rovers' fourth straight defeat as gap to bottom two shrinks",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOERvbDlUeFdJY2ZnOC13RXRVaVQtX1pNb3lIZkhfSFNrRTl1c1BQeGdSZmxldTYzYXkwZVFnTmNCb29GVGs5TVRycGhxTWh6T1VkYm5sVlNDSUlCZEw0Y1Mxd3EyR0p3Qm9hcnlCamhMQzBOdE9idkpuNVAtdHpLZEh0SUpJZGFYYmFLR2wtWmRlakZyY2F0Yg?oc=5",
+    "excerpt": "",
+    "source": "Bristol Live",
+    "published": "2026-12-26T18:27:41+00:00",
+    "clubs": [
+      "bristol-rovers"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "Dion doesn't miss a trick...",
     "url": "https://www.bbc.co.uk/sport/football/videos/cme332q4xvv8o?at_medium=RSS&at_campaign=rss",
     "excerpt": "Dion Dublin feels Dominic Solanke needs to focus on \"not complicating his finishing\" in order to feel more relaxed in front of goal if he hopes to end his goal drought for Tottenham.",
@@ -790,6 +1410,21 @@
     "scope": "club"
   },
   {
+    "title": "Notts County 2-0 Cambridge United: League One match report",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsN1ZDbGtHWU9KV1pKZFRWeFRIWWR3aHZLMkcxdTlwNW9OYUgtNlFDTDhoS2xkQ3FFdGEwQzM4TEN3SHJ2NXpTTEpyUG5JUjJFMjh6SHQ2MF8wNmVwVnBBUFFlQQ?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T18:26:22+00:00",
+    "clubs": [
+      "cambridge-united",
+      "notts-county"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Morrison reacts to goalless draw at Lincoln City",
     "url": "https://www.bbc.co.uk/sport/football/articles/cmrrrwvwxdk1o?at_medium=RSS&at_campaign=rss",
     "excerpt": "West Bromwich Albion head coach James Morrison reacts to his side's 0-0 draw with Lincoln City.",
@@ -801,6 +1436,21 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Burton Albion 1-1 Sheffield Wednesday: League One match report",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5scXpTcU1PLUxqMjByNEZSTkFmZHhkMExTRzZGcGRtdkhQZzR2S05OVEJyb2dSS0pBMmpvc1M1SXpUazh5NzJWM3VKeUlMaUh6UFRPYVc2YWZSRFBPTTJRc2FxRQ?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T18:21:14+00:00",
+    "clubs": [
+      "sheffield-wednesday",
+      "burton-albion"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -846,17 +1496,33 @@
     "scope": "club"
   },
   {
-    "title": "Jack Moylan: Cardiff City forward's rise from Irish League to Championship star",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVW1EMVc3OXp0S2plTzlYUUJCa0ZBdGJZM1dwUVNITUhpLUJjTWNUWndUSU9MR1dEOTRFaEx4WDB4YTZrWWQ1a1phWHNXZ3ZMbjkxU00xcExidW53ZXdFQ2RmenFSYUlfeHZDXzVSUFBseUJZQVNWSTFxaGFpUTlYSXdVZEZDem1NYjNJU2tvdElCWW80djA4ZVk1TzdKQjZlOHJyZFh0T2I5TF9PNlpJNF9lSnd4NmhKX3RJUzZ1Sk9KeDRN?oc=5",
+    "title": "Chesterfield 3-0 Northampton Town",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ISnZ3TmtDZW5UN0kxZnlUMWRZbHZqdkhuS0VoYWVQVThTN3dpMkF2YjdDQmtha2ttQTVfRklYYUsyazFjX013YVRUdGZfanJjQkx6UnhHZ3AtUUxDX2pieENZaw?oc=5",
     "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T18:15:31+00:00",
+    "source": "BBC",
+    "published": "2026-12-26T18:18:12+00:00",
     "clubs": [
-      "cardiff-city"
+      "northampton-town",
+      "chesterfield"
     ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Peterborough United v Wycombe Wanderers: League One stats & head-to-head",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0enpmazViODFOd0prZ3ZWbWd6bzZ6N01FVWRrTGREMmkxdmhoX29VOXN1UDNpd2Jwblpya3VuaXc5ZVhqTkk2QWYxZUZ1RWxtX0g5eG9ndXFhc1Vta2NLWUpRNA?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T18:12:12+00:00",
+    "clubs": [
+      "peterborough-united",
+      "wycombe-wanderers"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -928,20 +1594,6 @@
     ],
     "category": "news",
     "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Rovers defeated by Walsall",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qOXNmZWV0VWtRM1N0a0hIS05LM1lpX2hzYi1lVDZhWkxGZ2NNRi1MX3VobERXMm9RUkhoRVNOUllUdUctRTc4eWQ2Yjh3dHVaQUJNUUswS2JZSnN4Rk5KSmlFcVgwLWJZMW1yRw?oc=5",
-    "excerpt": "",
-    "source": "Bristol Rovers",
-    "published": "2026-12-26T18:02:50+00:00",
-    "clubs": [
-      "walsall"
-    ],
-    "category": "news",
-    "tier": "trusted",
     "division": "league-two",
     "scope": "club"
   },
@@ -1030,6 +1682,21 @@
     "scope": "club"
   },
   {
+    "title": "Mansfield 1-3 Barnsley | League One highlights",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZVZFWl9yNkpFVDlFdGo0dW1aY09VZnVaREV0alpzeW5qYVhqX0ZsN0NwVGcwZ2dtVGlGYktaSkVzSVdXdTU5TXpaQUpBQ3ZocWVVM2xDWWU1VXhtRWstdkd3QVp3d0s3SkZ1YmpMY1ltT1pIZTM0a3AwUTRPRXFpY0xQM2Z6S3lhRW9nRTE0eU5nT05OZkZYZTdn?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T17:59:39+00:00",
+    "clubs": [
+      "mansfield-town",
+      "barnsley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Preston 1-1 Derby: Alfie Devine earns stoppage-time point for North End",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnloRW84SHh0eFZsQmczUmFfYWhyRURiYmZVcEJ5M1lxT0ZJQ3pkSFIzQ0E5ZVNKMXRoR3Vaa2tqREpSdzBDTnN3U25WcDlqWkloUDVOZmJNdDQwZjBtMDROczh4R0xOWjc1MmhweFJvejNXem5fcUhPdENlV25fR2d2aWdkaHluQlE?oc=5",
     "excerpt": "",
@@ -1102,7 +1769,7 @@
   },
   {
     "title": "Wolves 2-2 Swansea: Swans strike in stoppage-time to earn a point",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6NzhKeFN1QVJkZ2ZENlhVdFBfLVdXSWl4ejBnWU5Edi1mcXppSEhTYm5sZzI1MjdxbVJGQzdOcEtQaE5aZWN0dFVvdERPSElaV2dWcU1KSHJfekctUng4Znl4M0hiWUI0Q2tGSlRKQkdwbjVZ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTDNkTlVhNGYzVTZma2xwbkswYnlXUExZZ21wNlFnS3ZlY09nTnhiQk1odGFyM09UVWNPSC1lZUJvcEhZZVZDRllOa3lFQmRMOW0zX3RLcGt1eEkxa05IRE1rR29TLW5GcEFHVWhVaWVpQUJiNTJ6Z1diYmthUVVldlNZcTFuWHdDZzR1WFozZmJwZw?oc=5",
     "excerpt": "",
     "source": "Google News",
     "published": "2026-12-26T17:54:12+00:00",
@@ -1113,51 +1780,6 @@
     "category": "match",
     "tier": "normal",
     "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Bradford City 0-2 Stockport County: League One match report",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XOTdVejZHLTQ5bnhQdlgxckcwZTZ6MkFxZEgxZHhlUHBHMnB3TVNQRnpSclBOWldmdm95REtuNGNxRDRsYk9KQmgwbGVIWm1nak1BQllkTjdMNmR4M3RxVVhwOA?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-26T17:53:00+00:00",
-    "clubs": [
-      "stockport-county",
-      "bradford-city"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Shrewsbury Town 0-1 Swindon Town",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90WE1VWGM1MnFfb0ZMWU5xVTJNQjZENm1fQjhCRW5nUWhfNVMyaUFyX2JzZmZTcDd2QnIyMUNDQVlGNGZ2Y1ZSaTJ1Q21RMkxRN25wZm52QkpMU1haUkJsOTlxNA?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-26T17:52:21+00:00",
-    "clubs": [
-      "shrewsbury-town",
-      "swindon-town"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Tranmere 3-0 Accrington",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3RuTEg4QXVGZTFXY1h2YmhSV2d2RElYaHAwTU1YdHJDZXdRTW5XNU05anQzQWtJUXZpVzdJMG1vTnZHSkl3ZV8xSUhpVnp3a3g5Z21fUTBrbFZJU3dUd1dvZGtiemJ2d05oRHlXR1V4OXdSbmhHV0tTdzRKMWxPNnpnY1hvX21vSzkxUElSZw?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T17:52:11+00:00",
-    "clubs": [
-      "accrington-stanley",
-      "tranmere-rovers"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -1261,24 +1883,9 @@
     "scope": "club"
   },
   {
-    "title": "Chesterfield 3-0 Northampton",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVM0cXdZSEhCV3JjYi1DMUI1eHVYbkhlTllaRmVUN19JRk1GaDhFUTg0MmlWS3FkUWRBd0IzbFo3Y2lDMXE3b2xTTHpzdUhFR1FJa0dwYnlJVEM0SDJVRGprVUpBYUdHeFRsNjN6TnRtdDVEVWFOeExHaVdOdWd0LVNB?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T17:45:24+00:00",
-    "clubs": [
-      "chesterfield",
-      "northampton-town"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
     "title": "Match Report | Oldham Athletic 5-1 York City",
     "url": "undefined/news/2026/december/26/match-report---oldham-athletic-5-1-york-city/",
-    "excerpt": "Fixtures Oldham Athletic Vs. York City - Sat, Dec 26 2026, 15:00 York City fell to defeat away at Oldham Athletic on Boxing Day. City launched the ball forward in the opening three minutes, and a ball in from the right...",
+    "excerpt": "Fixtures Oldham Athletic Vs. York City - Sat, Dec 26 2026, 15:00 York City fell to defeat away at Oldham Athletic on Boxing Day, despite taking an early lead at Boundary Park. City looked to threaten in the opening...",
     "source": "Official site",
     "published": "2026-12-26T17:45:22+00:00",
     "clubs": [
@@ -1378,6 +1985,21 @@
     "scope": "club"
   },
   {
+    "title": "Wrexham Shock Stoke City With Statement Win on Boxing Day",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXB4TFlzVm5hU1ZaM25hTzBuQW9GcUM2cWF4a2F1LU5jb3VWZ0J5RERCV3AxUHlGRFNWb1dIVHhtU05UdHNWYkFHYkE5NmdVVVJaazNTVEFycDhMa3RuYTBzRjR1TllBR3JvbWUzSWt2RldWOVV5NTQ4V2h0OW5Haldfc3JyNTRRMVUwRzFieUtrUHlvSGxOV19mcWNPeUk3aXVpWTd5QVBxV05VWXJ1OHFXTk5Zc0kyMjVHNmtrUVhQOHM?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2026-12-26T17:37:43+00:00",
+    "clubs": [
+      "stoke-city",
+      "wrexham"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Stoke 1-2 Wrexham | Championship highlights",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcThtcUtyb3pEa0hhaEY1ZHhvSjhhdnZFZDJEcUVmOENuM3RLTlY1TndCSnlhQmtjRUFxMlJnZUJwaGtPbk56QVpGUnJsWVBsVDFpUlpleWpSNU9LMDNiX2l2ZmVxWU5ISGpUdkRPTll5cG9McjNBMmRBb1BZUTRyUU9CaUxtalRBVHJMbC1YcVB4SklqZHc?oc=5",
     "excerpt": "",
@@ -1389,51 +2011,6 @@
     "category": "match",
     "tier": "normal",
     "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Cheltenham 1-1 Port Vale",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QUm00YXpPNExrcWVhOWpDd0NiWVAzODJLU1lzUk5tZmctNmFILUtEXy1DeWphNVM0emxfdzlCbVRlRDl2WFozTUl0WE13QkdXVjNFNzZNMUNnZVUwSko0R2MwSURXUnpiR0R0X3Nqd0w4Y2prNlNuRW1hTVE?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T17:35:23+00:00",
-    "clubs": [
-      "cheltenham-town",
-      "port-vale"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Bristol Rovers 1-2 Walsall",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00dXY2MTZDUFdHSHB3c2tKWldUVVV1VC1lbHhURzJDZmx6VEJRRmZybmRMV1BnVlJGblMwTG9BbGJSd2pfQlFweFFBNW1nYUpUWGJjb0JDS0JTblBJREVUUTcwMVdkdw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-26T17:34:00+00:00",
-    "clubs": [
-      "bristol-rovers",
-      "walsall"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Chesterfield 3-0 Northampton Town",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zZUwzLUppbUR6S2lEQ0tZamdjTkRrdWJGV1JOOVdIV092RkEtYUNwUFY1bmMxRzRTWmp1RE12RUt3OEt3Y3dwWXIzUWw4dm1CQTZhejRtMi1NbThpb2dvMEYyLTBTZw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-26T17:34:00+00:00",
-    "clubs": [
-      "northampton-town",
-      "chesterfield"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -1452,17 +2029,18 @@
     "scope": "club"
   },
   {
-    "title": "Stevenage 0-3 Reading",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LWkdjeW4xcklZRjNIeWhxaVB6NS1kSEFiNmlVMWFteDJVYlhaZUFLaExUYk03b0dfMi1iQm5wWlNqNmJLSzRJS0Y5bVRtd1hBNGgxbmt0NXNLTG5FZnFENTlMbHJ4dDJDak9DbjRkeXUzZFJ0d0hNaA?oc=5",
+    "title": "Bristol Rovers 1-2 Walsall",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00dXY2MTZDUFdHSHB3c2tKWldUVVV1VC1lbHhURzJDZmx6VEJRRmZybmRMV1BnVlJGblMwTG9BbGJSd2pfQlFweFFBNW1nYUpUWGJjb0JDS0JTblBJREVUUTcwMVdkdw?oc=5",
     "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T17:33:23+00:00",
+    "source": "BBC",
+    "published": "2026-12-26T17:34:00+00:00",
     "clubs": [
-      "stevenage"
+      "bristol-rovers",
+      "walsall"
     ],
     "category": "match",
-    "tier": "normal",
-    "division": "league-one",
+    "tier": "trusted",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -1536,6 +2114,20 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Huddsf'ld 1 - 1 Blackpool",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX05IVWgyUkh4Sk5CbVlGVHBFR1p2ZkJHYUViaTFIQ0pfZ0VWOG5Qc3pscEdmaGZnbkwwX0FKQ28xNDRMUWxvc0xiZ2tNNGQxOUk0X0FqQXBNbENhRlpzbmlFcXlaN1o4dGZXVngtYnowNFBHVEVxNFkyRmRYNFJvUXlsYW1RQQ?oc=5",
+    "excerpt": "",
+    "source": "Match Report & Highlights",
+    "published": "2026-12-26T17:30:08+00:00",
+    "clubs": [
+      "blackpool"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -1642,21 +2234,6 @@
     "scope": "club"
   },
   {
-    "title": "Barnet 2-0 Colchester",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3Z1RhdUR4ekJ6NnpIclRXQnhkeFh3OC1rQ2FFY3N6Y0ZLekhob3Q3SUpzQzJUNmFhYU9hZUluYlhENlRYWUh0RlJ2WVpqcjRkYS1MU3NScEJoZ1RjbDViWnlCLTREXzBremtjSy1yTEFlUzlTOVNRbw?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2026-12-26T17:18:53+00:00",
-    "clubs": [
-      "colchester-united",
-      "barnet"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
     "title": "West Ham 1-1 Norwich | Championship highlights",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNU1kdERhT3BoeEpNeUdWc2duMlZGbHRjVHNMOEI1QWhkVFNqeWs4Nk84RlhGWFZSaTUwdmhCM3h4dzUxQnd1ajdMcWtNNWpOaG5jTXVzXzA4dnI5Sml1a0V2c1hYRGIyOWdqM3I4YWVPWnNsZnFsT3JOakFZOTN2YkRHdlo5VVZQNlNRMW1oemtFeWpvamV3dWV3?oc=5",
     "excerpt": "",
@@ -1712,6 +2289,21 @@
     "category": "match",
     "tier": "normal",
     "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Charlton Athletic 1-2 Southampton | Championship highlights",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0NSYmJfa2d0cTRFOFV6Um05dTNCZVF3RWpkTUVLMlpsTkRuenhLRkx4MEdLX3YtOGFoU2RYOE1nWFQ4N3dUTUd5MVJnbHZ4SWFtSFJPaDNGc21kQURCN3JhQzRlYXBDTXkyVXdPRUFLLWNCb3lJZUtGbDNVWC0yWjBzckdCWFhVbklxY21PbDZzS1Z5dGVQWFhOOEdMOVNWNEIzZ2pfazFRZU0?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T17:08:52+00:00",
+    "clubs": [
+      "charlton-athletic",
+      "southampton"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -1782,6 +2374,21 @@
     "category": "match",
     "tier": "trusted",
     "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Wolves 2-2 Swansea City | Championship highlights",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlZyMml3Y1ZjVXVFc18zVjhsRzNJdDlhZDN0dVUxMkY5RzlfRW5TYm9NdEs2QmRwakoyM3JTZFZWcHJSQV9xeWJqcHJZSmswWnpXbk1la0stYzhEMlVUSFZsNHp2ODF1WEhXc3ZrQUlOalZIY3ZPZGo2bkdGRnlWR2NLeXpWLU8wV0lvWEIzdGhvdG9YRDNPMlJValk4QQ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T17:05:32+00:00",
+    "clubs": [
+      "swansea-city",
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -1921,21 +2528,6 @@
     "clubs": [
       "cambridge-united",
       "notts-county"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Peterborough United v Wycombe Wanderers: League One stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCLW41WVRrS1JoMHVKYlNHV2RFdDN1QVM1elRsZzhfaHp2QldFd3g1R0lSQ2prZ0JBOU9BakRHR184MjEyQ2JtNDZvNlFhdVkxTmpuWEZXMGNSRVBjeEdsaUlaWWVOZw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-26T16:59:00+00:00",
-    "clubs": [
-      "peterborough-united",
-      "wycombe-wanderers"
     ],
     "category": "match",
     "tier": "trusted",
@@ -2172,6 +2764,21 @@
     "scope": "club"
   },
   {
+    "title": "Cheltenham vs. Port Vale (Dec 26, 2026) Team Stats",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMng2VWdsRlBFbUV6N0hYQUlCUC1RZzBjZUdSeGFhQ1Jsc2JvV1Boc3EyTUVQSmpWNHBrLWVPVldFRDJKeVpSeVN0alNPQXZBNHY1QTkwZDhvVXY3Mm5QNkZrdndjZmQx?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-26T15:58:23+00:00",
+    "clubs": [
+      "cheltenham-town",
+      "port-vale"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
     "url": "https://www.bbc.co.uk/sport/football/videos/ckg552pp9800o?at_medium=RSS&at_campaign=rss",
     "excerpt": "Dion Dublin believes Ilia Gruev's own goal for Leeds United against Aston Villa is a symptom of the Premier League's emphasis on playing out from the back.",
@@ -2186,18 +2793,18 @@
     "scope": "club"
   },
   {
-    "title": "MK Dons v Leyton Orient: League One stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CQ0FzdEszY1l4bWh1cDQwQ1ktZE1KSUdIQzBFVkhYdk1PanR2d3ZoRzJ6R0ptSHpOOEY4NUJ3Z3FrWFlWdGFXX0RoVnhNb1E0QlRlRVNKZmdZYmxMTFd1MXZ1bw?oc=5",
+    "title": "Crawley Town v Gillingham: League Two stats & head-to-head",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wLUcybmk3dkRCaV9iLVdOWi01OUFFRk5vSnVQYk9wOVdKMHNWREZzd3dhVVBfT3VLS2lNM2Zxa2R4LWFjTTlYcEFhN015dkdOQ0s0N1FGSXhFUzQ2M3M2eHd5LWE3N2FBQWMxNGpwSQ?oc=5",
     "excerpt": "",
     "source": "BBC",
-    "published": "2026-12-26T15:40:26+00:00",
+    "published": "2026-12-26T15:40:00+00:00",
     "clubs": [
-      "leyton-orient",
-      "milton-keynes-dons"
+      "crawley-town",
+      "gillingham"
     ],
     "category": "match",
     "tier": "trusted",
-    "division": "league-one",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -2244,6 +2851,36 @@
     "scope": "club"
   },
   {
+    "title": "Chesterfield vs. Northampton (Dec 26, 2026) Team Stats",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BdkJTRzR1LWFEcUhfTEZOc3lqNnRtUUVhZ0ZQU1o3TE9acmd5Vmt4TlRVdTZlUWc0c2ZGb2dndmZPeDhFaHcwLVhzZC1FY0FkTXUtSVV1SGg5Y0tManB0MktCcGRvYzlo?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-26T15:26:05+00:00",
+    "clubs": [
+      "chesterfield",
+      "northampton-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "MK Dons vs. Leyton Orient (Dec 26, 2026) Team Stats",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Zb01oeHdINkdhRnBmQWpNVnFGMHA5V3F6Q0NPdU55VWxtS2xOZnRFaGMxU1FmX05SamlUcjBDR29mRzl6QlVGdnB5aGtQTDhfcXl6THh2cU53ckk5S21Kc3FCUTVZdDhG?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-26T15:23:55+00:00",
+    "clubs": [
+      "leyton-orient",
+      "milton-keynes-dons"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "LIVESTREAMs!FREE*Preston vs Derby County Live Streams On EFL Championship TV-SyQq",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1Vta2Jjc0xPcWpvdjNOejZvU1Vjd21BWTJiS3FVRkdfTlJuMnp4aGtVZzdQNHRhSVhzVThTWU50UGlzWVBZajQwQk5KRU5peS12aXAySEZHYVp0VklrUWVmWTR1dE0wb19jUzNqdVhGeklmWDNXNEthRk9ZdnFoNVhmMGZtMUhrTVJoMm9qUUdLSHR0WFBVZGVZS1Z6UmRlMi1FTm5R?oc=5",
     "excerpt": "",
@@ -2267,6 +2904,21 @@
     "clubs": [
       "swansea-city",
       "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Preston North End vs Derby County Live Free Online — Soccer EFL…",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORnY2aW94bGJJNnNEN2hmSlQ2cENpei1qYy1SZWdMT0xIdEp3WDEwT1pXaWNYMW1yVk1NYWt2d2ZqZEhhWmo1T3JaSFZLY25UbXhKTVVSM2QyaDJGSm45SzJEVW1fMlJrT09vWF96cXpORUFrZU42LU93LXQ4eENtY2FGLVFKZVlHcTNOVzc0bHI4VVZsWU1GaWFYWTlpXy1nV3JFWER3?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2026-12-26T15:23:35+00:00",
+    "clubs": [
+      "preston-north-end",
+      "derby-county"
     ],
     "category": "match",
     "tier": "normal",
@@ -2300,6 +2952,21 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Exeter City v Newport County: League Two stats & head-to-head",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WSDd6V083OTBXMzZHaWtleEZZdlVRY3hTYU8tTTdhN0tCZEJoOWRkd192Vng1SFhSWVVxc2d4R2hmRFQxR2Fxbks3dlFSdG1KbXRIQVF2WS10MjNhNHA4dzRGMmVENzNkZUZCbDFqRQ?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-26T15:19:00+00:00",
+    "clubs": [
+      "newport-county",
+      "exeter-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -2468,21 +3135,6 @@
     "scope": "club"
   },
   {
-    "title": "(LIVE STREAM) Cardiff vs Millwall EFL Championship Live Updates & Score 26 December 2026",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkJYZGxRMUNYcnB0Mjg5ODJjbGU1Z0hDUE5uNHpXaVpIbG01eVA5Yk1SbE1ZVXBWVHM2MUJFOG90a1VLMm92WHZDTjB3OHN1d1JzSFRsYWY5M1RQbGJhVWhJeTdiSUVoSThXS2Fyd2VncFhLb2E1S1VhZ0prOWoyRHBybkFqYVY4?oc=5",
-    "excerpt": "",
-    "source": "Steady",
-    "published": "2026-12-26T15:01:33+00:00",
-    "clubs": [
-      "millwall",
-      "cardiff-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "LIVESTREAMs!FREE*Blackburn Rovers vs Birmingham Live Streams On EFL Championship TV",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnU4RFZHdkxEMXEyMGRzV3d6eG9GTjQ3MUZJUmg0NXJ0ZGtwQ2hYR2NKSGlVRUFra1BjMlU4WmUtTHBtM0x5c01OS2hyemtJT2J3UlFhNlZTa0s5c3FRcks4elMtVE9iaTlXR1FENjQ3eWZxT3l4ZGdNMlRzcWlVeEthRjQ1RVMtbmFNbUpZSXpoTEIxVWplQjhjQTk?oc=5",
     "excerpt": "",
@@ -2626,6 +3278,21 @@
     "category": "news",
     "tier": "normal",
     "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "LIVESTREAMs!FREE*Millwall v Cardiff City Live Streams On EFL Championship TV",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHZyOVI0MVl4bGQyeU0wd282V2gzZXp6NDRkU2ZXMEhZbmE0eHVabGk5TWF5alVXSm9jc0J1OG1TQ2Y0T1hKTVNWTWNKTXA2dmdRbk9LT210S05CdVdxUkR6NDh6OGJNZ1RWajZ5U1ZuQ2dCVVE1YkVIRFpUNEtWMnRTRWtDbDRRakRPMi1peHRicmlo?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2026-12-26T14:55:35+00:00",
+    "clubs": [
+      "cardiff-city",
+      "millwall"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -2778,6 +3445,21 @@
     "scope": "club"
   },
   {
+    "title": "Bolton 2-1 Burnley | Championship highlights",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEQ4cGczTTZLcVByZC00Y21VYkFtX0xaQ1pwUDg5VVJURDNucEVOVWd2RnFVb2tzZ2tBeExoT0YxcVhhQlJwMEh4N01xN3JJRXNfV1hvWTNlNUlKZkptUWI2bThyZ21nMWJ2S2Jfb2NrMDBBZjlpeE1IUzRHQktvTEt0aEVIUUljM2h0X3RtcnNoOFNHbk1z?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2026-12-26T14:40:17+00:00",
+    "clubs": [
+      "burnley",
+      "bolton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Watch QPR vs Bristol City Live Free EFL Championship English Football…",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3NiM3RYT1Z1YjQ3MzlwRmhLVHhqRmQzS2RPc2c5S18tX3JHZUsxV3A4X0RBQlRpZ3NMN05LTDRCU2p5Ym10X18zeGw1S1VzQy05U2NGSUlPTGNfZUhGUTVWUnRxcUVoU3RNVlhwLUUydlZHeWR1UEllS2djWkxTSmo4em54V250bUVPbmRlQ2JXOG9lWmlFNTJOa0ZfTXpxV3ByQlhB?oc=5",
     "excerpt": "",
@@ -2816,6 +3498,21 @@
     "clubs": [
       "swansea-city",
       "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "(LIVE STREAM) Cardiff vs Millwall EFL Championship Live Updates & Score 26 December 2026",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakx3UGFwbS1PQ2R2NXhnckpycXB6clViWmoxam51a3FJQ0pYVy13eUc4bmpfbEVvdTQ1UVVDMUd6UzlUY1pUV3g2WmszQkxGZVlyVFhER1FGd0g0aFMxME1OTXZCUWJSZzBEb0YxNHVPQVZQUTV5cU0xcWFYRGM3c2tpV1JtSWxYNGktQmg3V0s1d0o0amdBeHVKdG1uVUd2a2xNOFBqZEQwUQ?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2026-12-26T14:38:50+00:00",
+    "clubs": [
+      "millwall",
+      "cardiff-city"
     ],
     "category": "match",
     "tier": "normal",
@@ -3327,8 +4024,8 @@
     "scope": "club"
   },
   {
-    "title": "LIVE: Oxford United 0-0 Plymouth Argyle - Ramsey links cloud Boxing Day clash",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFF1SHBmMFJiUU5WNGJlR3A1dHVtT2lOUllqYVZsZmh6aGNRdXJDMjdFczBqUFNZNGtDOGl0aUNDTDNid2R1c3IzVlRodmFtZTVKSFhTd1A4UXZoR3R2QVVCWnNQTUhUWVdRWXF2ZlhLMjRoS0xoQlhfVktQRjhuQzUzb1l2RmxQa1dRbUN5WDIzT1k1OTA0QzlYUXo5Y2VrczAyMk1R?oc=5",
+    "title": "LIVE: Oxford United 0-1 Plymouth Argyle - Ramsey links cloud Boxing Day clash",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFN2eDVkWGJqem1VeFc4RDVmeHhfeHhQdjNhYU1jS2Q4RWk5aURFNEtFQkVfV1JubmQ1LWtFaGFpSHBpNzBMT0dtY3IxSlVLb0tQREVMS0pOc3RxNlBNZDIzdHlfcUF4dzNfRG5jamFUaUpSN2NlMmxBTk9wQTRKTzljb3MwcXNUVmc3d3dYWkxGb05OWkF2TDN0NU50X093VHFGOHF3?oc=5",
     "excerpt": "",
     "source": "This Is Oxfordshire",
     "published": "2026-12-26T13:14:31+00:00",
@@ -3342,10 +4039,10 @@
     "scope": "club"
   },
   {
-    "title": "LIVE: Oxford United 0-1 Plymouth Argyle - Ramsey links cloud Boxing Day clash",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2kxMHBaeE1wM1FsS0FJRXJqbXQ3NTRlbTdOR0R3bTVZMXhWb2pELXEtMmdmWjVSV3RuWktSLXdGTDZBRUNlWUhWU1lydmowMjlINElGQnUzNUVGeWc5dWRtRElrcGlKZTdlUkRaV0J2bjltbFhWVlZ3dUdIZGUwYlNDWDVOb2RfTXFaZ2o1dFBKUmtYQnFwXzdMYk8?oc=5",
+    "title": "LIVE: Oxford United 0-0 Plymouth Argyle - Ramsey links cloud Boxing Day clash",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWUteTM4SW5sUEtUeXNmU3RYNkV4UWQyM0RKdnRnalc2aUNQY2ViSlotR2h1d1lXczhJQjY4VmVYdE5iNmVBQ3diMmphcU5SNEMzT1pNekRIZGFCRGNGS0JWLXlDck1Qbk5sWDZ0cDAzeXd4SzNBcnpTWjNDS1R3WHNSZnpFY3B2ZU1rX0xFanJMYkNQemk1SUtWTzlWMFk?oc=5",
     "excerpt": "",
-    "source": "Oxford Mail",
+    "source": "Herald Series",
     "published": "2026-12-26T13:14:31+00:00",
     "clubs": [
       "plymouth-argyle",
@@ -3775,7 +4472,7 @@
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTUYwVnM5VXN2TFMzYkJyZTR1MklBWWx5SWFoNmo2U1NXelo0c3RZWjZQaDZJNnlqank5RVAyZ2ptZFdyaEw5dGp2QVRqeG1CMjhLYnpJQV96eDFRSVZTV3pIeldZdktvMmFnc3hBNVpwY01XbGdlUG1FbTFOQWhBX1dxRTdRbl9WVUxTb255ZGxPQjdPdUZpVlN5TDhZLWN4LXhoaC1VenBuUUIza01mZktURkQyTXlJOExuejc1MzN1d1JyLWhsWTJvZlRBM0lqb3JiMjQzc1IwLTBXVlp1eklfckVaVnc?oc=5",
     "excerpt": "",
     "source": "EFL highlights",
-    "published": "2026-12-26T11:10:17+00:00",
+    "published": "2026-12-26T11:17:35+00:00",
     "clubs": [
       "middlesbrough",
       "wolverhampton-wanderers",
@@ -3927,6 +4624,21 @@
     "category": "match",
     "tier": "normal",
     "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Christmas hanging over: Lincoln City vs West Bromwich Albion match preview (EFL Championship)",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEpTY1ViOWRkT29oRjVhSHJ2aUJvQ3NnNHNDcURRV2JSNWtWZnlMcUZPN2lZbFNNdnBrX3pZUzhOVWl3cVprblpmYlRQMFAyandxZGVXUnZSalFrNWp2XzFENFRsMzNLYU9jNy1BalYxNGt3VHJlMEJWWWJWWkNndnFUa3RMc2tvWUVBcUJlMUUxMnRvZ1E5QTNRai1fR0Z3OFlGcU5XQXltUm9mWHBTS2s4T3lYdmlzNHlMZTN3?oc=5",
+    "excerpt": "",
+    "source": "The Linc",
+    "published": "2026-12-26T09:23:04+00:00",
+    "clubs": [
+      "west-bromwich-albion",
+      "lincoln-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -4685,21 +5397,6 @@
     "category": "news",
     "tier": "trusted",
     "division": "premier-league",
-    "scope": "club"
-  },
-  {
-    "title": "Christmas hanging over: Lincoln City vs West Bromwich Albion match preview (EFL Championship)",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEpTY1ViOWRkT29oRjVhSHJ2aUJvQ3NnNHNDcURRV2JSNWtWZnlMcUZPN2lZbFNNdnBrX3pZUzhOVWl3cVprblpmYlRQMFAyandxZGVXUnZSalFrNWp2XzFENFRsMzNLYU9jNy1BalYxNGt3VHJlMEJWWWJWWkNndnFUa3RMc2tvWUVBcUJlMUUxMnRvZ1E5QTNRai1fR0Z3OFlGcU5XQXltUm9mWHBTS2s4T3lYdmlzNHlMZTN3?oc=5",
-    "excerpt": "",
-    "source": "The Linc",
-    "published": "2026-12-26T07:00:05+00:00",
-    "clubs": [
-      "west-bromwich-albion",
-      "lincoln-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
     "scope": "club"
   },
   {
@@ -12980,350 +13677,6 @@
     "category": "match",
     "tier": "low",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Southampton v Cardiff results, H2H stats | Soccer",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY09DdkItZjJ6TE9HVjdXbFZFcG9TRG03ZHVicVhUM2hSZXhIRDM5SkhtX0p6dDRHX2lQYU14NUZlOVB3Tl9NR2lqUTV5SThEZ0F2SWp1OGF4dVZoTm94SFVUa2ZicVIzc0piNVgzUjRJNThieFNaX0xnMmN3eW1tQ1JrY0wyZkE?oc=5",
-    "excerpt": "",
-    "source": "Flashscore.co.za",
-    "published": "2026-12-22T22:53:04+00:00",
-    "clubs": [
-      "southampton",
-      "cardiff-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Dobra strike earns Orient a point at Mansfield",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjBfU25tR0pxeXg2dVlzdVQ0Z3o2c1ZrdXZ2QVFtSGhST2tVU1FvQ3VEbzNaaU4zWDRRTlc3Zm1qLTN0S2xUenFHTjZfWkRTYXpOc3BxUlIwOERscnBxbmFaVmdMSkdKMzdjaEpnSS0xeFliUFBMSWNkUUt3cW9SdG1qX3FMdm9IYkFVRTFyUjFWUlE?oc=5",
-    "excerpt": "",
-    "source": "EFL",
-    "published": "2026-12-22T22:36:56+00:00",
-    "clubs": [
-      "mansfield-town"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Match reaction Nigel Clough | Stags 1-1 Leyton Orient",
-    "url": "https://www.mansfieldtown.net/news/2026/december/22/match-reaction-nigel-clough---stags-1-1-leyton-orient/",
-    "excerpt": "<iframe width=\"973\" height=\"547\" src=\"https://www.youtube.com/embed/zX8XycveEOM\" title=\"Match reaction Nigel Clough | Stags 1-1 Leyton Orient\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write...",
-    "source": "Official site",
-    "published": "2026-12-22T22:22:54+00:00",
-    "clubs": [
-      "mansfield-town"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Where to watch Wolverhampton Wanderers today? Live stream & TV channel for upcoming games",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWJYLW9IQnViYjJ4Y1hQOVBjb2wyeFdELS01WjEtYzlqZEpfc0tDUmdBX05BZFhJYVRQRW1Ga3hzX0lJTG5FZXRMamxtRWtoQXIwWWMzNHExaXFHUkxWSU1vUzFLUy1tMW91NnhCaHVlWTdBUV91YUE4bkExU1Zlbm5YM0l6Q2JXLXJxTHlIQl9nYVlxa211MENoVlRrcnFCd3UxWQ?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-22T22:20:40+00:00",
-    "clubs": [
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "MK Dons vs. Leicester (Jan 12, 2027) Live Score",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3RyRUgxckdoUUZxdWY1QVA2ZzBSdXFYZlhlRnZyaHZhRFRXNGZldndwX0NmRVI1VnB5WjBrc1lvQWJKRjBvRExmdzNLUnprMHNIdmxsYVFIZDJrWkhqcTRtQXRvTGhWVjBZS1k3Ri1kdjdmbzJLWEl2Q2lvUVFWYlMwYXZqbzFuUzBxVUh5dw?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-22T22:20:25+00:00",
-    "clubs": [
-      "leicester-city",
-      "milton-keynes-dons"
-    ],
-    "category": "match",
-    "tier": "low",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "'The Best Response'",
-    "url": "https://www.lcfc.com/media-video/russell-martin-leicester-city-manager-watch-reaction-barnet-jersey-mikes-trophy",
-    "excerpt": "",
-    "source": "Official site",
-    "published": "2026-12-22T21:55:00+00:00",
-    "clubs": [
-      "leicester-city"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Five-Star Foxes At Barnet",
-    "url": "https://www.lcfc.com/media-video/barnet-leicester-city-watch-goals-highlights-jersey-mikes-trophy",
-    "excerpt": "",
-    "source": "Official site",
-    "published": "2026-12-22T21:50:00+00:00",
-    "clubs": [
-      "leicester-city"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Report: Stags 1-1 Leyton Orient",
-    "url": "https://www.mansfieldtown.net/news/2026/december/22/report--stags-1-1-leyton-orient/",
-    "excerpt": "Mansfield Town were unable to capitalise on a dominant first-half display as Leyton Orient battled back to earn a 1-1 draw at One Call Stadium. George Abbott’s curling effort on 30 minutes put Stags ahead before Armando...",
-    "source": "Official site",
-    "published": "2026-12-22T21:41:53+00:00",
-    "clubs": [
-      "mansfield-town"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Report: Notts 2-2 Blackpool [2-3 Pens]",
-    "url": "https://www.nottscountyfc.co.uk/news/2026/december/22/report--notts-v-blackpool/",
-    "excerpt": "A youthful Notts side suffered defeat on penalties as we exited the Jersey Mike’s Trophy at the Round of 32 stage. With six Under 18s on the pitch in black and white, it looked like a more experienced Blackpool team had...",
-    "source": "Official site",
-    "published": "2026-12-22T21:40:00+00:00",
-    "clubs": [
-      "notts-county"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Blackpool Defeats Notts County on Penalties in EFL Trophy",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzUFEwbVhubTliNkVncThRVG1GdVRPa0FTQW16ZkQ5RmZ2MU5zTjgzYmtiUUpOZTl1eUlVNVRjd290ajJUbWpod3Y5ak5lbzBvU2E1dkJ6bGtCSkU3c0pKVG9mNUlfZFJDS3hZSWVB?oc=5",
-    "excerpt": "",
-    "source": "cwibc.co.id",
-    "published": "2026-12-22T21:32:00+00:00",
-    "clubs": [
-      "notts-county",
-      "blackpool"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Reaction: Blackpool (H)",
-    "url": "https://www.nottscountyfc.co.uk/news/2026/december/22/reaction--post-blackpool-h-jersey-mikes/",
-    "excerpt": "Martin Paterson gave his reaction after exiting the Jersey Mike's Trophy on penalties.",
-    "source": "Official site",
-    "published": "2026-12-22T21:30:00+00:00",
-    "clubs": [
-      "notts-county"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "West Ham United vs. Southampton Live",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUU9kOHFEcW0zbHdzUVlib3ZzSXZ4bkt6Yy1PWjlwdnB1SU9LZzcwV3Bpd0Y1Qjg3VzMyTmF3OW50Mng1bW53WjJUZzJCRkJNYzhxdXJ4QnFVc1V1LVE?oc=5",
-    "excerpt": "",
-    "source": "CBS Sports",
-    "published": "2026-12-22T21:05:51+00:00",
-    "clubs": [
-      "west-ham-united",
-      "southampton"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Barnet Face Injury Crisis Against Leicester in EFL Trophy",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvYTYyS2kxTlVzRXRDc3A5MHBaRFNtMTRDQkk4eGE2eGc2UWFlTi01UW5KdTRxSk9PTnpFa1JvRzU2bGJfNlY4N3BTWGZpWC1EZHV3bXJZUVlLTW1BZFNhZ3duYW02OTEzMlVUMQ?oc=5",
-    "excerpt": "",
-    "source": "www.suaralandak.co.id",
-    "published": "2026-12-22T21:05:00+00:00",
-    "clubs": [
-      "barnet"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Leicester City's four winners and one loser vs Barnet as they reach last 16 of Jersey Mike's Trophy",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWXdDUE8tcHRiSF9aVS1UaGhzQ0N3MnBaUmhjcjdaaGtCUkZvbm82TkVCQmYwLXZ5TWtDM2d2WFpUQ2o2UlJkb0d2VmlWMmxuQTJobmtVWDM1V1NUWXRLQVJKUnZlRnd2dGE2RVNNQm42TTkzbGMxUWp5THZsTTJsMXotdmxOYW5EZVRnQ01VUDFSTmItdE9BLUFTNUQ4UTBTcnM0OHdaR0dYU2ZvcHpQRHVmdDc1TDA5dnZCUGE0V1NDd2w3aTJrTG5GUl9JX0N2cThoM3ZZR045MjJBMjN0WG5IcXdiMzlxZHI3T0xzdnd4ZHNOdXROc2ViVFM5N3JFV21EVF92ZmZGOHc?oc=5",
-    "excerpt": "",
-    "source": "LiveScore",
-    "published": "2026-12-22T21:01:17+00:00",
-    "clubs": [
-      "leicester-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Foxes Beat Barnet To Progress In Jersey Mike’s Trophy",
-    "url": "https://www.lcfc.com/media-article/match-report-barnet-leicester-city-jersey-mikes-trophy",
-    "excerpt": "We produced a professional performance to see off Barnet 5-1 and reach the last-16 of the Jersey Mike’s Trophy on Tuesday evening.",
-    "source": "Official site",
-    "published": "2026-12-22T21:00:00+00:00",
-    "clubs": [
-      "leicester-city"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Mansfield vs. Leyton Orient (Dec 22, 2026) Team Stats",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1La080d0JoUUU2Uml5ek1ObDJlTE5IX2d5QWlJY2lFVkkyQjF0V29pMUxXRHVjUk9FSllSMVlkemdfN3cyUWhvVWhscjI4TUd2a3FmOFFJLUd3aFhxdmItWXVpcW1jbVZ4azl1azMySG5vMmpQNF9rcmNHMTY?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-22T20:56:32+00:00",
-    "clubs": [
-      "leyton-orient",
-      "mansfield-town"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "QPR vs Bristol Championship Match Centre",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzBkVk1abmFHdFZWMk9EM0JaU2J4N21JTUNINldlaGhfZlhPMFJkOThJVXhuQlZQV2gwZmJUSmFfM3lRam1GN0hqZGIwUTg3NUpRcEVWUGRQVGtLM2xsbDdWYnd3OE9CNlBHMDVFOFJMbFJYbE1YVE9WMFRXQW9mVkdfczZFUQ?oc=5",
-    "excerpt": "",
-    "source": "Dave.Sport",
-    "published": "2026-12-22T20:55:48+00:00",
-    "clubs": [
-      "queens-park-rangers"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Wolverhampton vs. Watford Live",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WV1ZqSXJuLVhQZEZxbzVoOXFrZFZqTjdSVGN6dVRqbzRaOVZSVnI2YzhZQ2wxY25laklIXzgzWDZ3aldsZDBFMkt4VXF5MnBvQ0U3THp1WnItU2p0MHc?oc=5",
-    "excerpt": "",
-    "source": "CBS Sports",
-    "published": "2026-12-22T20:55:44+00:00",
-    "clubs": [
-      "watford"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Mansfield vs. Leyton Orient (22 Dec, 2026) Team Stats - ESPN (UK)",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TN0RPb2Z0My1mMWFfR3dVOXgxN3NxSHJaM2E1ZTFOaUx1cXdLTTNRcDJSS1RZLXNlME4tWDJUeWd6a2NJV3JKRkZaTG9sZE9MSzluOHRsaDJUNGw4QlRqcDB2TldmbnZTYy1YZXBR?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-22T20:32:54+00:00",
-    "clubs": [
-      "leyton-orient",
-      "mansfield-town"
-    ],
-    "category": "match",
-    "tier": "low",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Notts County vs. Blackpool (22 Dec, 2026) Team Stats - ESPN (UK)",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OakxsQnByNTJRcEtzd3l3eUlWOG9KZFZESDROYklUVWJkZEZGeU1wUjlDTDFSX1N6YV9xc2VQZDMzYkg1YnFkajMwMndNR3VtdkpBTlAtYmp4SVY0YlFQSnBZSzV2NFZDREJwbQ?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-22T20:21:18+00:00",
-    "clubs": [
-      "notts-county",
-      "blackpool"
-    ],
-    "category": "match",
-    "tier": "low",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Ipswich close to appointing England assistant Barry",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-    "excerpt": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-    "source": "BBC",
-    "published": "2026-12-22T20:19:51+00:00",
-    "clubs": [
-      "ipswich-town"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "premier-league",
-    "scope": "club"
-  },
-  {
-    "title": "Barnet vs. Leicester (22 Dec, 2026) Team Stats - ESPN (UK)",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03QU82QXd2U1F4V0dlMXZFSDBXOW1uSGk0Q2NBLTk1WHd1N2Q5a0VjS0FIUjN2cGRWOEhxV0xzbVBCaWtpb3dubllicVF0RHA3S0l3T1gwT2Jtc2hSQjB2di1vZDNKdHd1N0R1clh3?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-22T20:19:12+00:00",
-    "clubs": [
-      "barnet"
-    ],
-    "category": "match",
-    "tier": "low",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Where to watch Millwall today? Live football streams and TV channels for upcoming games",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGRLSGZWbHcwVVZIN0p2TUZVal83eUR6N3ZEZ2pkZ1ZGTXY1NWhqa0JKazFRbzhzOGk5SXhORjhHR3pQVlR5eHA5RnU2Q0FtaG5tWFZCcHBrRlN3NjZNR2RjLWRhTU5zRnRTYm1yRklPak96OGY3NFo4MVFpQXdSZnRIeGJPVzgwSVZ6d3RVQ2Y?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-22T20:10:43+00:00",
-    "clubs": [
-      "millwall"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Southampton fined for player behaviour at Boro",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjQ4U0RFNDNPcnowUWwzSEVrVTVqeXA3NnZXRUQyb2JDbXU2d1ZlZ080VmJPcy1NdnZTUGw4T0QzczFsYUsxUk5GY2xUZHAzRHJ2WFA2cXAtWjBnYkp0SV94cDhSbVFDcHM5d29GR19FVER4NF9LM1Z4NGk3Z2pGQTVwV19WR1I5TEViTzRycVFsLVdPWEVSbURwV3FySTJCdGhHSEx2T1Q2M3pBeFRyYVdiQUZCLW9yRGkxajdhbkZ0RkFGNWc?oc=5",
-    "excerpt": "",
-    "source": "beIN SPORTS",
-    "published": "2026-12-22T20:06:51+00:00",
-    "clubs": [
-      "southampton",
-      "middlesbrough"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
     "scope": "club"
   }
 ]
