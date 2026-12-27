@@ -3,14 +3,14 @@
     "table": [
       {
         "slug": "arsenal",
-        "played": 16,
+        "played": 17,
         "won": 11,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 1,
-        "gf": 28,
-        "ga": 14,
+        "gf": 29,
+        "ga": 15,
         "gd": 14,
-        "points": 37,
+        "points": 38,
         "position": 1
       },
       {
@@ -147,13 +147,13 @@
       },
       {
         "slug": "nottingham-forest",
-        "played": 16,
+        "played": 17,
         "won": 4,
         "drawn": 6,
-        "lost": 6,
+        "lost": 7,
         "gf": 17,
-        "ga": 21,
-        "gd": -4,
+        "ga": 23,
+        "gd": -6,
         "points": 18,
         "position": 13
       },
@@ -194,6 +194,18 @@
         "position": 16
       },
       {
+        "slug": "manchester-united",
+        "played": 17,
+        "won": 3,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 23,
+        "ga": 35,
+        "gd": -12,
+        "points": 14,
+        "position": 17
+      },
+      {
         "slug": "fulham",
         "played": 17,
         "won": 2,
@@ -203,7 +215,19 @@
         "ga": 27,
         "gd": -12,
         "points": 13,
-        "position": 17
+        "position": 18
+      },
+      {
+        "slug": "crystal-palace",
+        "played": 17,
+        "won": 3,
+        "drawn": 4,
+        "lost": 10,
+        "gf": 23,
+        "ga": 39,
+        "gd": -16,
+        "points": 13,
+        "position": 19
       },
       {
         "slug": "ipswich-town",
@@ -215,42 +239,18 @@
         "ga": 35,
         "gd": -17,
         "points": 13,
-        "position": 18
-      },
-      {
-        "slug": "crystal-palace",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "gd": -16,
-        "points": 12,
-        "position": 19
-      },
-      {
-        "slug": "manchester-united",
-        "played": 16,
-        "won": 2,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 21,
-        "ga": 35,
-        "gd": -14,
-        "points": 11,
         "position": 20
       }
     ],
     "last_result": {
       "arsenal": {
-        "result": "W",
-        "gf": 3,
-        "ga": 2,
-        "opponent_slug": "manchester-united",
-        "opponent_name": "Man United",
-        "home_away": "H",
-        "date": "2026-12-20"
+        "result": "D",
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "crystal-palace",
+        "opponent_name": "Crystal Palace",
+        "home_away": "A",
+        "date": "2026-12-27"
       },
       "coventry-city": {
         "result": "L",
@@ -271,13 +271,13 @@
         "date": "2026-12-26"
       },
       "manchester-united": {
-        "result": "L",
+        "result": "W",
         "gf": 2,
-        "ga": 3,
-        "opponent_slug": "arsenal",
-        "opponent_name": "Arsenal",
-        "home_away": "A",
-        "date": "2026-12-20"
+        "ga": 0,
+        "opponent_slug": "nottingham-forest",
+        "opponent_name": "Nottingham Forest",
+        "home_away": "H",
+        "date": "2026-12-27"
       },
       "everton": {
         "result": "L",
@@ -290,12 +290,12 @@
       },
       "crystal-palace": {
         "result": "D",
-        "gf": 2,
-        "ga": 2,
-        "opponent_slug": "sunderland",
-        "opponent_name": "Sunderland",
-        "home_away": "A",
-        "date": "2026-12-20"
+        "gf": 1,
+        "ga": 1,
+        "opponent_slug": "arsenal",
+        "opponent_name": "Arsenal",
+        "home_away": "H",
+        "date": "2026-12-27"
       },
       "ipswich-town": {
         "result": "D",
@@ -316,13 +316,13 @@
         "date": "2026-12-26"
       },
       "nottingham-forest": {
-        "result": "W",
-        "gf": 2,
-        "ga": 1,
-        "opponent_slug": "everton",
-        "opponent_name": "Everton",
-        "home_away": "H",
-        "date": "2026-12-20"
+        "result": "L",
+        "gf": 0,
+        "ga": 2,
+        "opponent_slug": "manchester-united",
+        "opponent_name": "Manchester United",
+        "home_away": "A",
+        "date": "2026-12-27"
       },
       "leeds-united": {
         "result": "L",
@@ -428,9 +428,9 @@
       "arsenal": [
         "D",
         "D",
-        "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "coventry-city": [
         "W",
@@ -448,10 +448,10 @@
       ],
       "manchester-united": [
         "L",
-        "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
       "everton": [
         "L",
@@ -462,9 +462,9 @@
       ],
       "crystal-palace": [
         "L",
-        "L",
         "D",
         "W",
+        "D",
         "D"
       ],
       "ipswich-town": [
@@ -482,11 +482,11 @@
         "W"
       ],
       "nottingham-forest": [
+        "D",
+        "D",
+        "D",
         "W",
-        "D",
-        "D",
-        "D",
-        "W"
+        "L"
       ],
       "leeds-united": [
         "L",
