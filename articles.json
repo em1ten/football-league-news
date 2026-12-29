@@ -1,5 +1,532 @@
 [
   {
+    "title": "James McClean announces retirement from professional football",
+    "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+    "source": "BBC",
+    "published": "2026-12-29T10:40:19+00:00",
+    "clubs": [
+      "sunderland"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Sheffield Wednesday Face Top-Flight Competition In January Defender Chase",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2N2am5qT3dyMDg1ajlGS0dIUDZTNTZwblR6ZDBTQmRFTFUxSlFCcVBLY3B1aXJCU1BNU1lRYjIxMHB6bW8wa2NUZmNQaGRES1o3a0REX3VJYlFUX1dfX1YtakZpZ3pIRk83S21jMnVWOWxqZzkzSEt4eHVJemxiS1QyeENCQnFjZWx3UjdyVVp3VU85a2U5MUNVekhrOHc2bFNvdg?oc=5",
+    "excerpt": "",
+    "source": "Football Lowdown",
+    "published": "2026-12-29T10:16:22+00:00",
+    "clubs": [
+      "sheffield-wednesday"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Konate on Liverpool exit and wanting to become best in the world",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+    "source": "BBC",
+    "published": "2026-12-29T10:11:39+00:00",
+    "clubs": [
+      "liverpool"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Preview | Millwall v Portsmouth",
+    "url": "https://millwallfc.co.uk/news/2026/december/29/preview---millwall-v-portsmouth/",
+    "excerpt": "Millwall entertain Portsmouth at The Den in the Sky Bet Championship on Tuesday night (kick-off 7.45pm). The Lions close out 2026 in SE16 against the Fratton Park outfit, looking to build on a five-match unbeaten run...",
+    "source": "Official site",
+    "published": "2026-12-29T10:00:00+00:00",
+    "clubs": [
+      "millwall"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Owls set for winter training camp",
+    "url": "https://www.swfc.co.uk/news/2026/december/29/owls-set-for-winter-training-camp/",
+    "excerpt": "Sheffield Wednesday will undertake a winter training camp in Pinatar, Spain, in January. Utilising a break in the fixture schedule following the Owls’ clash with Fleetwood Town, the camp will provide a valuable platform...",
+    "source": "Official site",
+    "published": "2026-12-29T10:00:00+00:00",
+    "clubs": [
+      "sheffield-wednesday"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "The Preview | Watford vs Wolves",
+    "url": "https://www.wolves.co.uk/news/features/20261229-the-preview-watford-vs-wolves/",
+    "excerpt": "Following the Boxing Day point against Swansea City at Molineux, Wolves head to Watford on Tuesday evening aiming to bring in the new year with a win.",
+    "source": "Official site",
+    "published": "2026-12-29T10:00:00+00:00",
+    "clubs": [
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Luton Town Closing In On £450,000 January Transfer",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakNMLTdOR2JNZDdXNUhGLWc4WS1lSEJiaUFtNm1XVFRadTdpOURGc0NoR3g1bWpwMXBhbkVIVlYxVjhmRmVJNVhSQldKVWl2bExoYWhQbGlibEhXNXVmQnhsMGE4YVdQbUViS2tOYThQMVNOcElBQkJmSGVKWnZJU1l1QQ?oc=5",
+    "excerpt": "",
+    "source": "Football Lowdown",
+    "published": "2026-12-29T09:57:27+00:00",
+    "clubs": [
+      "luton-town"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Walsall Target January League One Defender Swoop",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbV96TUFTZmoxWktLRWJtWmdmcVpIT283U21wMG1fSExvcEljT3NWeW4xQl90RlYtbGowMEljbHJ3ZHM1T3g2cVNIb1QyNVUzU0YzY0kwSGw5enBRQ2pVWlVYTlJBTVlaanBMd2tuaHhTS0pET21SellNNVZuRWJSTkFyWQ?oc=5",
+    "excerpt": "",
+    "source": "Football Lowdown",
+    "published": "2026-12-29T09:57:21+00:00",
+    "clubs": [
+      "walsall"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Gillingham vs Barnet: League Two stats & head-to-head",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iZlphX2VzalBWdjJtY200U2xJc1ZhVkhkM043cTJTNnhmYWczZjdCemdRNWwzREpwSS1iUnI2QkJQWnZqTUFNcm1XU053Q3J0UGEySjA0ZzdQbHl1WFU3a3FlQUpoQQ?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-29T09:35:20+00:00",
+    "clubs": [
+      "gillingham",
+      "barnet"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Matchday Info: Boro v Bolton Wanderers",
+    "url": "https://www.mfc.co.uk/news/2026/december/29/Matchday-Info--Boro-v-Bolton-Wanderers/",
+    "excerpt": "Fixtures Middlesbrough Vs. Bolton Wanderers - Tue, Dec 29 2026, 19:45 Boro's final game of 2026 is Tuesday's sold-out meeting with Bolton Wanderers at the Riverside. null null Tickets All tickets for this game are sold...",
+    "source": "Official site",
+    "published": "2026-12-29T09:30:00+00:00",
+    "clubs": [
+      "middlesbrough"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "History in doubles: Burnley vs Lincoln City match preview (EFL Championship)",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjlhMmlhMFRYdzRoSG1HMWlVS3FXTzMwSkN4YlBUT3RzM2ctRWRSVUhDSW9zUG5WT2N3RTZNcmg2V1Fyal9qSjlmN0pxUzl3NExrWjdPdVpyWTMzM2FBaUp1VFdreDctaXV5S0dBYVNfdWRBU2NaYUFvaTZnNDBEc0lDbzlnM3BUNkwzTEZCSHJLRDQybGswQWpULU1XdUo3d1lLbmdFcw?oc=5",
+    "excerpt": "",
+    "source": "The Linc",
+    "published": "2026-12-29T09:23:46+00:00",
+    "clubs": [
+      "lincoln-city",
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Doncaster Rovers among EFL clubs monitoring National League midfielder - contract expires in 2027",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2pFanNSaEZkUldQbkUzT1VlLTlUb1FzYUhDVUJISnl2YThXQ3dudTBIQzdHTVBJSUctejAtUXNla0toOElmYTUwV0VsRWRtenBtWW85aTNSbzh6WHN5aTAyaENPVHdYcTZsTUNpYXNCYl9YZy1nX2poMWVNQ0p6eGtmQW9zSDgyUlMxRGZkc25uaWs?oc=5",
+    "excerpt": "",
+    "source": "The72",
+    "published": "2026-12-29T09:20:00+00:00",
+    "clubs": [
+      "doncaster-rovers"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Matchday Guide: Wolves",
+    "url": "https://www.watfordfc.com/news/2026/december/29/matchday-guide-bolton-wanderers/",
+    "excerpt": "Watford will be in action for the final time in 2026 this evening when they take on Wolverhampton Wanderers at The Vic (December 29, 7:45pm KO). Tickets are still available HERE for the clash underneath the lights, so...",
+    "source": "Official site",
+    "published": "2026-12-29T09:05:00+00:00",
+    "clubs": [
+      "watford"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watford vs Wolves Predicted Lineups for December 29",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTUybnN5eUNKaktMQ19NeTg4MUxRdHhVa21IR0VKNGp6cjR2ZWNNWGJMbVUwdVZBRDlHSmx1ZUlUMmlyeDRRaWEzajN2OUhKR2YtOG80Y0pTUDFGelNxQ3p6TmFQZE80WldTbFNZZktRWkh5NDRLWWgxR3BzOVUyT3A1am5XbWVnSm9HdXh3?oc=5",
+    "excerpt": "",
+    "source": "Last Word On Sports",
+    "published": "2026-12-29T09:00:11+00:00",
+    "clubs": [
+      "watford",
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Preview: Wrexham v Rovers",
+    "url": "https://www.rovers.co.uk/news/2026/december/29/preview--wrexham-v-rovers/",
+    "excerpt": "Rovers return to action this evening, aiming to return to winning ways when we head to Wrexham in the Sky Bet Championship. The team make the short trip to north Wales looking to arrest their slump in form following...",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "blackburn-rovers"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Match Day: Stockport County vs Town",
+    "url": "https://www.htafc.com/news/2026/december/29/match-day--stockport-county-vs-town-/",
+    "excerpt": "- Stockport County vs Huddersfield Town; Sky Bet League One - Tuesday 29 December 2026; 7.45pm kick-off at Edgeley Park - Tickets are SOLD OUT for this fixture - CLICK HERE to join us in H Town! We travel to Greater...",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "huddersfield-town"
+    ],
+    "category": "transfer",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "‘The Team Is Growing’ – Martin Ahead Of Orient Battle",
+    "url": "https://www.lcfc.com/media-article/russell-martin-leicester-city-manager-preview-leyton-orient-sky-bet-league-one",
+    "excerpt": "Russell Martin is demanding more of the same from his side in Tuesday’s Sky Bet League One clash with Leyton Orient.",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "leicester-city"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Lions v Pompey on Millwall TV",
+    "url": "https://millwallfc.co.uk/news/2026/december/29/lions-v-pompey-on-millwall-tv/",
+    "excerpt": "Millwall face Portsmouth in the Sky Bet Championship on Tuesday night (kick-off 7.45pm) - and overseas Lions fans can stream the match for £10. The second of three festive fixtures takes place in The Den as The Lions...",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "millwall"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "News: Family Zone & Gaming Room Return Before Wolves!",
+    "url": "https://www.watfordfc.com/news/2026/december/29/news-family-zone-gaming-room-wolves/",
+    "excerpt": "Our new and improved Family Zone will once again be open to supporters before the final game of the year at home to Wolverhampton Wanderers this evening (Tuesday December 29, 7:45pm KO). Sponsored by Seatgeek, the...",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "watford"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Wolves Express | Looking to finish 2026 with a bang",
+    "url": "https://www.wolves.co.uk/news/club/20261229-wolves-express-looking-to-finish-2026-with-a-bang/",
+    "excerpt": "After picking up a point at home on Boxing Day, the latest episode of Wolves Express looks ahead to the Old Gold's final match of 2026 away to Watford on Tuesday evening.",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "wolverhampton-wanderers"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Preview: Iordănescu On Wolves Challenge",
+    "url": "https://www.watfordfc.com/news/2026/december/29/preview--iord-nescu-on-wolves-challenge/",
+    "excerpt": "The Hornets have picked up four points in the last two matches, and our last four games have witnessed a remarkable 24 goals, a home win against in-form Bolton and the team thrillingly recovering from two goals down and...",
+    "source": "Official site",
+    "published": "2026-12-29T08:46:43+00:00",
+    "clubs": [
+      "watford"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Sheffield Wednesday interested in Spurs prospect ahead of the January transfer window",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObklpc3M5NWg5ZHdtSXpDN0g2TFphQktnOUc2TWdwaUdWRGQyRmhxNUxMQW85eGhBMEZkbnRiTE01VWdvVEwyVXBmUExrZ3hmOWMwSmpMSlcxYkFqXzRweEstX1lndGpSQW1lZkVoTUFtMTBsaFB0ZlNPd1hESDZEbmxzWkZIYmly?oc=5",
+    "excerpt": "",
+    "source": "The72",
+    "published": "2026-12-29T08:40:00+00:00",
+    "clubs": [
+      "sheffield-wednesday"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Bromley vs Oxford United | Match Preview",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wMzg2bTBRN0xNWVBoenNMNWF1NVNLWmd0VGUyVHhYRXdPVXBaSjZ4UUxBMGtmWDVLU1VpVGo3VkNOU2s3VnA2aG03dVNZMzR6OHZRSEZqRVRXMXA4U3BPc2Z1Vy1LZmNWM3BKQ0RlUjZUd3pM?oc=5",
+    "excerpt": "",
+    "source": "Oxford United",
+    "published": "2026-12-29T08:16:42+00:00",
+    "clubs": [
+      "oxford-united",
+      "bromley"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Peixoto on Watford and Jimenez's return",
+    "url": "https://www.wolves.co.uk/news/mens-first-team/20261228-peixoto-on-watford-and-jimenezs-return/",
+    "excerpt": "Cesar Peixoto says he’s using the short period of time between festive fixtures to recover his players mentally, as well as physically.",
+    "source": "Official site",
+    "published": "2026-12-29T08:05:00+00:00",
+    "clubs": [
+      "wolverhampton-wanderers"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Head 2 Head: Swansea",
+    "url": "https://qprfc.co.uk/news/2026/december/29/h2h-swansea/",
+    "excerpt": "Fixtures Swansea City Vs. Queens Park Rangers - Tue, Dec 29 2026, 19:45 SWANSEA provide QPR's final test of 2026. Courtesy of Opta , check out five facts ahead of Tuesday's trip to south Wales in the Sky Bet...",
+    "source": "Official site",
+    "published": "2026-12-29T08:00:00+00:00",
+    "clubs": [
+      "queens-park-rangers"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Matchday Guide | Watford vs Wolves",
+    "url": "https://www.wolves.co.uk/news/club/20261228-matchday-guide-watford-vs-wolves/",
+    "excerpt": "Wolves' final match of 2026 will see the Old Gold head south for a Championship clash with Watford on Tuesday evening.",
+    "source": "Official site",
+    "published": "2026-12-29T08:00:00+00:00",
+    "clubs": [
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "low",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Bradford City defender’s warning ahead of return to old stomping ground Blackpool",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUZQOUg0U2NkYm9BVkVCd2x0VGdCUUJCTFJFY0pKbVQzdzJwUGNsU3dtQS01OGd1YXMwV09VTG5mck5oRnNQUEhyUUNHRndJMXk2M2NXLUFTWlNoM1R2WWdycFlhYjFaWXBHYVpFcHlOaS11MWdVLUZFSkpiQjNUbmNVRFZmdjdMWFpuZTJsV2pNS18xMG5sOVVZdExMQQ?oc=5",
+    "excerpt": "",
+    "source": "Yorkshire Post",
+    "published": "2026-12-29T08:00:00+00:00",
+    "clubs": [
+      "bradford-city",
+      "blackpool"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Accrington Stanley roof plans backed despite noise concerns",
+    "url": "https://www.bbc.co.uk/news/articles/cr9338v4qx2qo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Accrington Stanley FC's plans to raise its roof have been given the go-ahead by Hyndburn Council.",
+    "source": "BBC",
+    "published": "2026-12-29T07:28:21+00:00",
+    "clubs": [
+      "accrington-stanley"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Leyton Orient vs Leicester City live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVZUYno5aG9LLXROZ1Ftc05YU3pqRXlGMC1YV3E4LVBYaFRuTTFGZFBnRHBFaFJ2aHRWTkc1VWs4bVhsTDFrS0Jrcm9jUzQtTDFhaktFYnFGanVPTkljTjZDSGljNWZLUEloWGxRYXpOVlZiWDRmY3FBbm42MUdIRkVZd0VzNmhOb2xnN2hpS1lNMWNYOFhpUlVBUUprNlp5UXM2SnVTVWJIR3hjcXhhRmdEa3NNZHh0ZDc4?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-29T07:06:15+00:00",
+    "clubs": [
+      "leicester-city",
+      "leyton-orient"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Karoy Anderson on Blackpool’s momentum ahead of Bradford City hosting",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlRROGFxbTN4NHFGR3dCM0p2YnBDcmlSdGdQc3plYXphSTI0MTRraUxOYWEtam90NUY2VFBiNFhudWIxTDBxdEI4RVZwNUcwekRqTy1YZ1dxY0hqbm1XMUE2M3c2SldXSmdpOENZVG9obDF3VV9iSW9nRFJwTC16YzZ1WlBMU1NTS2Y1UmJSNGdqY3czZ1hGYkE4c2Y3MklvX0V0aEZlQlhXQUFnWXgtNXpzOXYwanJaQXc?oc=5",
+    "excerpt": "",
+    "source": "Blackpool Gazette",
+    "published": "2026-12-29T07:00:00+00:00",
+    "clubs": [
+      "bradford-city",
+      "blackpool"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Martin Drury eyed for shock Premier League role after excellent Huddersfield Town stint",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblhZemtNbFBENl9qQ19yRkgwWFFKOUtwQWc0TGdtVWw5bDBmejFCek9KdDZSWWNuamE0SzhLTElPa3BQVDY4ZFFVTW5WZUlXa2NneVVISGNDOE1PTGhycnBDWHVVZVFJRFNnbXNjYUE1S1RweGpXdnhtbGJJaTBQUm1yUTVvUGJENWFRb2JMSzZFQ25GYlpSWUFKVQ?oc=5",
+    "excerpt": "",
+    "source": "The72",
+    "published": "2026-12-29T06:45:00+00:00",
+    "clubs": [
+      "huddersfield-town"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Wrexham Talking Points: Broadhead and Cleworth fitness",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGY4T3hvNUUxN0x3V0xka01qZTVvT1ViSjltNnVDbDVOUGZweVAzSDJiWWFBVkU5QVZhMmNrLXRBSEZBZXllYlhRd2J1ZUJBdFhKM3ptWHBoWmM2bEVuY3hJLVR5WTdweUxpdzRqeGNrT3pIMWFORHgtci1vSWM5RVRvNk1OQzA?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2026-12-29T06:19:00+00:00",
+    "clubs": [
+      "wrexham"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Bristol Rovers predicted team vs Port Vale: Joe Quigley to earn deserved start as Gas search for rare away win",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGpJLTlmX1FhSVNsYWprdXdiMFVyRlBtcHZWV0N1OFdqYTh5RDFUTW1MTzNkR002WVF6OGNyNkU3cnVEVXdoaG9nV1pPS2FlcHNoMnI1aGlnOC1wTGZ3eHBtQ0FsSTBqb1NvQzBrdGNUSnBEdDhfRnZ3TXhmb0l3OHdJeHZjYzVBcXNfQnVmMzFvS2JqUjJqNWxzcG1qMFhGTFE?oc=5",
+    "excerpt": "",
+    "source": "Bristol Live",
+    "published": "2026-12-29T06:00:00+00:00",
+    "clubs": [
+      "bristol-rovers",
+      "port-vale"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Where to watch Wrexham today? Live stream & TV channel for upcoming games",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzZiRHVRVW1jdEFsb25BRWExZzhIeVR1SE9wdHZEWndMRzV5UFVRb2xXWFg0N0prMHhUWE9EeHl5ajBVU3VrX1Fzd3d0MnF5bXMyUHlLX1F2V2NHb1RHRUcwREtPRF9yU21WeG4ycjBQNE5BcFpXVGF4aUp1MXI1OWxqOFM2UXlCZjZsd01KSQ?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-29T05:47:57+00:00",
+    "clubs": [
+      "wrexham"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Oxford United confirm Aaron Ramsey can talk to Bristol City after 27 games, 1.81 PPG",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vc2FvSk1NOEN6UzI5aVY4MWl0S1NvRnU5aU95OUxNU1RHdmktSWtFUGV2MmZzb3VENmFYWFdOQ2dQMFV4MGdOQjB1Nml0eG8?oc=5",
+    "excerpt": "",
+    "source": "懂球帝",
+    "published": "2026-12-29T04:48:00+00:00",
+    "clubs": [
+      "bristol-city"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Where to watch Charlton Athletic today? Live football streams and TV channels for upcoming games",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnFNNkk4Tl9PZTcxeG9HRWNuamw0bFg2Q3JMZ0ZsYS1CSzMyeFFQOXF0ZEFTY0JlVkdLUC1WY2I4MjdRdGI0Z1Q4R3M3Y1RxVGI1Z2R3bGVMLUE5Qm11eHZVQ1N0UVVJWTRRb2YxUl9rZXI3LWhvQkZ0anF6ejVOUmV6amNCaFl2cl82aW5vZktJY1RvUmJpZ215Zlk?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-29T04:36:27+00:00",
+    "clubs": [
+      "charlton-athletic"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Wycombe Wanderers vs Stevenage: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRm55dFFVaW41amlROHNzUnJBSDVBb0x3SjAxXzB5WTI0aDdtVVlvMlFQYkk5cjlMbGJUQjZIRzIxWlhrTGE5RnRud2hjZEZOS0JJTnNiNGhoR21iNmZNUFFSdjBlWHkzR3FKUWl2TnhaWWctbHBuU3RVTVFCRlZCbWZnNGg0cGpGZWc4SUo4VTU2YlFqWXNaTjNFLUxUMGh0TmVmOW5wUlJuSmoyLWtKNGF1YlBXUQ?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-29T03:06:56+00:00",
+    "clubs": [
+      "wycombe-wanderers",
+      "stevenage"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Wolves fans hand out one 4 as Trippier calls Swansea draw 'unacceptable'",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45UkpPelh3M1k1Y25LaDEyNzVPOE95OF9zZzgtOVhjT2hZWFlidl9DRlpXYkN0SlMzMWdDUWpqbHl3bFBJUnZBV1M4THhENkU?oc=5",
     "excerpt": "",
@@ -15,17 +542,31 @@
     "scope": "club"
   },
   {
-    "title": "Gillingham vs Barnet: League Two stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iZlphX2VzalBWdjJtY200U2xJc1ZhVkhkM043cTJTNnhmYWczZjdCemdRNWwzREpwSS1iUnI2QkJQWnZqTUFNcm1XU053Q3J0UGEySjA0ZzdQbHl1WFU3a3FlQUpoQQ?oc=5",
+    "title": "Match Preview: County v Huddersfield Town",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTJwMzFJXzhOcEp2alJZLVRHLVhmakVCUlFNRjNjNENOd3Jqb3VBT29vdm1EdVZVMDluMmk5OXpZWW4xWFc4WGx4aXI1eTlJREhHR1IzOWNYc2JLZy0tSFRBSlAwVkxOV19HNjZRd1lSQlg2WGdTWk0td0hneTNHM0JkSWZySlk3dGU4akgwR0FRUllJYlhCWkNkMUo?oc=5",
     "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-29T00:59:55+00:00",
+    "source": "Stockport County",
+    "published": "2026-12-29T01:16:26+00:00",
+    "clubs": [
+      "huddersfield-town"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Gillingham vs Barnet live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVdscVRPWG9WNXZLMXhoTElNeDN3dVpVbXpCLWNDR0dmUElCblF1cjBLTzd6UkhraUdaNXZPMHk2SzN0SDFyQURvdkJ2M0tYdnhLUHBjSThCcEhEZE1JMjZCXzJvQ015VXdZb0JwTlhNcF90NUxHc1FfLVFnbk5pOU1aVzJlXzhxWFQ2ZmI0ZkNsTV82bzV5LUhLLTJxOXFtRE5uZVpBMVd5WDNs?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-29T00:31:37+00:00",
     "clubs": [
       "gillingham",
       "barnet"
     ],
     "category": "match",
-    "tier": "trusted",
+    "tier": "normal",
     "division": "league-two",
     "scope": "club"
   },
@@ -58,16 +599,17 @@
     "scope": "club"
   },
   {
-    "title": "Peixoto on Watford and Jimenez's return",
-    "url": "https://www.wolves.co.uk/news/mens-first-team/20261228-peixoto-on-watford-and-jimenezs-return/",
-    "excerpt": "Cesar Peixoto says he’s using the short period of time between festive fixtures to recover his players mentally, as well as physically.",
-    "source": "Official site",
+    "title": "Cesar Peixoto wants Wolves response as he warns of Watford test",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV211NndleGhIRXBMR2FKTmVhLXNaR3pMT29QUWdqalZQVkk0SmJWZlA0RXNlbThrdFFSalowR19mSUpxWlMwbXhpQWhaSWp4N3lGNGtVYVl3WFIxYWc1M1ZVSkNmbDBmUGxEN3I5c1d2UzhJMV9CejV3MFRQQzlnZEVvYUMtOWJUaWpSVFI0UVdLUF9pNVdlUE9YRFM0Ym96SVFhTmdJVHA1SURlSWFtR2QtMHNRRXhjeGdYeHp5UjczbjdEV19KaVlfQVNMWVVZZjUwem5fRjg?oc=5",
+    "excerpt": "",
+    "source": "Shropshire Star",
     "published": "2026-12-28T22:30:00+00:00",
     "clubs": [
+      "watford",
       "wolverhampton-wanderers"
     ],
     "category": "news",
-    "tier": "trusted",
+    "tier": "normal",
     "division": "championship",
     "scope": "club"
   },
@@ -101,6 +643,20 @@
     "scope": "club"
   },
   {
+    "title": "Lincoln City 2026 English League Championship Results",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2dUQ5REVsY0hpb3hmN1hDU0xKTDg3MS10bm9HcXB6U0N1RVVpdDBaS3JHQ2xWSVVFWVBmOEFhWmhhVzNUVG5LdXhZanFId2Q1ZVVSMS1Xc0FRM0trTFJqWXJLeTV5QnphSzFuLWs5d2hoR2R1Y1kyMGJJQU5vc28?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-28T21:59:22+00:00",
+    "clubs": [
+      "lincoln-city"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Bolton Wanderers 2026 English League Championship Results",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjQ2JRZG92aERranQ5MWtBQ1NtQm10ZkJIMFFyeXlzUUlRa0pScnBBWTRPbl9lSTJjc0E0MjR0aFZaRzE5TzNzbERPWE1SamppN242TkZBZVRZZ0JWaTZPOGtjbC1zZnVjZUJqekRfNTFXTVk0ZEszZVR6S1FuSzQ?oc=5",
     "excerpt": "",
@@ -108,6 +664,20 @@
     "published": "2026-12-28T21:56:53+00:00",
     "clubs": [
       "bolton-wanderers"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Don Hutchison challenges Sheffield United stars to keep raising their game",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSVlDZDE1V3NENy1BeTVtdnVCTmNNS01SVTQyZHNzYXg1LXllZDFydkhiVk1Ca1RGMFItZXd6NGhnbGhYVDdoamZFMDdCY2xyWGd5WExnck9KWU5LS1VpcXJPNGpaVWQ1WUhUeWp0TjZGQzJVVWU1MlpSUF9lS05uSG5WZkFPb3lSUHhic1Zjc2FkQmEyZmQtQXJXem5McHFUOVVqSnVqaHpkSWFIZ21ndjBuM0NXbkwzek9tbXF2UWc4V3M1Y0pWMTVUR3lsNzFiOEhuOUVFYjZwMG9lekJ0MXBNbnZOX3BXMklZRHRFWmJfakdoeUlCYzBQcHRmQU1X?oc=5",
+    "excerpt": "",
+    "source": "The League Paper",
+    "published": "2026-12-28T21:53:20+00:00",
+    "clubs": [
+      "sheffield-united"
     ],
     "category": "news",
     "tier": "normal",
@@ -142,20 +712,6 @@
     "category": "news",
     "tier": "low",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Don Hutchison challenges Sheffield United stars to keep raising their game",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSVlDZDE1V3NENy1BeTVtdnVCTmNNS01SVTQyZHNzYXg1LXllZDFydkhiVk1Ca1RGMFItZXd6NGhnbGhYVDdoamZFMDdCY2xyWGd5WExnck9KWU5LS1VpcXJPNGpaVWQ1WUhUeWp0TjZGQzJVVWU1MlpSUF9lS05uSG5WZkFPb3lSUHhic1Zjc2FkQmEyZmQtQXJXem5McHFUOVVqSnVqaHpkSWFIZ21ndjBuM0NXbkwzek9tbXF2UWc4V3M1Y0pWMTVUR3lsNzFiOEhuOUVFYjZwMG9lekJ0MXBNbnZOX3BXMklZRHRFWmJfakdoeUlCYzBQcHRmQU1X?oc=5",
-    "excerpt": "",
-    "source": "The League Paper",
-    "published": "2026-12-28T21:45:00+00:00",
-    "clubs": [
-      "sheffield-united"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
     "scope": "club"
   },
   {
@@ -288,6 +844,21 @@
     "scope": "club"
   },
   {
+    "title": "Rochdale v Salford City: League Two stats & head-to-head",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IR2hEMHRmTkJvS3kwZzBYSkFhSkJsLUFoWDdFTEpuVlBPWlI3Q1Njal9PQnBnYUJjQy1UcXVIQTVkcjhfZEc3Z09yd1J3TWVOb0dXZTR3NFd2d0EyU1NhZXR0SkxvZw?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2026-12-28T19:45:42+00:00",
+    "clubs": [
+      "salford-city",
+      "rochdale"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "Birmingham vs Cardiff line-ups: 2 big decisions",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KV2ZNTzQ4dnA2dDVWZENOZFV5cWp6RldmN1ByZ1pxQW5haGJ4c3hxeHdmRW1YTlJmUmlXZWQwVmhQSTFOdDd6ZEdJZG1YU2lpWGJLb2hkOVdhOUFkSF96Sm9WMEE0RlAtQVExX3B2bEpWd0tUNkE?oc=5",
     "excerpt": "",
@@ -346,6 +917,20 @@
     "scope": "club"
   },
   {
+    "title": "Sheffield Wed vs. Mansfield (Dec 29, 2026) Odds and Spread",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lLTVmLW9UUnJGdWQ5a2I0aWFGM2QyLXF6aVZyWkhrakpQVzJwUnV3RDJqSDNmY0pYVklZQzM0RC1YMmllVHEzUUo0XzJiX1NnemRkSlNqeDNEeEk5ZmY0aA?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-28T19:25:32+00:00",
+    "clubs": [
+      "mansfield-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "EFL preview: Goodbye or good riddance to 2026?",
     "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
     "excerpt": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
@@ -357,6 +942,21 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Walsall vs. Chesterfield (Dec 29, 2026) Odds and Spread",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lV1gzbmZKXzBuNXl1SEdxTWN6b05JRnhUVzBuNWozbEZzN1pSRkYxMV9WREJLUHFjQ2ZzN2tNRTFzLUU0NTFUX0pCaE5TVUtDOG5YQnp1elI1NE42OWpJTQ?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2026-12-28T19:24:27+00:00",
+    "clubs": [
+      "chesterfield",
+      "walsall"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -520,6 +1120,21 @@
     "scope": "club"
   },
   {
+    "title": "Norwich vs Charlton injury news: 2 big decisions",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82M0wxN3FEWHpWN19PVnVNTTVmRjNTZVJQa3JIMXZncnhtYlMxNkotSVYwamJ2a0hjMGNmNy1MLTIwQl90WGJGSHF1VjJTX0x6dHQ1bnNFb0JQUmhUUW9Db0xjUXZhOGFDQzhtQzN4M3BfQ0dzZVUw?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2026-12-28T18:42:01+00:00",
+    "clubs": [
+      "charlton-athletic",
+      "norwich-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Watford vs Wolves line-ups: 2 big decisions",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KZGpoSFlrWGd3LVh5WUF5ODhhVzJDcFFybEpvTFhBVDdndTJqbllvWFpzTTgyWlhpUmFtM1hVeE1EYmJ0YWgzRW56UnRxdHVzLWx0bzdydFhRdmp4OUJac0swa1RkVHhPTF9rNF85NlY?oc=5",
     "excerpt": "",
@@ -623,6 +1238,35 @@
     "scope": "club"
   },
   {
+    "title": "Southampton vs West Ham injury news: 2 big decisions",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5S29QcDF4Zkt4OTg4VVVCVV9CY0ZNbllyWFBkdDY0T2VHR1BBYks0aWZmb0sxVXFQM2hhMTZOcVlpQnREcjdLUEFhUnFSczNhZWVZUDhSTDhjU1V2MjFRRU9IRUxfN2pvWGJ0eTZMV0Z1VHVWOFVNSENOSEk?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2026-12-28T18:12:29+00:00",
+    "clubs": [
+      "southampton",
+      "west-ham-united"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Where to watch Wolverhampton Wanderers today? Live stream & TV channel for upcoming games",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWJYLW9IQnViYjJ4Y1hQOVBjb2wyeFdELS01WjEtYzlqZEpfc0tDUmdBX05BZFhJYVRQRW1Ga3hzX0lJTG5FZXRMamxtRWtoQXIwWWMzNHExaXFHUkxWSU1vUzFLUy1tMW91NnhCaHVlWTdBUV91YUE4bkExU1Zlbm5YM0l6Q2JXLXJxTHlIQl9nYVlxa211MENoVlRrcnFCd3UxWQ?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-28T17:54:21+00:00",
+    "clubs": [
+      "wolverhampton-wanderers"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Where to watch Bristol City today? Live football streams and TV channels for upcoming games",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT0hQc1hKLU1pNGxob2dGSU9fN25JcTJVQ19tYzBRMV9SWWdleDlPbk5RNTdncm54LXRfZ3dsbm1nS21sczhFaFR4TzBIM0otRk54ZWlHNVF2Z1M3U2pnMkJFZUpEb3lSbzdMaFJXbHFUZnRMT3lyaGhscXNmeHYxVFRabTVRbUx0TnpsUk9OUjk5YS1BRUE?oc=5",
     "excerpt": "",
@@ -679,18 +1323,17 @@
     "scope": "club"
   },
   {
-    "title": "Preview | MK Dons (H) - Plymouth Argyle",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CVGR1QUpDOURXZmtLUWd0MUt5Xzl2UDBSZGVRcWxUY3A3NjhJbVd4UmZQakJKVGpTV3BYbUZIU0dzaC10UWFXNkRKVXlaUnpyc2oyekU2dFI?oc=5",
+    "title": "Webb on midweek Walsall clash",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXpsRlBDQTlhN1lrb3VCY3BPaDRBb05ZNHZBaExCR3ZwcHU3a1hJQXZpV3NwSmZ2NjE1ckVuNVNGUTRwdk9NY3dTSWFueGYydHRlODdJYk4zcGkyeTlLRE1MZWRvWmM0SnRRaHFhOGMtS2RheWRnWGw2VEI0TVVhNWpNZ0tFNGRRRDVISXZTZw?oc=5",
     "excerpt": "",
-    "source": "PAFC",
-    "published": "2026-12-28T17:38:29+00:00",
+    "source": "Chesterfield",
+    "published": "2026-12-28T17:40:21+00:00",
     "clubs": [
-      "plymouth-argyle",
-      "milton-keynes-dons"
+      "walsall"
     ],
     "category": "news",
-    "tier": "normal",
-    "division": "league-one",
+    "tier": "trusted",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -781,6 +1424,21 @@
     "scope": "club"
   },
   {
+    "title": "Wrexham vs Blackburn: 3 big calls and our prediction",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DdVE3aFV1YmJuSjlWYXAtVUFmYmVtcXZOek5lSm5wRnFjOXVKZDcyUVR4OXRQOFFXb2MtRTlORVVzZzBHLXRBcmFlNHhBdEVnN2NBcWJxT0I0ZUQzT0ozY0Z2MmZtd19yVllqbUE0Tk41V2s?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2026-12-28T16:57:28+00:00",
+    "clubs": [
+      "blackburn-rovers",
+      "wrexham"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "A Quiz at Christmas - The Talking Wednesday Christmas Special",
     "url": "https://talkingwednesday.podbean.com/e/a-quiz-at-christmas-the-talking-wednesday-christmas-special/",
     "excerpt": "Let's take a break from the usual SWFC life to do a Christmas Quiz and reflect a bit on the year! Big news for Talking Wednesday, we are now doing merch! Check out - www.dexteritybox.com - NEW CLOTHING! FOLLOW THE...",
@@ -867,6 +1525,20 @@
     "scope": "club"
   },
   {
+    "title": "Where to watch Sheffield United today? Live stream & TV channel for upcoming games",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTY5UHJEX3IwQURhaWZCUS1HZjB6ZHQ2VmVTRkZTUHc5dWVaOTY2WGZ1RjRHQUtYdDNiU3pGR1hJUk03ODFZLXo3WWtaV2x5blJxMXRPV3NaQTNkUU5LNTNFcXRleThlTTFCMlRyeGNCd2llY0lQUmlqNVVjWTlELWJQRkt3ekNXUjJHWE15ZFNXaWdQSm56VURETQ?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2026-12-28T16:26:07+00:00",
+    "clubs": [
+      "sheffield-united"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Are Arsenal's forwards costing their defence?",
     "url": "https://www.bbc.co.uk/sport/football/videos/c81ddgwdq6lvo?at_medium=RSS&at_campaign=rss",
     "excerpt": "Mark Ogden thinks Arsenal's forwards are costing them defensively",
@@ -892,6 +1564,21 @@
     "category": "match",
     "tier": "trusted",
     "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Preview | MK Dons (H) - Plymouth Argyle",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CVGR1QUpDOURXZmtLUWd0MUt5Xzl2UDBSZGVRcWxUY3A3NjhJbVd4UmZQakJKVGpTV3BYbUZIU0dzaC10UWFXNkRKVXlaUnpyc2oyekU2dFI?oc=5",
+    "excerpt": "",
+    "source": "PAFC",
+    "published": "2026-12-28T16:18:23+00:00",
+    "clubs": [
+      "plymouth-argyle",
+      "milton-keynes-dons"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -1424,6 +2111,21 @@
     "scope": "club"
   },
   {
+    "title": "Huddersfield Town vs. Sheffield Wednesday Live",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42OHZ3Y1h2Q0tieDN3TFB3dmhQTmRDS0hkbVNrSy0xUm5zQktzSVlaNWNMVXJoOGhpRk5RNTUyZzNUUnNzYXpiUTU5QTIyV3N3VktVbTE5ZVdNcXR2WlE?oc=5",
+    "excerpt": "",
+    "source": "CBS Sports",
+    "published": "2026-12-28T14:29:52+00:00",
+    "clubs": [
+      "sheffield-wednesday",
+      "huddersfield-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Wolverhampton vs. Millwall Live",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1icUZyYjB2MEZDMzJjN1dhTjd0aGpzcGxtU2FpRVNtMUxldWpXYlZvaWZwLUJKcUxORXZrYVdwS2FKUHkweEZBZFJyVnU1NXNuUW1CcndJNy1BTl9aQXc?oc=5",
     "excerpt": "",
@@ -1438,18 +2140,17 @@
     "scope": "club"
   },
   {
-    "title": "Huddersfield Town vs. Sheffield Wednesday Live",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42OHZ3Y1h2Q0tieDN3TFB3dmhQTmRDS0hkbVNrSy0xUm5zQktzSVlaNWNMVXJoOGhpRk5RNTUyZzNUUnNzYXpiUTU5QTIyV3N3VktVbTE5ZVdNcXR2WlE?oc=5",
+    "title": "Where to watch Southampton today? Live stream & TV channel for upcoming games",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3ZrdXlqbEtUbFdSY1FNUHRWMTl3NE1WUFBTMWhNajBQMXBzQ1ZyakVHaTd2ODdaUEEwOE91OGR4SFdVaWZIbWphVjJXOXd2OWdnbktsdkszemFKOEJCUk5GLWNmb1BNdW5EYmdFRzZuMmVxR01uMUdFRzdOYjJreUF2Z3YyaC1Kb3NqYWpCaWlVRTVD?oc=5",
     "excerpt": "",
-    "source": "CBS Sports",
-    "published": "2026-12-28T14:29:52+00:00",
+    "source": "Goal.com",
+    "published": "2026-12-28T14:28:57+00:00",
     "clubs": [
-      "sheffield-wednesday",
-      "huddersfield-town"
+      "southampton"
     ],
-    "category": "match",
+    "category": "news",
     "tier": "normal",
-    "division": "league-one",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -1766,6 +2467,21 @@
     "scope": "club"
   },
   {
+    "title": "York City vs Fleetwood Preview: Team News & Prediction",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWExpMjBHREVXMnRVNjJTRTNyRDNrUkNrMzlkSmNDaTUxaklHazNxQVJwVHZBVDdSYWZCeHB5WGdvbmJxelNSTUZUMS13MXNJSy1VZm5mdG5Nc1NTX1VycVNrN3NKVjZSUHNqSUp6Z2tfaXo4M080RERMYVVVU0RjQ2xjTkVNX3gyd1FSTjdIbnY?oc=5",
+    "excerpt": "",
+    "source": "The Stats Zone",
+    "published": "2026-12-28T12:50:00+00:00",
+    "clubs": [
+      "fleetwood-town",
+      "york-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "Pick of the stats: Bristol City v Stoke City",
     "url": "https://www.bbc.co.uk/sport/football/articles/cj755zgrgg42o?at_medium=RSS&at_campaign=rss",
     "excerpt": "BBC Sport highlights some of the key stats and facts for the Championship meeting between Bristol City and Stoke City.",
@@ -1781,7 +2497,7 @@
   },
   {
     "title": "Bolton 0 - 0 Doncaster (03/17) - Game Report",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2tMRE9VS2VvMFljVjZzQkhrU2N4VlgtSkpBb245TUp2Z0ExaTllVGNQSWJCM05WRmZXWXJybTc3MHBzUmdSc1FQSUFhQ21PRi1ZcEFtOTlmVFhTQ2M5dFhhbkZNR2Rhd3p6Qmt6Ymc0WDg3Vk1NeEpVV2h0WTBHWWhXdG9oYUZsMUNHYVBDTFhSMlFkYnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVS1RRW41bTMtR1F4YmZMekNqMDhCUnJoV0VpRk1ERnVvVFBMX2tWT1p5M29lamFERkhHZS1vZmZfZkF6dVRVU1puQUFXZ0xSdDBqQk5ZTW01blZ2bEtBblYtQjluSmdtWGM0WUcyRzZWNXh6Vjh0R21xTVFWWnhVUUNoZ0NWZjFBbjRBcGR6cEpOZW8?oc=5",
     "excerpt": "",
     "source": "365Scores",
     "published": "2026-12-28T12:48:21+00:00",
@@ -1998,7 +2714,7 @@
     "source": "BBC",
     "published": "2026-12-28T12:02:20+00:00",
     "clubs": [
-      "arsenal"
+      "brentford"
     ],
     "category": "opinion",
     "tier": "trusted",
@@ -2454,20 +3170,6 @@
     ],
     "category": "match",
     "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Matchday Guide | Watford vs Wolves",
-    "url": "https://www.wolves.co.uk/news/club/20261228-matchday-guide-watford-vs-wolves/",
-    "excerpt": "Wolves' final match of 2026 will see the Old Gold head south for a Championship clash with Watford on Tuesday evening.",
-    "source": "Official site",
-    "published": "2026-12-28T10:00:00+00:00",
-    "clubs": [
-      "wolverhampton-wanderers"
-    ],
-    "category": "match",
-    "tier": "low",
     "division": "championship",
     "scope": "club"
   },
@@ -2932,21 +3634,6 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Rochdale v Salford City: League Two stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VNVVVcVBBMnpmLV9YLS0yS2ptb0dzb3p5STJFc3BKaU5UVDREUHlLRWluZVJFX1J2NkRicDM4U1hvN183dEx6a05MeXdlc09VMkk3YUZ5ZXVMeUViRFhpR2VYZw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-28T03:42:10+00:00",
-    "clubs": [
-      "salford-city",
-      "rochdale"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -3776,20 +4463,6 @@
     "scope": "club"
   },
   {
-    "title": "Where to watch Sheffield United today? Live stream & TV channel for upcoming games",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTY5UHJEX3IwQURhaWZCUS1HZjB6ZHQ2VmVTRkZTUHc5dWVaOTY2WGZ1RjRHQUtYdDNiU3pGR1hJUk03ODFZLXo3WWtaV2x5blJxMXRPV3NaQTNkUU5LNTNFcXRleThlTTFCMlRyeGNCd2llY0lQUmlqNVVjWTlELWJQRkt3ekNXUjJHWE15ZFNXaWdQSm56VURETQ?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-27T19:33:35+00:00",
-    "clubs": [
-      "sheffield-united"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Colchester United vs Crawley Town",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzExMndnd0luZUYzTE5HREc0ZFE5U09GNExKY1BsRVRTZHBmVzk3Qm9TR19aUy1UdmlyZFBTZmEzZGJfaUJnUVg3RVNoUDJtLUhLUEpQcFFxUlQ5VVIxWlRKYzV5dDZNS214b01iaUNtazI2WmpJOTI2eG45LVZfMFhWY3FFV1JkdkluMmtLbTVZV0tQOG54NFpZRkM4QQ?oc=5",
     "excerpt": "",
@@ -4290,20 +4963,6 @@
     ],
     "category": "news",
     "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Where to watch Wrexham today? Live stream & TV channel for upcoming games",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzZiRHVRVW1jdEFsb25BRWExZzhIeVR1SE9wdHZEWndMRzV5UFVRb2xXWFg0N0prMHhUWE9EeHl5ajBVU3VrX1Fzd3d0MnF5bXMyUHlLX1F2V2NHb1RHRUcwREtPRF9yU21WeG4ycjBQNE5BcFpXVGF4aUp1MXI1OWxqOFM2UXlCZjZsd01KSQ?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-27T14:20:03+00:00",
-    "clubs": [
-      "wrexham"
-    ],
-    "category": "news",
-    "tier": "normal",
     "division": "championship",
     "scope": "club"
   },
@@ -5012,20 +5671,6 @@
     "scope": "club"
   },
   {
-    "title": "Where to watch Wolverhampton Wanderers today? Live stream & TV channel for upcoming games",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWJYLW9IQnViYjJ4Y1hQOVBjb2wyeFdELS01WjEtYzlqZEpfc0tDUmdBX05BZFhJYVRQRW1Ga3hzX0lJTG5FZXRMamxtRWtoQXIwWWMzNHExaXFHUkxWSU1vUzFLUy1tMW91NnhCaHVlWTdBUV91YUE4bkExU1Zlbm5YM0l6Q2JXLXJxTHlIQl9nYVlxa211MENoVlRrcnFCd3UxWQ?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-27T10:49:13+00:00",
-    "clubs": [
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Charlton Athletic vs. Southampton: EFL Championship Match Highlights (12/26) - Scoreline",
     "url": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxNTFJ4X2lReThZQ1pDZVhZNy1qaWtSWGpiXzRRUnhiR0ZLZzhWbGJlVktOSnFVWmtRajBZd2w2VE5pbjI0UnpVdi1YdjAyc2FvOHQ0UVdfX3AtZ0JUeWRGSk53dS02WU41R0Z3TkxkT3lSUFZrZU9RM19fUmdBM0ZWUlRMWFRJWmIzeGVTWkc5NzJ4NlhRR0QwVm1FbWh4N0o4YlBEZGZXLWN1R2dzVXg1a05FbjhjTFM4YndqXzZSQ2V2UGMycEZpVTdoSERBMHFkOC13SVNzTlJDaFF3RGFUdXBqX1hQMXdKSTI4RHRnaVJkakZGeGl1b0dSUnRTb2Rjd3lUSjVfWnJSWjY2dVNlRkFGY1dfeGF1czk3NEhoUnNScmR6Y0lFN0NMVnNNaHNmT2pRdFFUeTRVY1REdWRKcThpek9tVFRLNDFGam9aM1hVc2d3R01iSGk2aEZxTGtjRU1yczJSbHk1OWk3Rk1lMGVHUGd6M1RKb0Y4ZzMwXzhKaGVZQlV1eGdhZlY0LUdEclVMY3pMX2tBRUkyVHRWbXhyQUpvd1hsYWw5VXJqbGhsMkdyM3N0V2JlekJVSVFOYnNIVS0zZDV0OWNTUi0wLVZsSVc3em5Yb2ozQWZzMUcycW9CRWFoVjl4dzREb1JXR01rZG1BM2pSd1FLMEdadWdVWGZoMF9sTEUyQy1nX1pOaE9IRHBwMGNNUTd4VU9XMHZJX05DSWY0aVFzUzFmUEMwRjB1RGFFZ0E0Zmt1ejJ4cE0yQzc5d2xwVXBodGpDcUdpaXE3dWRtLUVzWnVyUHVtN3lzQU1Zd0dDQW95eG1OQm9SSWJJWms1WTdwTHdTVzI0c29kSzNuejB2TmoySDZzQWc4c1lxM08xR3Q0NnJjZTlwbVAzalNldmgwdlNBc3hTMVdCOHRuNGtpemliTWF3WTREYmZtUkxFLVA0RTIwX1QwLVBDb1Y5Mzl6dHc1dWxzV1djLTk2QW41MEpvV0RSME5nMHU5RVEyWE9CeXBEbXU4U282Z0JNeTlWbTRPODVpS2FyVDFWaEt4cWI1Mld4YmFlV0hZWmNSZFdLSHBrY0dPampvOWl5dUNjb3FwYmlhTnUzSG5OMVh1YjFWVlN6eExFNHYxNHAwVHdfMzU?oc=5",
     "excerpt": "",
@@ -5678,20 +6323,6 @@
     "category": "match",
     "tier": "normal",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Where to watch Charlton Athletic today? Live football streams and TV channels for upcoming games",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnFNNkk4Tl9PZTcxeG9HRWNuamw0bFg2Q3JMZ0ZsYS1CSzMyeFFQOXF0ZEFTY0JlVkdLUC1WY2I4MjdRdGI0Z1Q4R3M3Y1RxVGI1Z2R3bGVMLUE5Qm11eHZVQ1N0UVVJWTRRb2YxUl9rZXI3LWhvQkZ0anF6ejVOUmV6amNCaFl2cl82aW5vZktJY1RvUmJpZ215Zlk?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-27T08:05:01+00:00",
-    "clubs": [
-      "charlton-athletic"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
     "scope": "club"
   },
   {
@@ -13371,422 +14002,6 @@
       "leicester-city"
     ],
     "category": "transfer",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Stoke vs Wrexham Championship Match Centre",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGcxVW1DOF8yaTlFV0xGNWVKVS1tTm05RXVzOTA5SGRsZ0ljSVNmQ3VELVlncktydE5YRHZNVW1aak9qd2F1cTF1dTNyTFNvT01PcElRT0hDcmluTHRXNHdnNkVpZnV6MWJXQnFuVUQxRW50WmVFNk1BUXM3Uk9ySFFR?oc=5",
-    "excerpt": "",
-    "source": "Dave.Sport",
-    "published": "2026-12-25T10:28:52+00:00",
-    "clubs": [
-      "wrexham"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Read Alfie Devine's Exclusive One and Only Interview",
-    "url": "https://www.pnefc.net/news/2026/december/25/read-alfie-devine-s-exclusive-one-and-only-interview/",
-    "excerpt": "Ahead of tomorrow's Boxing Day clash with Derby County, you can read an exclusive interview with PNE's No.7 Alfie Devine inside our matchday programme, The One and Only. You can read a snippet of the interview below...",
-    "source": "Official site",
-    "published": "2026-12-25T10:18:00+00:00",
-    "clubs": [
-      "preston-north-end"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Travis Binnion warns of Huddersfield threat ahead of Blackpool’s Boxing Day clash",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekE5OFBoZXhDLVVVblJ0LWxicTJUSDQ4M0hjMldrZHlqMkNtdUd0TUxLZmNaNWVuMEdkVUszRnA2UnN1UDBYeDVqSEozMXJOYkItYk00Q2lMaHhPQWZsNHhSSEZPMGdxd05pVzBGMDV5RDREcThRWmUyeWZUdjZ4akphM1UySUlFdlVubnJBSUZZbnF4aTRPVXYwbzhmMEhPT2d0aVRCR1BSYUczZ240ZW9FRmhRV2xTaGZ3VUZpOWkwRS1vdDZUVmtDaw?oc=5",
-    "excerpt": "",
-    "source": "Blackpool Gazette",
-    "published": "2026-12-25T10:00:00+00:00",
-    "clubs": [
-      "huddersfield-town",
-      "blackpool"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Burton Albion vs Sheffield Wednesday Predictions Saturday (3pm KO)",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0NWUFFBRkxoRUlObDAtWVc1d1V6WkVJSkdoei16WU0zTTVFWWpBNFl4cmhBRE5udjhMWjZLbmdWaGk2R2t4ZU95Nm44M0lZSFJLV1d6OGpYRlRhSmktMGtUb0w3Z2I0M2R3RmxLVU5LMHdwZG0xZUxRMFVlOTdTWTlCU0tRYnBIOG9QMEtNS1hTRFZTMHVuQ19YVHczUnZaaDhGY3pR?oc=5",
-    "excerpt": "",
-    "source": "Squawka",
-    "published": "2026-12-25T09:50:14+00:00",
-    "clubs": [
-      "sheffield-wednesday",
-      "burton-albion"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Preview: Rovers v Birmingham City",
-    "url": "https://www.rovers.co.uk/news/2026/december/25/preview--rovers-v-birmingham-city/",
-    "excerpt": "Rovers return to action on Boxing Day when we welcome Birmingham City to Ewood Park in the Sky Bet Championship. The battle against the Blues is our final Ewood encounter of the year, and Rovers will be hoping to see...",
-    "source": "Official site",
-    "published": "2026-12-25T09:30:00+00:00",
-    "clubs": [
-      "blackburn-rovers"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "A Christmas message from the Chairman",
-    "url": "https://www.wwfc.com/news/2026/december/25/a-christmas-message-from-the-chairman/",
-    "excerpt": "Dear Wycombe Wanderers supporters, On behalf of everyone at Wycombe Wanderers, I wish you and your families a very Merry Christmas. A few weeks ago, we drew 2–2 twice in three days. Against Bradford, we fought back to...",
-    "source": "Official site",
-    "published": "2026-12-25T09:28:00+00:00",
-    "clubs": [
-      "wycombe-wanderers"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Leicester City vs AFC Wimbledon Predictions Saturday (3pm KO)",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWndnVl96N0NtSndpYjdOdDAzemNvcFlWSEpVejF4S3NNaDVXZzFLQmF2aURIaFNaTUxTeEJ4azJwclZMOTlBUGluMHN1MUk3RDEwT3k2cldYTlB4QzFkQmZMdFpsQjI3OHN4eUlPWHpLRi1aWFpFLXJBcmYtYjg3Tnp0X2pSQ3lWcXpvOHRFZDU0MVV4MDBNUHhxbDVYcFdCU1E?oc=5",
-    "excerpt": "",
-    "source": "Squawka",
-    "published": "2026-12-25T09:06:47+00:00",
-    "clubs": [
-      "leicester-city",
-      "afc-wimbledon"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Christmas Day Football: A Leicester City Tradition",
-    "url": "https://www.lcfc.com/media-article/christmas-day-football-leicester-city-tradition-heritage",
-    "excerpt": "Club Historian John Hutchinson looks back at the days when Christmas Day football was a fixture of the festive calendar, tracing a tradition that spanned more than 60 years.",
-    "source": "Official site",
-    "published": "2026-12-25T09:00:00+00:00",
-    "clubs": [
-      "leicester-city"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "In memoriam 2026",
-    "url": "https://www.pnefc.net/news/2026/december/25/In-memoriam-2026/",
-    "excerpt": "Ahead of tomorrow's Boxing Day fixture against Derby County, we will remember all those who have passed away in 2026. Just before kick-off, we will display the names of those who have lost their lives and observe a...",
-    "source": "Official site",
-    "published": "2026-12-25T09:00:00+00:00",
-    "clubs": [
-      "preston-north-end"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "News: Iordănescu On Bravo, Ngakia, Bove & Vata",
-    "url": "https://www.watfordfc.com/news/2026/december/25/news-iordanescu-players-portsmouth/",
-    "excerpt": "Watford Head Coach Edward Iordănescu discussed members of his squad ahead of the Boxing Day trip to Portsmouth (Saturday December 26, 3:00pm KO). Read below to see what he had to say. Iker Bravo \"I'm proud of the...",
-    "source": "Official site",
-    "published": "2026-12-25T09:00:00+00:00",
-    "clubs": [
-      "watford"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Gomes | 'We’re capable of going on that run again'",
-    "url": "https://www.wolves.co.uk/news/mens-first-team/20261225-gomes-we-re-capable-of-going-on-that-run-again/",
-    "excerpt": "Rodrigo Gomes is hoping to deliver three points for the Wolves supporters this Christmas with the forward determined to help the Old Gold get back to winning ways in the Championship.",
-    "source": "Official site",
-    "published": "2026-12-25T09:00:00+00:00",
-    "clubs": [
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Inmemorium 2026",
-    "url": "https://www.pnefc.net/news/2026/december/25/inmemorium-2026/",
-    "excerpt": "Ahead of tomorrow's Boxing Day fixture against Derby County, we will remember all those who have passed away in 2026. Just before kick-off, we will display the names of those who have lost their lives and observe a...",
-    "source": "Official site",
-    "published": "2026-12-25T09:00:00+00:00",
-    "clubs": [
-      "preston-north-end"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Bolton Wanderers vs Burnley predictions for Saturday (12.30pm KO): In-form Bolton to down winless Burnley",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlVoRm9RWG1xSGwtQUxqbnF4TVppNEh5RUpOM0FfUkVXcGVJN0E2bWxlTDdvdHRYNmJWMzA0MURMbF8wUmFwdW9qeGdkbGFMQl9aR1BrX0VMTElDd1cxT2NDTFRUMnk1YmZGTXVGT29VZi1rZXN3c1JrZHBpZWFXZkJSaERmWWdDQkFzanRNT3BYYW41OGc?oc=5",
-    "excerpt": "",
-    "source": "Squawka",
-    "published": "2026-12-25T08:57:04+00:00",
-    "clubs": [
-      "bolton-wanderers",
-      "burnley"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Fleetwood Town Handed EFL Transfer Ban and £2,000 Fine",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjZDTkVRRmlkTG9nYUx2b2U0OGZNVEZGWHNxM3o2SjRPXzg0X2JWdmM3bkdGdHJMZFBKYjdFZC1YNTY2bUR1UkVycjN1MGlHM19YWlR0aGhJZnJ2WUZMR1djUi1ObDZMbmVjQ05SZng0X084M0ZDNHJXQ1BaTHBPSm9HZHMxMGsycGFn?oc=5",
-    "excerpt": "",
-    "source": "JournalArta",
-    "published": "2026-12-25T08:44:55+00:00",
-    "clubs": [
-      "fleetwood-town"
-    ],
-    "category": "transfer",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Portsmouth man set for Fratton Park exit: Bradford City and Oxford United must react",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFotZWtSWlR2MkJyVEkwQmZaM2ZWU0VlUDROU3B0eF9uTWd2SnAwX2hVOHlOMDY4dlc1bHZfbVV6U2UwYThIZmxBWmxNRWpGTnFYUVVwQ1pKZTV1cDNsWkVaNmJXRktaSkNMellJaDhLWVdsMTlaeWhROXhzRTJRWlpjLWhKbTNYTEFFSmMycEEybXpMUFNtdTQ1ZjVvajhmdWhJbVgtRnZlMVB1T0pfbVZpaw?oc=5",
-    "excerpt": "",
-    "source": "Football League World",
-    "published": "2026-12-25T08:30:12+00:00",
-    "clubs": [
-      "bradford-city",
-      "oxford-united"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Arsenal-slayer Fleetwood Town hit with shock transfer ban following pre-match meal payment blunder",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSl9FVUlFOWl1ZDY0dXNFSFUwSzB1NTRuS2kyaUdBa3A2ME1kR1lvZnY4VE1heTJhcUpydFZHc0pqeFUwc3VKQ3ZEbE5ESS02ZklkdTd4NDVxN3RPOTZlY096Qm1OS3dwY1JxYlU5bU5XT3pVdGhwYklLTlR0NVNyS21ZMGNDbDZ2aUtSS3RFVnZkYWQ3dWZURjZ0Q2h2OUkweG1qZ0Nuc0JMVm9KUjUw?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-25T08:01:49+00:00",
-    "clubs": [
-      "fleetwood-town"
-    ],
-    "category": "transfer",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Hoopy Christmas",
-    "url": "https://qprfc.co.uk/news/2026/december/25/hoopy-christmas/",
-    "excerpt": "FROM everyone at QPR, we wish all of our incredible supporters a very Merry Christmas! Thank you as always for your continued support. We look forward to another full house at MATRADE Loftus Road against Bristol City on...",
-    "source": "Official site",
-    "published": "2026-12-25T08:00:00+00:00",
-    "clubs": [
-      "queens-park-rangers"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Wolves Express | Christmas Day special",
-    "url": "https://www.wolves.co.uk/news/club/20261224-wolves-express-christmas-day-special/",
-    "excerpt": "Wolves Express celebrates Christmas with a special festive episode on 25th December.",
-    "source": "Official site",
-    "published": "2026-12-25T08:00:00+00:00",
-    "clubs": [
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Remembering Mel - Christmas 2026 🧡",
-    "url": "https://www.themillers.co.uk/news/2026/december/25/remembering-mel---christmas-2026/",
-    "excerpt": "",
-    "source": "Official site",
-    "published": "2026-12-25T07:57:00+00:00",
-    "clubs": [
-      "rotherham-united"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Bristol Rovers & Portsmouth landed Arsenal’s title-winner – he then saved lives after retiring",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2ZvcFlDdFdNZ1ZQbEpWMG8tX2xOYnZOcGI0UTc2TVVLNVZ5bFVvTEYwSFN1THRjSWVITEItX2l3emRWZEJNYTR0U1ZFeEs1MTA2bEhxMFlQdm9zdTkxNF8yV20zOC12UnpuRlVzQWdTcGIxT1VYUDhpWkQxUi1VOWxveU13UVpBX21NN3hTS25IcHBCYlRGb19QWjRHajk5WklwLW91QWp1bkFjSkhnTTI3b1FIWjRvRkh4TzdKdkZmZw?oc=5",
-    "excerpt": "",
-    "source": "Football League World",
-    "published": "2026-12-25T07:45:12+00:00",
-    "clubs": [
-      "bristol-rovers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Merry Christmas From MFC",
-    "url": "https://www.mfc.co.uk/news/2026/december/25/merry-christmas-from-mfc/",
-    "excerpt": "Merry Christmas from MFC! We wish you and your loved ones all the best for the festive season, and we look forward to seeing you very soon.",
-    "source": "Official site",
-    "published": "2026-12-25T07:00:00+00:00",
-    "clubs": [
-      "middlesbrough"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Leicester City predicted XI vs Wimbledon on Boxing Day",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclRXMEZucXNPcE9iaUM2ay1lXzNQUWtXTXBDazlKY0VFOVJLcmx3S2hUN3VRZmpNdnhpSXBMZnRTRjlWQzJLV2VWdk5EMElUMklXVUlxTXVmTmhyenVoTk5va2U0ZVczQURScFdBYkMySXBjNl9tNjBxU09fTXpkWDVxSFlPQ1EwcGt5VUpSSnk5RWpXSjRn?oc=5",
-    "excerpt": "",
-    "source": "Leicester City News",
-    "published": "2026-12-25T07:00:00+00:00",
-    "clubs": [
-      "leicester-city",
-      "afc-wimbledon"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "West Ham Talking Points: Areola Back, 2 Norwich Bans",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFQ0VVozaHlEaVhEVXE3MjF1NzBOYjQwZ2ZmaWR0VFI2d0g2Ujc2UVFRRXJ1NHB0VUM2YTNhWW5UN1RwRXVCWHRpSG1CWUI5aEo0LWY1c1pacjRnaW9oWjRaMy10Y0JFaEYtQy1oMzJjbjh5YjhtZjVyeDVMTUJPLUxIYlNhX1dY?oc=5",
-    "excerpt": "",
-    "source": "Dave.Sport",
-    "published": "2026-12-25T06:44:00+00:00",
-    "clubs": [
-      "west-ham-united",
-      "norwich-city"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "EFL pundit gives verdict on Charlie Savage’s Reading future amid Bradford City transfer links",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObnlsTmFtVWlrT01RRGJvd0FtTEEyTElkRVlEcmRvU292V0N5ZVFObjlnTDU2MS1FSEtKVHQ0ZEt3NGxQTmNyZDlxMDFySEVpejM1N2wwWXhRSkZZOGlJRk5CVm8yTzB2d2JUOHVfalF4eUt1bVVYQ0o4YnBoMXpjWmdKeG1fT3ZJdW54LWFDMG15RUhUby05UkJDenVpbW1DWkVvYWw3RUJfNldaNFRZOQ?oc=5",
-    "excerpt": "",
-    "source": "Reading Today Online",
-    "published": "2026-12-25T06:32:51+00:00",
-    "clubs": [
-      "bradford-city"
-    ],
-    "category": "transfer",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Eom Ji-Sung hits 10 attacking returns as Swansea, Stoke and Birmingham face festive Championship run",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80clFVWVE0Qmc4dTNGMjdHcWhFR3JtbW9ZWFlUQlBYdVNvX1h5U3RMUGE3cUc4NHNKeGp0TGVnMHk4WWZMUlo2REV0eUFtUEE?oc=5",
-    "excerpt": "",
-    "source": "懂球帝",
-    "published": "2026-12-25T06:19:00+00:00",
-    "clubs": [
-      "swansea-city"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Barnet vs Colchester Prediction: Score, Form & Team News (26 Dec)",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTURtQmhydTZCXzI3REo5R2t5SFdTbWljNjNHSm5yUUdDOVhiUG9vbzF5dGdVR0Jwd2V3UW1kUl84bGFHTmFzdTJXandZcm1lekQtSlRvcFg0WnlwN3BaNTJlNmtMSDRsYmg1NzkwanczVS1GaGhwTF9md2NTcWhfcVlFM3ZvMWdQcFVnUXNn?oc=5",
-    "excerpt": "",
-    "source": "Footboom",
-    "published": "2026-12-25T06:10:03+00:00",
-    "clubs": [
-      "colchester-united",
-      "barnet"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Merry Christmas from everyone at Rotherham United",
-    "url": "https://www.themillers.co.uk/news/2026/december/25/merry-christmas-from-everyone-at-rotherham-united-2026/",
-    "excerpt": "Everyone at Rotherham United Football Club would like to wish our supporters, club partners and sponsors a very Merry Christmas. We would like to take this opportunity to sincerely thank you for your continued support...",
-    "source": "Official site",
-    "published": "2026-12-25T05:07:00+00:00",
-    "clubs": [
-      "rotherham-united"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Hollie & Fudge: Christmas Crackers!",
-    "url": "https://shows.acast.com/64abd7bfd593820011a68d78/episodes/hollie-fudge-christmas-crackers",
-    "excerpt": "Dan and Hollie tried their hand at doing some actual radio in the build-up to Christmas, and here's all the guff in between the songs – because obviously, we'll get done by the copyright police! We thought it'd be a bit...",
-    "source": "The Wednesday Week",
-    "published": "2026-12-25T05:00:00+00:00",
-    "clubs": [
-      "sheffield-wednesday"
-    ],
-    "category": "fan",
-    "tier": "fan",
-    "fan_kind": "podcast",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Preview: Mansfield Town vs Barnsley - prediction, team news, lineups",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVDM2Q05tdlFtTFh0Nm1Fa08tZFlhM1ZTeS1rVWdOd0NIU0oxajhIaGt0WkdxaXdxQmNVTEtRZUw2ZDdBXzExa2pLazZPMjJkMXRONTdkdVBPaGdFYWFlSmp5NWlGZ2JqR1lGQ1hZWmFqZkZfUVpDSlRDVFgxa1A0ZFJKREdsOGJ6NlBCd0luVnV5bjNrd0k4ZlEyV00yQlNNMjIwdGlFTGM3YUFvSlQ5UTNuRFJtd1FIcWo0ZGVPSVU?oc=5",
-    "excerpt": "",
-    "source": "Sports Mole",
-    "published": "2026-12-25T03:59:00+00:00",
-    "clubs": [
-      "mansfield-town",
-      "barnsley"
-    ],
-    "category": "match",
     "tier": "normal",
     "division": "league-one",
     "scope": "club"
