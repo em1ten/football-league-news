@@ -38,6 +38,18 @@
         "position": 3
       },
       {
+        "slug": "liverpool",
+        "played": 18,
+        "won": 9,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 29,
+        "ga": 19,
+        "gd": 10,
+        "points": 33,
+        "position": 4
+      },
+      {
         "slug": "leeds-united",
         "played": 18,
         "won": 8,
@@ -46,18 +58,6 @@
         "gf": 27,
         "ga": 14,
         "gd": 13,
-        "points": 30,
-        "position": 4
-      },
-      {
-        "slug": "liverpool",
-        "played": 17,
-        "won": 8,
-        "drawn": 6,
-        "lost": 3,
-        "gf": 24,
-        "ga": 17,
-        "gd": 7,
         "points": 30,
         "position": 5
       },
@@ -74,27 +74,27 @@
         "position": 6
       },
       {
-        "slug": "aston-villa",
-        "played": 17,
-        "won": 7,
-        "drawn": 7,
-        "lost": 3,
-        "gf": 31,
-        "ga": 23,
-        "gd": 8,
-        "points": 28,
+        "slug": "chelsea",
+        "played": 18,
+        "won": 9,
+        "drawn": 2,
+        "lost": 7,
+        "gf": 37,
+        "ga": 30,
+        "gd": 7,
+        "points": 29,
         "position": 7
       },
       {
-        "slug": "chelsea",
-        "played": 17,
-        "won": 8,
-        "drawn": 2,
-        "lost": 7,
+        "slug": "aston-villa",
+        "played": 18,
+        "won": 7,
+        "drawn": 7,
+        "lost": 4,
         "gf": 33,
-        "ga": 30,
-        "gd": 3,
-        "points": 26,
+        "ga": 28,
+        "gd": 5,
+        "points": 28,
         "position": 8
       },
       {
@@ -218,18 +218,6 @@
         "position": 18
       },
       {
-        "slug": "ipswich-town",
-        "played": 17,
-        "won": 3,
-        "drawn": 4,
-        "lost": 10,
-        "gf": 18,
-        "ga": 35,
-        "gd": -17,
-        "points": 13,
-        "position": 19
-      },
-      {
         "slug": "crystal-palace",
         "played": 18,
         "won": 3,
@@ -238,6 +226,18 @@
         "gf": 23,
         "ga": 41,
         "gd": -18,
+        "points": 13,
+        "position": 19
+      },
+      {
+        "slug": "ipswich-town",
+        "played": 18,
+        "won": 3,
+        "drawn": 4,
+        "lost": 11,
+        "gf": 18,
+        "ga": 39,
+        "gd": -21,
         "points": 13,
         "position": 20
       }
@@ -298,13 +298,13 @@
         "date": "2026-12-30"
       },
       "ipswich-town": {
-        "result": "D",
+        "result": "L",
         "gf": 0,
-        "ga": 0,
-        "opponent_slug": "brentford",
-        "opponent_name": "Brentford",
+        "ga": 4,
+        "opponent_slug": "chelsea",
+        "opponent_name": "Chelsea",
         "home_away": "H",
-        "date": "2026-12-26"
+        "date": "2026-12-30"
       },
       "sunderland": {
         "result": "L",
@@ -361,13 +361,13 @@
         "date": "2026-12-29"
       },
       "aston-villa": {
-        "result": "W",
+        "result": "L",
         "gf": 2,
-        "ga": 0,
-        "opponent_slug": "leeds-united",
-        "opponent_name": "Leeds",
+        "ga": 5,
+        "opponent_slug": "liverpool",
+        "opponent_name": "Liverpool",
         "home_away": "H",
-        "date": "2026-12-26"
+        "date": "2026-12-30"
       },
       "manchester-city": {
         "result": "D",
@@ -397,13 +397,13 @@
         "date": "2026-12-30"
       },
       "liverpool": {
-        "result": "D",
-        "gf": 1,
-        "ga": 1,
-        "opponent_slug": "hull-city",
-        "opponent_name": "Hull",
+        "result": "W",
+        "gf": 5,
+        "ga": 2,
+        "opponent_slug": "aston-villa",
+        "opponent_name": "Aston Villa",
         "home_away": "A",
-        "date": "2026-12-26"
+        "date": "2026-12-30"
       },
       "fulham": {
         "result": "L",
@@ -416,12 +416,12 @@
       },
       "chelsea": {
         "result": "W",
-        "gf": 3,
-        "ga": 1,
-        "opponent_slug": "coventry-city",
-        "opponent_name": "Coventry",
+        "gf": 4,
+        "ga": 0,
+        "opponent_slug": "ipswich-town",
+        "opponent_name": "Ipswich Town",
         "home_away": "A",
-        "date": "2026-12-27"
+        "date": "2026-12-30"
       }
     },
     "form": {
@@ -471,8 +471,8 @@
         "L",
         "L",
         "L",
-        "L",
-        "D"
+        "D",
+        "L"
       ],
       "sunderland": [
         "W",
@@ -517,11 +517,11 @@
         "D"
       ],
       "aston-villa": [
-        "W",
         "D",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "manchester-city": [
         "D",
@@ -545,11 +545,11 @@
         "D"
       ],
       "liverpool": [
-        "W",
         "L",
         "D",
         "W",
-        "D"
+        "D",
+        "W"
       ],
       "fulham": [
         "D",
@@ -560,9 +560,9 @@
       ],
       "chelsea": [
         "W",
-        "W",
         "D",
         "L",
+        "W",
         "W"
       ]
     }
