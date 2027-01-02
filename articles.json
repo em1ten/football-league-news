@@ -1,13 +1,28 @@
 [
   {
-    "title": "York City 1-2 Salford City",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGd1V0pDNzJSZnlyNWRpRXVXamIzWGFHLXhVZU1zdXZJYXZEYmhIcFR3UGs4OE9rNm1JOUpNR0JQczJMY2ZEeWVJa3RncVFxYUZQNFNPeC0wVkMxMEkwbXFOYURFRFBVdEczM2JwUll1REMzR1hLRnhtMmM5N0ZaLQ?oc=5",
+    "title": "Swansea City 3-1 Charlton Athletic: Zan Vipotnik nets as Swans cruise past Addicks",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE50TFplM3c4ZnhXLUVnaG9GTi1zZFRFUlZsd0xjZWFxX1dHbjRKNl85Y09TQ1FWdDl5QVU0c00xd0kyZWc5MkZtUWstMnBhU2RndjFIOE94UkpoN01XUXMzVk9Ld0puaXpRVnlkNmttOGFBWkRNOWs4RVAxcjJONW1FdXJHNUdIWkVwYTZJWlpDNVd3bGZnTW1mVk9rN2ExakpHNmR5ODZobm5GTUctdFQzZVkwcmVwYXZmcWR1bzNKY1FULS1wbVF3?oc=5",
     "excerpt": "",
     "source": "Google News",
-    "published": "2027-01-01T20:25:21+00:00",
+    "published": "2027-01-02T01:11:59+00:00",
     "clubs": [
-      "salford-city",
-      "york-city"
+      "charlton-athletic",
+      "swansea-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Rochdale 0-2 Colchester",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5laWFJbXlpWlBSdXpNdG1YTUxjRU9XallUb1RfXzRVcnZwelJBeGJQeXJFT242VkJKWmx1aDFKelJOWUpyTGJWQ1BUT2tjLTZHZmdNamo4clBPUWVrcUNneFY3cjhIdHM5a05NaHB2VmU3dklvWjc2ZG1MNDE?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T01:05:18+00:00",
+    "clubs": [
+      "colchester-united",
+      "rochdale"
     ],
     "category": "match",
     "tier": "normal",
@@ -15,14 +30,74 @@
     "scope": "club"
   },
   {
-    "title": "Accrington Stanley 1-0 Shrewsbury Town",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdk9JODIzX3VxU0Z0NUxGWnZ1cWdpN1owZjN3U1VrbDRjYlUzVFhaTlhXd2F3clNKTU1NcmRxTmtDWmhubjgyWUV2YzMzMnhXOVRLOVZtekIyNUhfZjBpMUtLeEZKZlFmaF9rY3lNZWxQbzZRRDAwLUc3bDhnTUJsS2h4RC1LZlJNbVdPU2Z6NXM?oc=5",
+    "title": "Newport County 2-0 Barnet",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zNFZ6UnZ6SWxVOXJsN0dCcUU4el84aG5HTHVoWEd2ZzdFQ0dwZlNuM3lnV1MzS3JaSjFkUWFfVTdMNk9MOFlqN3dxWF9KaWc3WFdBVnZVS2xwdkhhd2hpVTdVVE5YSm1FSnVFVjlkYW1wWVN4ZGJWTHEtT2ZEWGs?oc=5",
     "excerpt": "",
     "source": "Google News",
-    "published": "2027-01-01T20:23:14+00:00",
+    "published": "2027-01-02T01:05:17+00:00",
     "clubs": [
-      "accrington-stanley",
-      "shrewsbury-town"
+      "newport-county",
+      "barnet"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "West Brom 1-0 Stoke City: Callum Styles steers Baggies to narrow win and second in the Championship",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNME83OTZXRS1KSTBVbFpDZFdURi1tN05QS3QydTE1YnhOVEw5Z2diMEp5QnRST1dDUEpBU2llRnItRVY1cl84a2tQRlVwRy1IR2hGemJudDk0ZTU3UXZINDZyRDY0aVVhRVVQMEFoNzU0RHB6bkNGUjNoV2h4eGhCNVZfbWNyd2diZXg4Qm1BOXEzUFoyN3F4MlllcGVlRW5LLU92Mzk3SE9yQjlTR3AzN0FJdlBQOE5Ta0QyVFV4Q21MTG9rcEFQeTNzN2VqNk00UEdwd1M2OXlpSlpEdGZmSg?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T01:01:22+00:00",
+    "clubs": [
+      "stoke-city",
+      "west-bromwich-albion"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Bromley 1-2 Stevenage",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RaW9SLVF5WmpHamNIY1BZSmlEQ0hkSk5VbEVhMVhzTHlaaVNwQ0RUS3lJS0hnTzUxTjZjRVlJZVBkeTlHMnZGTFpvdWdHNGZfb2JldkFWYnNMc3VZUTZWVjNWYkJkV2NxSXJQU19EZ2FEUkVJTl9HWDFR?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T01:01:22+00:00",
+    "clubs": [
+      "stevenage",
+      "bromley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Leyton Orient 1-0 Oxford United",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3Z6cTNVcGR5YXlGb3RTa0JYZk5HTW9xdjM4VWVVbUZqZDM4VEZWUXdyZ25WVmxMNXN4NHg4M0FOQ0JDa1p6VTQzb1pmNnJSWUVSS0dwbWQzY2RHMnU3QUQxZ0M3dklIUWFJUHhZNmJzSjliMUZCUl9BOWNGY1hLcTVyUHFHSms?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T01:01:21+00:00",
+    "clubs": [
+      "leyton-orient",
+      "oxford-united"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "York City 1-2 Salford City",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGd1V0pDNzJSZnlyNWRpRXVXamIzWGFHLXhVZU1zdXZJYXZEYmhIcFR3UGs4OE9rNm1JOUpNR0JQczJMY2ZEeWVJa3RncVFxYUZQNFNPeC0wVkMxMEkwbXFOYURFRFBVdEczM2JwUll1REMzR1hLRnhtMmM5N0ZaLQ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T00:55:25+00:00",
+    "clubs": [
+      "salford-city",
+      "york-city"
     ],
     "category": "match",
     "tier": "normal",
@@ -34,7 +109,7 @@
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPSFEwUDdleUdtVXJIbXM2aExSSjdJUHZieUFxWTRIVThOeUlMUkVYMDVmVnNhSzB5QlBqMU55MVBJYVowQU9rN1k2WE9nVk9kTUtXRmtiQ09mRGtxLVM2TWpMYkNzWThFeEpib3hEYnJja1hZbGcw?oc=5",
     "excerpt": "",
     "source": "Google News",
-    "published": "2027-01-01T20:20:45+00:00",
+    "published": "2027-01-02T00:50:55+00:00",
     "clubs": [
       "milton-keynes-dons"
     ],
@@ -48,7 +123,7 @@
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wRGFYMXFkUEdvV1dHZE40MW14U3B0TUFiVTRzd3otN1NDakF6Vl9YSExSb2VRclBMY2tMbW9KTXRCZHB6UEFXaE13VmJyUGM1ME83NzhKTjgzUDgwRGF5SVI2VEZGQ3hfSkxwM2l5LXBfLWFGVW5YMUFfRlc?oc=5",
     "excerpt": "",
     "source": "Google News",
-    "published": "2027-01-01T20:20:42+00:00",
+    "published": "2027-01-02T00:50:54+00:00",
     "clubs": [
       "blackpool",
       "doncaster-rovers"
@@ -63,7 +138,7 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMldWZk1LMjhuVENwOXgyeFVVZ0JxekJXZlkzMFVnTG45bHNiNWJaU3lGYVF2YXREdlk4TXh3X04tdWlnSWI3blRSUEdmWTU1MWNPSUo4SklVVHZlUlQyWnF4Ti16UlQ2eFZmOXlhMFNNMXlVT3J0UzRUTFNPcG1XZQ?oc=5",
     "excerpt": "",
     "source": "Google News",
-    "published": "2027-01-01T20:18:44+00:00",
+    "published": "2027-01-02T00:48:59+00:00",
     "clubs": [
       "peterborough-united",
       "afc-wimbledon"
@@ -71,6 +146,668 @@
     "category": "match",
     "tier": "normal",
     "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Middlesbrough talking points as Preston North End rout cements Championship lead",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObjVCc3ZoWUpfX2FMQ0RZN0FQY0VhamR1Z3pLWjBxU211WnJzLUxFMk1yUlFzTzZNN2hEXzlBb05JVEY4S3h1YXJRNmVXak1Ga2lpUGJSOEo1MENaQU9TdzVZMFlmRDI4ZDh5bUtJLWVpWVhDT2NRMG51VE1nUFVQa2FSTF84anNXMHAzdkY0Qm0ybF8tNzlDTzBrM0VrQklvcFpSTW9KWVBPb2dkWHNySy0xS3ZVcUpEXzdoODJwckZGV3JxV2lTby1LbVFuZ3BzTS1Cb0JWVzlLT0k?oc=5",
+    "excerpt": "",
+    "source": "VAVEL.com",
+    "published": "2027-01-02T00:44:12+00:00",
+    "clubs": [
+      "preston-north-end",
+      "middlesbrough"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Southampton 2-1 Cardiff City: Ryan Manning double steers Saints to victory",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzE5QTAzeFlNbnpHYzQ4OFJxYmRGa2REbi1tdHliUFBCX0VxOHhhSnpmN0lPWDhTZm1lcEJsZzVZNGtGNUFHRDZEd09UQ1JyRVlJNGpLR3VnM2ZjWVh3NmJKM25GM25KcjdTY29kRWFENWVFQ2hYdzM5M1lEX3JDc1pyVzVXMnJ6aG9pMFhjMVQ3RlREZlM5S08zLVRIV2ptcEswdFpVbThHU2NXSXF6MEc0VjFUNlNHLWl0enRPZw?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T00:42:16+00:00",
+    "clubs": [
+      "cardiff-city",
+      "southampton"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Bristol City 1-2 West Ham United: Mohamadou Kante scores late winner for Hammers",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1labmlUalFSbHEtRmFhdnkxdUVMSkIwbE1GVEhvUlpZRFNxNjZUM2dSYTdieVZ4aWNkbGtORFlpR0lRMHY0cDdyYjlzcGs5NmRKTk14V3U3Z2N5a2d1LUNqaXdDMkIwT1Y0STh5OUcxRFZuMFRObUZCQm02Q2xSU1RXd2h1QV9DNU9YbDI5d0stRFdORG85TERkZXE5T2NZX0pGZkpnckxJX3BnTUZMdnZQdm90ODVmVVo1WEVhR2lfMmRJYmZZ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T00:38:24+00:00",
+    "clubs": [
+      "west-ham-united",
+      "bristol-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Sheffield Wednesday 1-1 Huddersfield Town",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaWZqV1VQVC1mVVV0OGNHcmNGTTNkRk9kRXBxUEQtY1QyUkNXYklQa1VBQmwtaG5vb2ZNRmhDdkR6bkpIUzRsOXM0QlVGSXJ1ZldWdkpib0xKUEcyQkhSbEY0TkVsQUlXbTNUdXpVcjA3MHk1cXlNMEJ0ckIwM0ZLWGZpMm84bzV4VjdzLXNsd3V1R2N5RDlCcmVvNE5uaDYyRjVPamUtS0tPdDd0d1ZncmlJYXJNdnpkdS1xbi01ckI5T0E0c1J3MXFzcUZFaE1WUkE?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T00:33:11+00:00",
+    "clubs": [
+      "sheffield-wednesday",
+      "huddersfield-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Rochdale 0-2 Chesterfield",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3d0Q1bmZVNHAzUWM4ekk2OE9fTDh6OFJ5MzUwSlF4cjYyMDNJcVR1V29oUDM0T0NYZFFYblB0Nkl6SU84Z3VxZTJ5MUdZUnZfYnZGZmFIVWZmNHpERUhJVEhWZw?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2027-01-02T00:21:32+00:00",
+    "clubs": [
+      "chesterfield",
+      "rochdale"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Walsall 3-2 Cheltenham Town",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUlOYW9pdXhYaktJLUNrU3pCdGlVNWFvdnpDV1p6NV9NY05yaFRpUDBpemd3NkFheXdLMXBUVUJKR09zTUVfZGlsNXJFeWxOUHVQUFBtM1NMRk9RQ0NzdWVURW5mWE9Jc3B0T2NXOXRCNVpZUVpGcGtKeUM0QzM2QUh3?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-02T00:16:05+00:00",
+    "clubs": [
+      "cheltenham-town",
+      "walsall"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Replay | Burnley V Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-video/replay-burnley-v-sheffield-united-2",
+    "excerpt": "",
+    "source": "Official site",
+    "published": "2027-01-02T00:00:19+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Wycombe Wanderers 0 Leicester City 2",
+    "url": "https://www.lcfc.com/media-video/wycombe-wanderers-leicester-city-extended-match-highlights-sky-bet-league-one",
+    "excerpt": "",
+    "source": "Official site",
+    "published": "2027-01-02T00:00:00+00:00",
+    "clubs": [
+      "leicester-city"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Highlights: Boro 7 Preston 1",
+    "url": "https://www.mfc.co.uk/news/2027/january/02/highlights--boro-7-preston-1/",
+    "excerpt": "Fixtures Middlesbrough Vs. Preston North End - Fri, Jan 01 2027, 15:00",
+    "source": "Official site",
+    "published": "2027-01-02T00:00:00+00:00",
+    "clubs": [
+      "middlesbrough"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Burnley 4-2 Blades - full match video",
+    "url": "https://sufc.co.uk/news/2027/january/01/burnley-4-2-blades-video/",
+    "excerpt": "Fixtures Burnley Vs. Sheffield United - Fri, Jan 01 2027, 17:30",
+    "source": "Official site",
+    "published": "2027-01-01T23:59:00+00:00",
+    "clubs": [
+      "sheffield-united"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "French media: Oldham Athletic to announce Kyle Vassell signing",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54ZWRKdE5HRkEwcXZCTnkxMzc5QVEtWVUzY3lUVzVDX0xucUlvU0hjRE1TcDVWVmtUeHFOYm1FVU02S0JXc2lRbnZPSUhKVDFEQ1NfbEl3SQ?oc=5",
+    "excerpt": "",
+    "source": "懂球帝",
+    "published": "2027-01-01T23:59:00+00:00",
+    "clubs": [
+      "oldham-athletic"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+    "source": "BBC",
+    "published": "2027-01-01T23:51:39+00:00",
+    "clubs": [
+      "everton"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Walsall stun Cheltenham Town in League Two comeback inspired by Reece Smith brace",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjlabkQ5a0s5bmVxR1phR2JsbE5lMkl6UHYwc1ZfNEdsek41ZEdzc0sweWFTTXgwdHJLeWY5TkpYTEVIMmxUekVidTBqVG5qcGhwcXBDVWtuSjlxMzRtSGZBUFVTRkZkNlhnNktnR1JZa2tpWlFKWGhGVms0bHhWNzdtOWlHWnRaR1FOVVlDZHBWNmxzRGcwVm44bzFONUJoX1k4N0c2MnpkY3FWVUNSSm95bEdOcFYyTFNSVQ?oc=5",
+    "excerpt": "",
+    "source": "VAVEL.com",
+    "published": "2027-01-01T23:34:19+00:00",
+    "clubs": [
+      "cheltenham-town",
+      "walsall"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Wycombe Wanderers 0-2 Leicester City",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0Rmc0aHBVWlBCVWZWNVg3OGJxNDJVOXBuWTN1bHNRV2FxLXJ5bmdIWW5hNVp6cE5fLVFsbk1CRHhQYW1wS3VVLUtWU2lmZG5mb3VmTFNrc3JZRklTeDU3WkxnMA?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2027-01-01T23:32:29+00:00",
+    "clubs": [
+      "wycombe-wanderers",
+      "leicester-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Southampton v Blackburn Rovers",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQkZXWlg3dDhvcDBNY3JaQ3hZd1ZwRlhyRVNLckNuTG1ZSnNFZTRBQ0R4TUJNSkZCQVQxUC1ORGlyMGF4dU1uT3dpT3ExQUZKX212SFl6SldEY1JYdGM5dDRDNjlKWmxZcVREdlBxZFRoeGg1aXM3czVMRzNxdmtScmlZbjRtN2N1NFM1a21EcFBFUm01NjRSYnZtaFdWX0tBcVM3YXE0YVdGVktwbDZRa1Rzc1Y2eVFJWUh2dFd6QzlZR1BUelVvejUtUnU?oc=5",
+    "excerpt": "",
+    "source": "Kayo Sports",
+    "published": "2027-01-01T23:31:35+00:00",
+    "clubs": [
+      "blackburn-rovers",
+      "southampton"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+    "source": "BBC",
+    "published": "2027-01-01T23:17:56+00:00",
+    "clubs": [
+      "arsenal"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Match Gallery: Coughlan’s early goal wins it at Vale Park",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXE3ZC1yeUwtNkY4M1VoRDBDTHMwZVoxUldTR3RNMEdQbU1NZW9oSlBFbjl6ZDhwaVBnVmZ5X2I3MDdJOXJfN2k5UnBaYm8zMlhLNjFMSm1zUm5nSXg2WmVQN0VJVlZURHBWZDJ0aUYwek43b0JjbDRWX0JDa3hQWnE4aURodkM3R3AxVkpqOHJLUQ?oc=5",
+    "excerpt": "",
+    "source": "Fleetwood Town",
+    "published": "2027-01-01T23:17:20+00:00",
+    "clubs": [
+      "port-vale"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Burnley v Sheffield United",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNek9sYjBCZ1lkd0hxU2k2Uk9UNGdPazdHUVQ5WWg0bWNrdU1UMGJwci10X2k1eVVuMlE1VlpTZXlKNW1ZOWJ4a2Eya05pdmxaaGZacTdnN1M0Ukd6NXRvTmhhajREcjFVZW5hWFVNWkl5cWlnazVJdG9Jc3pBRnRfVmdYVmFBZHY4MVNaOEQ1NWpxXzlidUhOcHktbE1DWVpOeFZvX2x6azQyV2xJNnhGM1VyUnFvcVQxdGZzUy1ISkNWaXBpZWpUNTF6dHQ?oc=5",
+    "excerpt": "",
+    "source": "Kayo Sports",
+    "published": "2027-01-01T23:15:48+00:00",
+    "clubs": [
+      "sheffield-united",
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "My family received death threats - Calvert-Lewin",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+    "source": "BBC",
+    "published": "2027-01-01T23:00:55+00:00",
+    "clubs": [
+      "everton"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Aaron Ramsey starts Bristol City reign with defeat against in-form West Ham",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0IxR05SNnNJNEtzT0dvQmxvTzNkLVpicm1jaVVtYkt5QzdnVnNkS0lPN2VlOEdfT3FWXzNTOEM1WTBDR0ZVUllXeERtZ3VIMGF0Q3l4RktLWUlhV3ZBWUw2R1lndVVvMTFsNE9GQ3JJSkRONnREY1E1dl9lSE5UWE5teld4aXdYczBHcXpIeC1aRDU1S2Z2Ym1Ed3RDc2hjcWJ4a2RzTVZ3VUFaWUZrX2JYeFpsRGdxR3N1VUgzN0xuVHhZVGtqaW05STk1a25meUZsS29namtNSnN4STNaaV83UVN2eGtCSU1XNQ?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2027-01-01T23:00:42+00:00",
+    "clubs": [
+      "bristol-city",
+      "west-ham-united"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Wilder reflects on Burnley defeat",
+    "url": "https://sufc.co.uk/news/2027/january/01/burnley-reaction/",
+    "excerpt": "Chris Wilder expressed his disappointment with United's second half as the Blades let a strong position slip in defeat at Burnley. United had a two-goal advantage at the break thanks to Jordan Ayew and Romelle Donovan...",
+    "source": "Official site",
+    "published": "2027-01-01T23:00:00+00:00",
+    "clubs": [
+      "sheffield-united"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Everton have been in more difficult positions before - Moyes",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+    "source": "BBC",
+    "published": "2027-01-01T22:55:23+00:00",
+    "clubs": [
+      "everton"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Burnley 4-2 Sheffield United: Clarets match 2026 home win total with New Year's Day fightback",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pwdDh4ZEJqYlNpNEVrU3RScnl6RjNnekppV3BSOUZ5ZG1PUE1qaEJwdlptNnpudVZjQmFVWmdZc0c5MXk2MmhoM2tjZnBqNGpjMGJDNExhYnhhLXJ3LW0yemNvZnpQREFiVlVmcjJXQ2kzSEJicUowTmphT0NWRmhSWDR1LVBoZlByOV8yMDFlS2Y1VWljNlhMRURsbWxPYm03YUU2NFlCWGR2ZEozUFpSWXBwTzU1bDdjR3Vqd0tFcldWQlFkUGhGVjRZMDVVZTI3WVd4bw?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-01T22:49:36+00:00",
+    "clubs": [
+      "sheffield-united",
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Barnsley vs Notts County live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZjZpUmF4blhoeFJJbklvbno5cHg5YUg3TGdwaERTMXRNTFNCUkVSellqQkNKTGZQdUlvbVlsVFBURVE1SVB2azcwZDVfQ2NOT0hnOFB5OWhaWHlmYm1lV3RRWEE0dm1tOGlmVHNSbGRBd0hwT2R6NVV0VHBXV2JZMDZnZnJZRlhseFV0X3Jlc0pWYXBQSU9GTUhoSEtaelpDNlB1aklkbkRBTTMybVhiRnJn?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T22:47:52+00:00",
+    "clubs": [
+      "notts-county",
+      "barnsley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "I'm happy to have Calvert-Lewin - Farke",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "source": "BBC",
+    "published": "2027-01-01T22:46:49+00:00",
+    "clubs": [
+      "leeds-united"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Leeds beat struggling Everton to jump into top four",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+    "source": "BBC",
+    "published": "2027-01-01T22:39:12+00:00",
+    "clubs": [
+      "everton"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Posh boss calls Wimbledon win his side’s best performance",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMWprVUlSTjVseWp1NG5DTDJWNENwdFhDLU4tRmN6cGJ2cnAyR2x6VjVYaDI2Mi1xcFVQNXRmMWJ1UHl0aGVlbTV3QUZ2WXhHWmJRLWVncWwwSGt0bG50b09WdDFoN2FfTjdCaWdiSFNsMjAtaWRPbkUzYjBvTkdsX0t1WlEtRVFlOFBUYjJPMHRMa0lFQ2dQQ19MeVJLV1hndDZxamh5bUxZeV9YVXRodGxWdXFkbHlrMkxoTlFaLWd4a2MzYWNWR1V2TlotOVpG?oc=5",
+    "excerpt": "",
+    "source": "Peterborough Telegraph",
+    "published": "2027-01-01T22:38:00+00:00",
+    "clubs": [
+      "afc-wimbledon"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Burnley v Stoke City",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZklJb25xbTlFOVZ5TW4xWGs1d3NKbGptdEkxMlhObGNtYVh0TVgyanRTNlZQRXpOM1RlTTJQVnpLT3RJeUUxZkV5UXZBc2g1OEpWUnpxaXBRcE92a09tR19fMnBqaFdKQ0NSX2xTWHE2YWxhcWpVV21tblJEYmpPaW1POTdKb0hFZmdPTGE1azVGdS1obkcxZURtdGNNRHBtV3NjVnVEODIwUQ?oc=5",
+    "excerpt": "",
+    "source": "Kayo Sports",
+    "published": "2027-01-01T22:29:47+00:00",
+    "clubs": [
+      "stoke-city",
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watford (A) in pictures",
+    "url": "https://qprfc.co.uk/news/2027/january/01/watford-pictures/",
+    "excerpt": "THREE minutes. Three points. Ilias Chair's unconventional early opener ended up being enough to earn QPR victory at Vicarage Road on New Year's Day. Shutterstock 's Michael Zemanek braved the baltic conditions alongside...",
+    "source": "Official site",
+    "published": "2027-01-01T22:21:30+00:00",
+    "clubs": [
+      "queens-park-rangers"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch AFC Wimbledon vs Peterborough United live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWZ5NFpWTzRaSTR3RERNSUF4S2tHUjZNRTRybFhTTDRTMFRsUVJlamQ3cWRxTzBveThrTTJyZnR4VFZMMUhaRDJBUGRVTGZJdGtvUlZFd3JMN2hhR0FEa3JMV3paU0Q1WmhCeFNUbHNyRnY2QWJROXdaZE1FNlJzRTFzRUQ5VXhrWGdSeURhcl9GeUJCWGRTVXZtSnNoY0FPckxoY2VYUHZLTGNCMlQxY05SbWNDTDBEZndBZGJ6NVBTUQ?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T22:16:52+00:00",
+    "clubs": [
+      "peterborough-united",
+      "afc-wimbledon"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Josh Laurent | Reaction | Burnley V Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-video/josh-laurent-reaction-burnley-v-sheffield-united",
+    "excerpt": "",
+    "source": "Official site",
+    "published": "2027-01-01T21:57:59+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Fabio Celestini | Reaction | Burnley V Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-video/fabio-celestini-reaction-burnley-v-sheffield-united",
+    "excerpt": "",
+    "source": "Official site",
+    "published": "2027-01-01T21:57:53+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Moyes' Everton in trouble on and off the pitch",
+    "url": "https://www.bbc.co.uk/sport/videos/crz99yk0l8geo?at_medium=RSS&at_campaign=rss",
+    "excerpt": "Everton fans turn on their team which are likely to face a relegation fight",
+    "source": "BBC",
+    "published": "2027-01-01T21:46:34+00:00",
+    "clubs": [
+      "everton"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "Sheffield Wednesday League Table 2026/27",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MNmRxR3FFZTJRT1VqbVEwOHdHTnVOLUlGZFpCYWh0ZXhOb014bklRdU5qN1VWRDhjaWFsUmowQmdlX2ZxTTZORjRSblRTZXVBVzE1bHlkOEtEUF9sMmxEVzlXRGFGMldfTV9tSA?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2027-01-01T21:36:50+00:00",
+    "clubs": [
+      "sheffield-wednesday"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Millwall 2-0 Wolves: Mathis Servais double extends Lions’ unbeaten run",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55Vy1UTVlPSkJTZmF3U1NSMzdHcWlxZmdaTnluSDRVU1dtdXBPZDNjSU96UUNCT0JUVVBuNGczUzN6Z1RBX1pFRUVsMDFKZENrVUZabTdQSUpxV1V5T0tfVW9sd2hpVFlD?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2027-01-01T21:30:00+00:00",
+    "clubs": [
+      "millwall",
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Cesar Peixoto questions penalty in Wolves’ 2-0 defeat",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aNzBrWFJ5T2pvUkowRmVRS29idjR0WlF6TW5rMm1fT1FWMm4xSE90WDJiMXBvdVh5MlZQZG9TMVR6b1ZNcVMzd2puVGZTb3JPcU1iVGlNUHpBajZRTXZ1enBhZV9LeFRYa0piYUJLWHc?oc=5",
+    "excerpt": "",
+    "source": "Dave.Sport",
+    "published": "2027-01-01T21:14:44+00:00",
+    "clubs": [
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Highlights | York City 1-2 Salford City",
+    "url": "https://salfordcityfc.co.uk/news/2027/january/01/highlights-york-city-1-2-salford-city/",
+    "excerpt": "Fixtures York City Vs. Salford City - Fri, Jan 01 2027, 15:00 Salford City moved to the top of the table on New Year’s Day following a second-half comeback against York City. Brendan Wiredu headed home the equaliser...",
+    "source": "Official site",
+    "published": "2027-01-01T21:05:00+00:00",
+    "clubs": [
+      "salford-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Carabao Cup draw LIVE: Semi-finalists learn opponents after minnows Fleetwood face Everton",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbjlrWkpNa2RGR1NfWG54WDk1SUtaQ2VoNXYzQjRxaWt1LTJKeVBsVUg3bkNuUWV4VVhJN3VJLXYwRDhFYjRYZ0NkZUwwdndjRjBxRUNQenhrRmJHaUwxZ1d6eURYU05WNG9WNkhBNjhQSms0R0JiX1FDS1NZWHBQc2RBSlMwRWdYQXF6eFQ2S2p2aFZmckFIZDZoSW93djlWblBqV3hnOTcxUXZSZWJGLTRTNUc2d2d3aEZGclh3el81TXY4bTRZaWIzcC1fUzVPOGRyaTRlaE0zMG5qUkRiQ3I0Zjh2VnY5bnBrN2YzMk9salZnSUNR?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2027-01-01T21:02:53+00:00",
+    "clubs": [
+      "fleetwood-town"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Celestini's Post-Match Points: Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-article/celestinis-post-match-points-sheffield-united",
+    "excerpt": "Head Coach reacts to victory over the Blades",
+    "source": "Official site",
+    "published": "2027-01-01T21:00:00+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Barnet vs. Grimsby (9 Jan, 2027) Postponed",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCZjFGRkRlbDNuUS1Zd0ltMjdDM01Rd2c1TkJ3X2FjZkVXN1BkVXNtOThuMGdGWFhXejV2WVdqay1wUTBNdHFpQzFlOFVkZFVSclF4emh1WnZ4c3ZMbjl6LTBzRTM?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2027-01-01T20:57:19+00:00",
+    "clubs": [
+      "grimsby-town",
+      "barnet"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Port Vale vs Fleetwood Town live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaVNzUmJrT3V1dEJGS1RxRU80THJ6aWhQeU5RV0tzTE5LWEV3TnVVekFSb0RvTVdBUkNlN0liWXIyOXBlMnMxbTI1Nm5DN0JoNmk4M3JmVjd5NDBKbnFJQzFRQW5TSFRrdmVneVBDa3d4bkdiaE5ITEhOSzFZcFp1eVd3WlNmWGtNT1NfV0lab01VckpUbUVTQ3hlLWtnWUF6b0k0Slg5VXU3V05faXVhak1qZFpUZw?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T20:52:21+00:00",
+    "clubs": [
+      "fleetwood-town",
+      "port-vale"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Laurent's Post-Match Points: Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-article/laurents-post-match-points-sheffield-united",
+    "excerpt": "Midfielder reflects on Turf Moor win",
+    "source": "Official site",
+    "published": "2027-01-01T20:45:00+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "MK Dons leapfrog Reading in League One play-off race as Paterson and Will Dennis star",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHhLRUpTeFc4TGFvaTlMRUtreWF3cHBDWk02cmpnUklFTDUzOUhmd2xwakdNeFFLRXV4eWZTYWNzdk9HQlNVeGhoY3RTRTZuZnh3X3FZbzluLTMxRWFHdGlmNURrbTR5MUVCeVZFb0FCTHlJa0ZORkhXTDlvVkRGaUlPcTQwODR3RkYwa0hHVXk0VTM4XzBTaHlId1Z6VGR6VC11M3dORVZKaGhpdF9oRkdkMkc?oc=5",
+    "excerpt": "",
+    "source": "VAVEL.com",
+    "published": "2027-01-01T20:44:17+00:00",
+    "clubs": [
+      "milton-keynes-dons"
+    ],
+    "category": "news",
+    "tier": "low",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Highlights | Burnley V Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-video/highlights-burnley-v-sheffield-united-2",
+    "excerpt": "",
+    "source": "Official site",
+    "published": "2027-01-01T20:32:12+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "West Ham have approach to sign EFL star turned down by Championship rivals",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSC1jd2twb0ROSHJId0hxc3VWWGFPSzRYZE9qWkdJVllXQ0xaQnBPYlhiNUtMVGF3QVFvQnpVdDFBeHZqeXBwLVY5ZXJUOUg1MW5wWmxRNEthY0FBakpsSEJtQTJvZGdkUHZTUFRQcE44RXhtbXphODAxamlydUxRbkU5dw?oc=5",
+    "excerpt": "",
+    "source": "talkSPORT",
+    "published": "2027-01-01T20:26:15+00:00",
+    "clubs": [
+      "west-ham-united"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "West Ham player ratings: Excellent start to the new year",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVsdVc3MUx0TjVuTmR6dDRqSkZzdXdLODN1cGllMDA5OE5rNHR3bUpqRVBTSzRkaGdxOUNQY3VORFFmeTZlZ0FDeW5kazljRVhMdXlPQ2hEUExock8xS0hjVzR3alhPUUNub3g3R19QaW8zRlBIdm40bnhJbE11dm1ySklsMVJ4cVpIUi00eFhScENoXzRCSE5vSXkxMV9BaTdhY3d2VFFfOC1NV0RZTkMyWkR2X3BMX25pcFJ0SkphaHJuWFFWQWl0TGJsVEdwUmlEUnN6dFI?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2027-01-01T20:21:41+00:00",
+    "clubs": [
+      "west-ham-united"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -85,6 +822,50 @@
     ],
     "category": "match",
     "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Leyton Orient vs Oxford United live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUnh2a0UtbkVuWmppck9oT1kwMndDWDhWOHU1NC1UTFJZbmh6ZHNOeGg4M3RVRV9idFlsOTBERHg1MXBnaExVY0pDSlV3MU1EU1VmN0hObmRRb19TWHBBRkpFdVdCaVBWcVhnU3M5MFVfblNfNlo4eEtWMXFhSG1zcWpRQ0QtdU9hUDV4b3VXbENZeUJpTXdnaVRGR2tYYkpaVWdGeWFBZGNIS3F2WkdKZ1ZuUXZxbjNzbEE?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T20:17:11+00:00",
+    "clubs": [
+      "leyton-orient",
+      "oxford-united"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Wigan Athletic vs Bradford City live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVBhLTZycldRREtfa250ekRYeGExTTlhWkR5VlE0OXo5dXVmUlZ0RmhJZXg2eWljNkppTlE1YTc0QXg0Y2hiSi12aFMtRWRQbFhNeXRLM01kczl4a01LVVhkNEFVTEFrOVR6czdldEZXdzV2eGMxUVA2MTc3MlhpVlRzTWQ1YVlZOGpMRDN5MjVCSE9mMThHeUhMeUZFaE1lbVFOaEJ5SGwyaUttcVk3QmlOUWRKNXBlM29Z?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T20:15:30+00:00",
+    "clubs": [
+      "wigan-athletic",
+      "bradford-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Gallery: Burnley V Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-gallery/gallery-burnley-v-sheffield-united",
+    "excerpt": "Burnley started the new year with the visit of Sheffield United on Friday",
+    "source": "Official site",
+    "published": "2027-01-01T20:15:00+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "low",
     "division": "championship",
     "scope": "club"
   },
@@ -133,16 +914,15 @@
     "scope": "club"
   },
   {
-    "title": "Southampton 2-1 Cardiff City: Ryan Manning double steers Saints to victory",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzE5QTAzeFlNbnpHYzQ4OFJxYmRGa2REbi1tdHliUFBCX0VxOHhhSnpmN0lPWDhTZm1lcEJsZzVZNGtGNUFHRDZEd09UQ1JyRVlJNGpLR3VnM2ZjWVh3NmJKM25GM25KcjdTY29kRWFENWVFQ2hYdzM5M1lEX3JDc1pyVzVXMnJ6aG9pMFhjMVQ3RlREZlM5S08zLVRIV2ptcEswdFpVbThHU2NXSXF6MEc0VjFUNlNHLWl0enRPZw?oc=5",
+    "title": "USMNT Championship Recap (Matchday 25): Aidan Morris brace leads Middlesbrough in dominant win",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTU5WN2xpWTk2TVJaaHNBQUg0ZXFabjEwdUl6NmxtX1E3NDY4aUdPT1VPTHExWHhnTVY3RU5tclY5eHZUeUtsLU1WOEdlTEY4ajBQQ2pFV3R2cmRUNmNHVGNMZF94WmZEMUNWXzRZaE9OR3h1LWRpZUtnVDNVSUg3c2dRSldhVW8xX1JmcGRhNDZNdDh4ZERrdkxScG5vdFlRNzdfNWc1SUowSXpTcUhSZ1U1Y3YzdWRaczF6V1UxM0I2VVRFV0NQZVZwQjBOaGpQUHBQVjN4VjNISFpMX21jdzBUbkxHUXJBNDBCNTRCdTc2Z1hoTHRSNHhsejctTW56ME9lN1JR?oc=5",
     "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T20:12:15+00:00",
+    "source": "LiveScore",
+    "published": "2027-01-01T20:10:33+00:00",
     "clubs": [
-      "cardiff-city",
-      "southampton"
+      "middlesbrough"
     ],
-    "category": "match",
+    "category": "news",
     "tier": "normal",
     "division": "championship",
     "scope": "club"
@@ -163,21 +943,6 @@
     "scope": "club"
   },
   {
-    "title": "Bristol City 1-2 West Ham United: Mohamadou Kante scores late winner for Hammers",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1labmlUalFSbHEtRmFhdnkxdUVMSkIwbE1GVEhvUlpZRFNxNjZUM2dSYTdieVZ4aWNkbGtORFlpR0lRMHY0cDdyYjlzcGs5NmRKTk14V3U3Z2N5a2d1LUNqaXdDMkIwT1Y0STh5OUcxRFZuMFRObUZCQm02Q2xSU1RXd2h1QV9DNU9YbDI5d0stRFdORG85TERkZXE5T2NZX0pGZkpnckxJX3BnTUZMdnZQdm90ODVmVVo1WEVhR2lfMmRJYmZZ?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T20:08:12+00:00",
-    "clubs": [
-      "west-ham-united",
-      "bristol-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Watford 0-1 Queens Park Rangers: Ilias Chair nets early QPR winner",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQW9Cd3F2eFI2Y1I5eVRfa19RZ0Q0NF9XZm9RTll1ZVc3SVhReG81cDVrMERoZXoyTWpwYmRPLVB4ZDhkNG5fbkgzU1pjTTRLNTYzZFRNaGttc0tWOXV2NGhIZUFkNmQzbkJ1aERIWDUzb2xmdVRRdnlPdG5kZ3NkUEFTQTA0b2Z3MjhxVkFYLXhuR2FaMEY0Nkp4emJQNGFpMXExZkVfZGdWLVRreUpnNHNXVmk?oc=5",
     "excerpt": "",
@@ -188,6 +953,20 @@
       "watford"
     ],
     "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Burnley's stunning comeback moves it to safety",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRENranlTRDhCU3U0VXRXS25nMWRjWWxHeHh3ajY2SDZacy1aTVVTQWJrSDZUVVNSQnRfb0RfWHZFZ3R0bGZORlhsY1Vma1E0OVF4QnNzWGhwV0ZRRFZGdC0tTjFUcmU0cVJOWE51WUV3TTNYSU9ZYVJQcDVQaDVjTmdDbWVma3BCWk1qWFFIcUc0VDRkdTg1VE1sMVIyR3puRzR4aGFhTjNTLTNCWE54TkxfdVcyZHZpUnpVdXRvWlR6X1E1dnc?oc=5",
+    "excerpt": "",
+    "source": "beIN SPORTS",
+    "published": "2027-01-01T20:04:56+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "news",
     "tier": "normal",
     "division": "championship",
     "scope": "club"
@@ -208,14 +987,57 @@
     "scope": "club"
   },
   {
-    "title": "Sheffield Wednesday 1-1 Huddersfield Town",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaWZqV1VQVC1mVVV0OGNHcmNGTTNkRk9kRXBxUEQtY1QyUkNXYklQa1VBQmwtaG5vb2ZNRmhDdkR6bkpIUzRsOXM0QlVGSXJ1ZldWdkpib0xKUEcyQkhSbEY0TkVsQUlXbTNUdXpVcjA3MHk1cXlNMEJ0ckIwM0ZLWGZpMm84bzV4VjdzLXNsd3V1R2N5RDlCcmVvNE5uaDYyRjVPamUtS0tPdDd0d1ZncmlJYXJNdnpkdS1xbi01ckI5T0E0c1J3MXFzcUZFaE1WUkE?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T20:02:13+00:00",
+    "title": "Match Report: Burnley 4 - 2 Sheffield United",
+    "url": "https://www.burnleyfootballclub.com/media-article/match-report-burnley-4-2-sheffield-united",
+    "excerpt": "Clarets claim all three points with second-half comeback",
+    "source": "Official site",
+    "published": "2027-01-01T20:00:00+00:00",
     "clubs": [
-      "sheffield-wednesday",
-      "huddersfield-town"
+      "burnley"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Reaction | \"It Was A Very Good Victory\"",
+    "url": "https://salfordcityfc.co.uk/news/2027/january/01/reaction-peter-cklamovski-york-city-a/",
+    "excerpt": "Fixtures York City Vs. Salford City - Fri, Jan 01 2027, 15:00 Peter Cklamovski has praised his players for their second-half response as Salford City came from behind to secure a 2-1 victory away at York City on New...",
+    "source": "Official site",
+    "published": "2027-01-01T20:00:00+00:00",
+    "clubs": [
+      "salford-city"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Watch York City vs Salford City live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHRQN3pzRk1WX2R1Q01NLVE5a29QTWtFU1JTU29ieFRiUjhYNF91OUlDbGEzdEwwZTBOQm9udm55NWIyelRmcGF6X01lT3VjNzNrTjZMNlBTbm9RQXhpLVBEUGhYMTk5d0hoVVFqV0l2dkJGdnZGMWwtQjVSZDlZMVdoMEVscEFFRFAxMElNdTFQalhLLUdKLXROM2NTbVpVeGFVV0FDcjBkUFlhOU0wREczVQ?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T19:56:48+00:00",
+    "clubs": [
+      "salford-city",
+      "york-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Blackpool vs Doncaster Rovers live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkhGOUlCbnVXcXNUcHYyaW1LSVNSX1BfQ1ZmYS1halREb0dtdWlOenNPM1liYXB3UXdTT3VvSU5SUlNjU2pIR1UzLThQVFoteTNuWnJhRXZuUGdmTTF5cmZnMGlfNUh0M1BGaHdmWmUwUjF2aml4RHlMNGcwckpVZ014VTF1VERzeHdwdXhaVzREMUdpLXBEVkRIdl9rb3k1OUNZR1JYejRZRy1vb1U2N2I3dWVYXzNH?oc=5",
+    "excerpt": "",
+    "source": "Goal.com",
+    "published": "2027-01-01T19:54:24+00:00",
+    "clubs": [
+      "doncaster-rovers",
+      "blackpool"
     ],
     "category": "match",
     "tier": "normal",
@@ -223,16 +1045,31 @@
     "scope": "club"
   },
   {
-    "title": "Burnley 4-2 Sheffield United: Clarets match 2026 home win total with New Year's Day fightback",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pwdDh4ZEJqYlNpNEVrU3RScnl6RjNnekppV3BSOUZ5ZG1PUE1qaEJwdlptNnpudVZjQmFVWmdZc0c5MXk2MmhoM2tjZnBqNGpjMGJDNExhYnhhLXJ3LW0yemNvZnpQREFiVlVmcjJXQ2kzSEJicUowTmphT0NWRmhSWDR1LVBoZlByOV8yMDFlS2Y1VWljNlhMRURsbWxPYm03YUU2NFlCWGR2ZEozUFpSWXBwTzU1bDdjR3Vqd0tFcldWQlFkUGhGVjRZMDVVZTI3WVd4bw?oc=5",
+    "title": "Watch Swindon Town vs Crawley Town live today: Who is broadcasting the match on TV and via live stream?",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalAxcmw5Zy1zQ0lJamtWUEZYX0xjSDh0Z3o0OHA5aXlwcVMwMzZCaHhlRVB6UWlWdFdqbTZocVBKVVFMbnk0cjhPUEIwX2lMX1hTYTY5ODl0Z1V0bm9mY3RaaWtMajVWN1l2ZHpldW1uMjNnQmUxYXQtNE1pWVk0aGRKSFd1STJsRGVGQ251VVNaay0zcl9TSy04T180aWpEQ3l4MVdfQzRqTklqX2VURkZTaHdlVFk?oc=5",
     "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T19:50:01+00:00",
+    "source": "Goal.com",
+    "published": "2027-01-01T19:53:12+00:00",
     "clubs": [
-      "sheffield-united",
-      "burnley"
+      "crawley-town",
+      "swindon-town"
     ],
     "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Boro bags seven to bring Preston crashing to earth",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHVGY2g1WG5vek5jbXVBb3NjXzFhRmFCZkdOT2FOQXVrb2lMRTV0V29GT2otWkhuZTBjZ2pCOUVMQ2t2TUw0TUtYZ0FCQzByaWxIMWxjelltcGk3WmEyMjdGRlFFWnd5ZGl4MVZLeE9KOWlDaE9mQlAyQWZxbnhTY015dVdkNjNLOXpFa3dXNTBnWHNac1J0R2k0SUJiVlRTbXRHaENIQ3M3Z1NWcDNyQVZOUGVxYTdsLWg2akJfWm9ERERLX0xTUVo1RQ?oc=5",
+    "excerpt": "",
+    "source": "beIN SPORTS",
+    "published": "2027-01-01T19:40:39+00:00",
+    "clubs": [
+      "preston-north-end",
+      "middlesbrough"
+    ],
+    "category": "news",
     "tier": "normal",
     "division": "championship",
     "scope": "club"
@@ -255,7 +1092,7 @@
   {
     "title": "Burnley 4-2 Blades - report",
     "url": "https://sufc.co.uk/news/2027/january/01/burnley-4-2-blades-report/",
-    "excerpt": "Fixtures Burnley Vs. Sheffield United - Fri, Jan 01 2027, 17:30 Chris Wilder makes two changes to his side as United begin 2027 in the Sky Bet Championship at Burnley. There's a return from injury for goalkeeper Michael...",
+    "excerpt": "Fixtures Burnley Vs. Sheffield United - Fri, Jan 01 2027, 17:30 United started 2027 with a defeat after Burnley overturned a two-goal deficit to win 4-2 at Turf Moor. The Blades were in full control at the break leading...",
     "source": "Official site",
     "published": "2027-01-01T19:20:00+00:00",
     "clubs": [
@@ -294,6 +1131,20 @@
     ],
     "category": "transfer",
     "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "WATCH | Gibson on Middlesbrough Result",
+    "url": "https://www.pnefc.net/news/2027/january/01/watch---player-reacts-to-middlesbrough/",
+    "excerpt": "PNE Vice-Skipper Lewis Gibson said Saturday's performance against Middlesbrough was simply 'not good enough' as The Lilywhites failed to back up their outstanding win against West Brom in midweek. Watch Gibbo's full...",
+    "source": "Official site",
+    "published": "2027-01-01T19:12:00+00:00",
+    "clubs": [
+      "preston-north-end"
+    ],
+    "category": "news",
+    "tier": "trusted",
     "division": "championship",
     "scope": "club"
   },
@@ -355,18 +1206,17 @@
     "scope": "club"
   },
   {
-    "title": "West Brom 1-0 Stoke City: Callum Styles steers Baggies to narrow win and second in the Championship",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNME83OTZXRS1KSTBVbFpDZFdURi1tN05QS3QydTE1YnhOVEw5Z2diMEp5QnRST1dDUEpBU2llRnItRVY1cl84a2tQRlVwRy1IR2hGemJudDk0ZTU3UXZINDZyRDY0aVVhRVVQMEFoNzU0RHB6bkNGUjNoV2h4eGhCNVZfbWNyd2diZXg4Qm1BOXEzUFoyN3F4MlllcGVlRW5LLU92Mzk3SE9yQjlTR3AzN0FJdlBQOE5Ta0QyVFV4Q21MTG9rcEFQeTNzN2VqNk00UEdwd1M2OXlpSlpEdGZmSg?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T19:01:21+00:00",
+    "title": "Watch: Drury And Humphreys Speak After Wednesday Tie",
+    "url": "https://www.htafc.com/news/2027/january/01/watch--drury-and-humphreys-speak-after-wednesday-tie/",
+    "excerpt": "- Sheffield Wednesday 1-1 Huddersfield Town; Sky Bet League One - Martin Drury and Cameron Humphreys speak after full-time - Presented by SBK Huddersfield Town Head Coach Martin Drury and midfielder Cameron Humphreys...",
+    "source": "Official site",
+    "published": "2027-01-01T19:00:00+00:00",
     "clubs": [
-      "stoke-city",
-      "west-bromwich-albion"
+      "huddersfield-town"
     ],
     "category": "match",
-    "tier": "normal",
-    "division": "championship",
+    "tier": "trusted",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -399,6 +1249,21 @@
     "scope": "club"
   },
   {
+    "title": "Blackpool Host Doncaster Rovers in League One Clash",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uZFphMnJCcUVySHlWbG9XN3hVdlc0cHVINW5nU1RqeW5BSkh0WUNqS19BNV92NnRRZi0xbUdJX1JQSmtrRnJYdUJLOXk2TnAyaGtTdzZTLWQ3TFdPemhZYXp0Q3BNNzdGbWVsdg?oc=5",
+    "excerpt": "",
+    "source": "cwibc.co.id",
+    "published": "2027-01-01T18:44:00+00:00",
+    "clubs": [
+      "doncaster-rovers",
+      "blackpool"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Gary Caldwell | Bradford City (H) Reaction",
     "url": "https://wiganathletic.com/news/2027/january/01/Gary-Caldwell---Bradford-City--H--Reaction-/",
     "excerpt": "Gary Caldwell reacts following Latics’ 1-1 draw with Bradford City in Sky Bet League One Gary Caldwell | Bradford City (H) reaction Latics stung late by Bradford City equaliser Caldwell: “If we keep that commitment...",
@@ -410,6 +1275,20 @@
     "category": "match",
     "tier": "trusted",
     "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "‘Need a Lift’—Phil Parkinson Makes Wrexham Transfer Plea After New Year’s Day Defeat",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTnFRSENvbHVHN1Q5YVI0c2g5aDlLd1FzdUpHbUt6aFZJVk1WMUI5Z0cxOS1YSzBnNExnQ3FDQ0hvVUt0WjJCWVVtX29wWUhnYVVmS2NVWFZ0Z2tQXzRVRk5veVlRZlJ5QjNkNnZ6dUJnR1pwTUViRnRFbW0zTTRZdFRhMVJrZS1JcEtJcDhTNnM4eFZxdWRkeEl6U1hJVTViQWd0Y3RpX1lPVWlVbFV3VjZCUFRBY0FmTDZDYWNlRkhvZElJVGg1eWF0LUpCVFRxSlhBVWhkcFRUQ285QmJGVWVB?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2027-01-01T18:43:05+00:00",
+    "clubs": [
+      "wrexham"
+    ],
+    "category": "transfer",
+    "tier": "normal",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -425,6 +1304,20 @@
     "category": "match",
     "tier": "normal",
     "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "David Artell pleased to see tactical tweaks and resilience earn Grimsby points",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYlpkcWRZc2FWcVNRUEhxTEMwelZuZ0xMdzg3UVBSby1JMjdYbXc0alVWY3lobXpWWnIzcnZTWEJabzJ0RThKUExtekkyb3pNbjUyVVRhVVo1aU1ONnJrY2dUaGp5cDIzMXdHZWpZME9VWkJwTlhSMDNsWFZQVW85WTlLaDRwTHZOV0pBMEZnV2VvY0lISW1JUUUycE1FQ1BId1VUb1ZkOFpRRmt6cDl5Qll6SHEzdw?oc=5",
+    "excerpt": "",
+    "source": "The York Press",
+    "published": "2027-01-01T18:41:57+00:00",
+    "clubs": [
+      "grimsby-town"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-two",
     "scope": "club"
   },
   {
@@ -471,6 +1364,36 @@
     "scope": "club"
   },
   {
+    "title": "Middlesbrough 7-1 Preston: Championship leaders run riot",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSQU9qOWd2ZzVVZlJvendWdmVwby03V2JmMzVXcDVpN2tEZ00xd0RCdDFfXzhKRTVJN2RaY0owQ0ttdTVmUzFyNEdiUXpBb0FPcWR5WU5JS2ZsY3l2YXJuRDBLdGJnZw?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2027-01-01T18:27:41+00:00",
+    "clubs": [
+      "middlesbrough",
+      "preston-north-end"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Grimsby Town 3-2 Tranmere Rovers: League Two stats & head-to-head",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vSHB4RVllTGc2bnZEZXJjR0hkdEhySmU0MkQwTFVrSFNybXB4aTRNblBrY2liMkFVT29qakt1WElMWlpFdkVZbXF4Z1U5MDZvbHRuYjdJT0JRZUxVbVd2TTVRVUtHZw?oc=5",
+    "excerpt": "",
+    "source": "BBC",
+    "published": "2027-01-01T18:23:15+00:00",
+    "clubs": [
+      "tranmere-rovers",
+      "grimsby-town"
+    ],
+    "category": "match",
+    "tier": "trusted",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "'We Played So Well'",
     "url": "https://www.lcfc.com/media-video/russell-martin-wycombe-wanderers-leicester-city-vido-reaction-sky-bet-league-one",
     "excerpt": "",
@@ -482,21 +1405,6 @@
     "category": "news",
     "tier": "trusted",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Walsall 3-2 Cheltenham Town",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUlOYW9pdXhYaktJLUNrU3pCdGlVNWFvdnpDV1p6NV9NY05yaFRpUDBpemd3NkFheXdLMXBUVUJKR09zTUVfZGlsNXJFeWxOUHVQUFBtM1NMRk9RQ0NzdWVURW5mWE9Jc3B0T2NXOXRCNVpZUVpGcGtKeUM0QzM2QUh3?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T18:19:41+00:00",
-    "clubs": [
-      "cheltenham-town",
-      "walsall"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -567,6 +1475,20 @@
     "category": "match",
     "tier": "trusted",
     "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "WATCH | Alexander Reacts to Middlesbrough Defeat",
+    "url": "https://www.pnefc.net/news/2027/january/01/watch---alexander-reacts-to-middlesbrough-/",
+    "excerpt": "Graham Alexander spoke at full time after North End fell to a heavy defeat away at Middlesbrough on Saturday.",
+    "source": "Official site",
+    "published": "2027-01-01T18:10:00+00:00",
+    "clubs": [
+      "preston-north-end"
+    ],
+    "category": "news",
+    "tier": "trusted",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -713,6 +1635,36 @@
     "scope": "club"
   },
   {
+    "title": "Sheffield Wednesday 1-1 Huddersfield Town | League One highlights",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVTJhUnJxb3VyYnNyODFxRmlaZlNwV2ozODA3MkRVRDBfb0xMWEhGb1hpWE1RVFFfR0tHQ3JUb3E0QkE2Nk9pR3JWX1QzVDhQT1piRXg3OFVKVkNDenk1M3JmOWlsc2hBVFZsOE9nUDdOMGF2TTJ3Rmp6djU0TFNxc01rWlV5UFZtOUhaRWJJOWM5REdDc0VzUmhlQ3hVMEFQazdwVXNnTWdhTjZYVExiY0tDQQ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-01T17:56:39+00:00",
+    "clubs": [
+      "sheffield-wednesday",
+      "huddersfield-town"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "York City 1-2 Salford City | League Two highlights",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDBxOXdnNkhzODBDVU9RNnRYeEl2RVZaaDdTZFFwdTNESjFQZ19WckdKTndTeHllQy1mYXBodGRLT0dJeEh3VHotNW85eTRVd1l4c0l2ZFc5bm5WUkdUNi1aOXdkQnMzUUw5dDFTbERNRTNLLWYtdHB0TGdNQkw4N0ZqZEZIRjZsMWpEMTFhZmpFUHc0SUFyS2d2ejViSzQ?oc=5",
+    "excerpt": "",
+    "source": "Google News",
+    "published": "2027-01-01T17:54:02+00:00",
+    "clubs": [
+      "salford-city",
+      "york-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-two",
+    "scope": "club"
+  },
+  {
     "title": "Riis' Brace Sees Off Wycombe",
     "url": "https://www.lcfc.com/media-video/wycombe-wanderers-leicester-city-goals-match-highlights-sky-bet-league-one",
     "excerpt": "",
@@ -785,21 +1737,6 @@
     "scope": "club"
   },
   {
-    "title": "Swansea City 3-1 Charlton Athletic: Zan Vipotnik nets as Swans cruise past Addicks",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmZHajdxaE5uaWhoLUVwSVNyYjkxWE9RWHhwS292ZlZoT3ZzR2FOenhlRTZOanJKeUpzWjhPN0Z1bmVvV3FEcW1QS2ZkdTItcTd5SWEyYU40R2hRRlEwOV9ncnVoX1hoSFFMdkVDcXpET1Q0LXItbWRWN0VlZDVUWEt2bFFoX0xOb2c?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T17:40:03+00:00",
-    "clubs": [
-      "charlton-athletic",
-      "swansea-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Norwich City 3-0 Lincoln City | Championship highlights",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZjVpb3FHcnp6S3VYZUFSbFlYVHpTcjZJUXYyZVNFUE9yeS1WenhVNklSWUhLTjJCSFJkMkYyRUU1MFBrZG0tbUxuZTR6ZUdkbnBnVlBTcHo2UTlFbUZRQ2cxa3pqek4yTFBUU0dOY04zMUkwekxDS3JURm9pMlkzaVU1TGwzRHVHRDl4R2dlSnFoVWo5ZU80bHhKRG1UYlp3aThsU1NB?oc=5",
     "excerpt": "",
@@ -856,51 +1793,6 @@
     "category": "news",
     "tier": "trusted",
     "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Newport County 2-0 Barnet",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zNFZ6UnZ6SWxVOXJsN0dCcUU4el84aG5HTHVoWEd2ZzdFQ0dwZlNuM3lnV1MzS3JaSjFkUWFfVTdMNk9MOFlqN3dxWF9KaWc3WFdBVnZVS2xwdkhhd2hpVTdVVE5YSm1FSnVFVjlkYW1wWVN4ZGJWTHEtT2ZEWGs?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T17:35:09+00:00",
-    "clubs": [
-      "newport-county",
-      "barnet"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Leyton Orient 1-0 Oxford United",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3Z6cTNVcGR5YXlGb3RTa0JYZk5HTW9xdjM4VWVVbUZqZDM4VEZWUXdyZ25WVmxMNXN4NHg4M0FOQ0JDa1p6VTQzb1pmNnJSWUVSS0dwbWQzY2RHMnU3QUQxZ0M3dklIUWFJUHhZNmJzSjliMUZCUl9BOWNGY1hLcTVyUHFHSms?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T17:31:09+00:00",
-    "clubs": [
-      "leyton-orient",
-      "oxford-united"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Bromley 1-2 Stevenage",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RaW9SLVF5WmpHamNIY1BZSmlEQ0hkSk5VbEVhMVhzTHlaaVNwQ0RUS3lJS0hnTzUxTjZjRVlJZVBkeTlHMnZGTFpvdWdHNGZfb2JldkFWYnNMc3VZUTZWVjNWYkJkV2NxSXJQU19EZ2FEUkVJTl9HWDFR?oc=5",
-    "excerpt": "",
-    "source": "Google News",
-    "published": "2027-01-01T17:31:09+00:00",
-    "clubs": [
-      "stevenage",
-      "bromley"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
     "scope": "club"
   },
   {
@@ -977,6 +1869,20 @@
     "scope": "club"
   },
   {
+    "title": "Birmingham 2 Pompey 1: Jordan Cross’ verdict - ring in the old as Blues lose it again",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONzVFSkhScnpKaUVhS2lNNkdMMmQydDNOaHZlcm5TYUpXSnNRSHp5WTlJZXZUam43RTJKMi1YaXZ0Uy1kaWNCdmUzVTl3Q1ZmbThOTVNUejNFZnpxLTUzcG5lV05zOERXczY1SXprZDU4dnpidTVqNVgxZ1JfZnViQ3RRQkg1VjI5N2FMYjl1bm95QkZLQ2dKZFM1X2FHLVZ1VGt5U25SaDdkMENuSU1vNFhnSnF1dVV1dzVBVw?oc=5",
+    "excerpt": "",
+    "source": "Portsmouth News",
+    "published": "2027-01-01T17:17:00+00:00",
+    "clubs": [
+      "portsmouth"
+    ],
+    "category": "opinion",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Match Report | York City 1-2 Salford City",
     "url": "undefined/news/2027/january/01/match-report---york-city-1-0-salford-city/",
     "excerpt": "Fixtures York City Vs. Salford City - Fri, Jan 01 2027, 15:00 York City's long home league unbeaten run came to an end on New Year's Day, with a 2-1 defeat against Salford City. Scott Lindsey made four changes to the...",
@@ -988,6 +1894,21 @@
     "category": "match",
     "tier": "trusted",
     "division": "league-two",
+    "scope": "club"
+  },
+  {
+    "title": "Leicester City's two winners and one loser from easy Wycombe Wanderers win",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQclFsRGRNX0g0SnNTaUFwZWNXdHljU3dQQXNXN2U5eFlvNTBIb3VoYnNqaVBZQnV1R0QtdklHY2VrTmFWUm5GOXpySDhCazR0bTdKdnE4N2lwc3g5dWI1WFZ6Q3VKdFR6QUdCbTZSNF9XeGw3Uk9aRlVMdjNaNVJYa3FodjJ0MjZ4bFg2cW1wZ3NsZUhIeGF4bGZPM0V1bk1SczJQOG1ibmQwb2NBQVIzSlR4emlhUVB2UVh3NVMtYkpOWnkzdVREODFJUE02Ry1tZUxIVkhDaVNpRkEtajg2aG8wREdtWkpyWUgw?oc=5",
+    "excerpt": "",
+    "source": "LiveScore",
+    "published": "2027-01-01T17:14:41+00:00",
+    "clubs": [
+      "wycombe-wanderers",
+      "leicester-city"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -1209,20 +2130,6 @@
     "scope": "club"
   },
   {
-    "title": "Burnley FC v Sheffield United | Live Audio",
-    "url": "https://www.burnleyfootballclub.com/media-video/burnley-fc-v-sheffield-united-live-audio",
-    "excerpt": "",
-    "source": "Official site",
-    "published": "2027-01-01T17:00:00+00:00",
-    "clubs": [
-      "burnley"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Report: Sheffield Wednesday 1-1 Town",
     "url": "https://www.htafc.com/news/2027/january/01/report--sheffield-wednesday-vs-huddersfield-town/",
     "excerpt": "- Sheffield Wednesday 1-1 Huddersfield Town; Sky Bet League One - Jack Whatmough scores first goal of the season - Terriers earn a point away at Hillsborough Our Men’s First Team came back from behind in South Yorkshire...",
@@ -1251,17 +2158,17 @@
     "scope": "club"
   },
   {
-    "title": "Wycombe Wanderers 0 Leicester City 2",
-    "url": "https://www.lcfc.com/media-gallery/wycombe-wanderers-vs-leicester-city-match-gallery-sky-bet-league-one",
-    "excerpt": "Match imagery from our away win over Wycombe Wanderers at Adams Park.",
+    "title": "Burnley FC v Sheffield United | Live Audio",
+    "url": "https://www.burnleyfootballclub.com/media-video/burnley-fc-v-sheffield-united-live-audio",
+    "excerpt": "",
     "source": "Official site",
     "published": "2027-01-01T17:00:00+00:00",
     "clubs": [
-      "leicester-city"
+      "burnley"
     ],
-    "category": "news",
+    "category": "match",
     "tier": "trusted",
-    "division": "league-one",
+    "division": "championship",
     "scope": "club"
   },
   {
@@ -1307,14 +2214,14 @@
     "scope": "club"
   },
   {
-    "title": "Grimsby Town 3-2 Tranmere Rovers: League Two stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vSHB4RVllTGc2bnZEZXJjR0hkdEhySmU0MkQwTFVrSFNybXB4aTRNblBrY2liMkFVT29qakt1WElMWlpFdkVZbXF4Z1U5MDZvbHRuYjdJT0JRZUxVbVd2TTVRVUtHZw?oc=5",
+    "title": "Accrington Stanley 1-0 Shrewsbury Town",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FZ0o1QV9iVnZfMlJMNGRfYlFMamZYdHFRU1pDMFRkdkw3Q3RTWXdUODBCaFJUeVdtaGxfd29teDZ2Umc5UU9UbEhvdENldVJFQkRDcHRzYmhUMjJ3LW9iVTl4VWQ5dw?oc=5",
     "excerpt": "",
     "source": "BBC",
     "published": "2027-01-01T16:56:00+00:00",
     "clubs": [
-      "tranmere-rovers",
-      "grimsby-town"
+      "accrington-stanley",
+      "shrewsbury-town"
     ],
     "category": "match",
     "tier": "trusted",
@@ -1347,21 +2254,6 @@
     "category": "match",
     "tier": "trusted",
     "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Rochdale 0-2 Chesterfield",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENVBHb3Y1X0pIakpTNmJuTVozY0xrNTNoa3VUZUxQTV9Wd3Fjdm1KVHdtdWItTU95YjFkVnk2bV9zUFNURDM5MVdORy1MNTIxUHNtR3JjM28xNF9NQmthUWhzdzREdw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2027-01-01T16:48:53+00:00",
-    "clubs": [
-      "chesterfield",
-      "rochdale"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -1603,6 +2495,34 @@
     "scope": "club"
   },
   {
+    "title": "Leyton Orient vs. Oxford Utd (Jan 1, 2027) Player Stats",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EdWZUbU1vZTR3LXFRaUVwODBBTnplQ1U2dlJ4UGxKWS1VbzZkazdjaFltdFotUlhJYzlKRFFkNXV4MmJvdzBVQmZESkxxUHlvR2FLbERyWGt0Z2NDZFJsdWtOWXVqSElXUU5F?oc=5",
+    "excerpt": "",
+    "source": "ESPN",
+    "published": "2027-01-01T16:00:31+00:00",
+    "clubs": [
+      "leyton-orient"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "Bradford City Fixture Postponed",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVBKQkx1a29GQ2JnRjluS1JOWGVuTFJiMlhzYjhneFNkOGFsTDI1ZnA0ODQwcVNvWG9SSlp3cXN0ZlBmMmxDZ1l3RjBETlp0Y09VQjZKQnJzRVEyREYzakFyMmhDZXBqMjBmWmxYY0w0SXp5aERjelFFS055WDZOaTBoaC1hSHcyV2JnU2Y4MldoTS0yOW5QWWhQZ1dMXzhqNkY5ZVJ0bkktU1I1NUJ2QkxB?oc=5",
+    "excerpt": "",
+    "source": "LCFC | Official Website",
+    "published": "2027-01-01T15:58:46+00:00",
+    "clubs": [
+      "bradford-city"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Grimsby vs. Tranmere (1 Jan, 2027) Live Score - ESPN (UK)",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oaDE2Q0hXYklkbnNGUDFPRlpFellYVkduM01Xelhid21ZZjUzNTNoNWI2UzdnU25CazhtRWszMkpYTUpjX1kya3Jkang4WkpIVEFoTkF6V0hpVl9ua0tXUDMycTVmaEE?oc=5",
     "excerpt": "",
@@ -1633,7 +2553,7 @@
     "scope": "club"
   },
   {
-    "title": "Leyton Orient 0-0 Oxford United - Loan signings missing in Appleton debut",
+    "title": "LIVE: Leyton Orient 0-0 Oxford United - Loan signings missing in Appleton debut",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEtJSVhVU1FJMXRVMXpkTTZ1M3VrUGZCdkd5dTQ3Nm5yUjZ3bXg4c3FacHFMQjZvQUpMU1RLN0VRdWZqYXFHdjBlQmxSamdxQlZjZFhYWmNnbDNDckxVTzZEc1hZRml3SkJhSjRKWGF0XzJEc1JpXzFSZTZERERXWVlzSjNlUEt0djAxTXpzUlhGUTYzd1ZEMjJVSkJ6dm55RFE?oc=5",
     "excerpt": "",
     "source": "Bicester Advertiser",
@@ -1659,6 +2579,20 @@
     "category": "transfer",
     "tier": "trusted",
     "division": "premier-league",
+    "scope": "club"
+  },
+  {
+    "title": "City Draw Wigan Athletic In FA Cup Third Round",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWRLMDV0STM1ei0wTEtGM2REMFp2Q0loZ2t2Wl9USmMyS0xuWVBaV2hvUW85YjhWVGN5anZVUlo0aXNLRXdlRnNoUWtzaHBNNXRqMUw4U1hIa3pOclVTVjRLaDhQUHNiUW11cURoc2Nxa01vN01vN1dUQlY3S043aVNCUzZQS2VNeUhyM2p4SUN4QWJJ?oc=5",
+    "excerpt": "",
+    "source": "LCFC | Official Website",
+    "published": "2027-01-01T15:34:26+00:00",
+    "clubs": [
+      "wigan-athletic"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -1923,6 +2857,21 @@
     "scope": "club"
   },
   {
+    "title": "LIVE/FREE:Bromley vs Stevenage LIVE STREA.Ms EFL League One",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRC1LN1JBQWpOM21DTGJoTHd1QXpEczRpXzFHZTQzRGdXOC1uVVhILXlIZzZKMlBEZmNfOXdJbzVxa3pGNWxVbjFLNWpUaUNmTkRVRE1UTlhJWS1PMVN1bWtyMlJsQU1reE9CYUszVC02dVF1NmoxSXRhY2dzZHBCNUg5WTl5akJuVkgxT2lB?oc=5",
+    "excerpt": "",
+    "source": "Buttondown",
+    "published": "2027-01-01T15:03:04+00:00",
+    "clubs": [
+      "stevenage",
+      "bromley"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "LIVESTREAMs!!FREE*Portsmouth vs Birmingham Live Streams On EFL Championship",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVlGUnpjdy1OcEdWY3pHQVFZUHlQSWswRzFCZDBnRFZtSTZzV0FZZ0RDOFJRZk1XVHp3MDg1TTNsWElzdmJwdmZYbmFKYXoxcHBRd3ozMG5rR01qXzcwVkp4aWlGTXBjb1J4S3J5LU1nRkJBaWpsUVFpdzNqdFdPQ0JnUXh4RU9lZ1Jv?oc=5",
     "excerpt": "",
@@ -1982,6 +2931,36 @@
     "scope": "club"
   },
   {
+    "title": "Preview | Luton Town (H) - Plymouth Argyle",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ra3l3bkV2dEFocjBkd1lWS2txamRaNzY4ckZseG9wTXlYck1uZ3ZPeHdtOXlhc3pHYWJra0tWOFc4WTRjS2ZhbjRXQW56eG1KcW1PUmc5REoxT1RxcEln?oc=5",
+    "excerpt": "",
+    "source": "PAFC",
+    "published": "2027-01-01T15:01:31+00:00",
+    "clubs": [
+      "plymouth-argyle",
+      "luton-town"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
+    "title": "@#$Birmingham City vs Portsmouth live updates, how to watch EFL Championship",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblgyMEluZURDUXMxVzhFb2ZROHJncW5QNEF3VVE2UlVabnY5VC1BM0RwZjZwUlFsZEh5bV9uM1pIcnh1d1NaZExxYzdYRE1qMENMTVVlOWdyZzNZZmRVUG1xaFZDWV9mU2txSVpRSzdpellFRTdGcHg1Njd6WUw5VnVHa0F4T1BiY21RTm13M1hlZw?oc=5",
+    "excerpt": "",
+    "source": "Buttondown",
+    "published": "2027-01-01T15:00:44+00:00",
+    "clubs": [
+      "birmingham-city",
+      "portsmouth"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Bromley vs Stevenage – Stream ended · Result to be confirmed (EFL League One) | All Football",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qay1acC0yRjlNNTVWNWt5cXJZS2JvYmJDaUZMTllMM2hXWEJYLWR4Nlo0MjRCaV91R21QOExKdTRmd3NlTDNhMjYtdUVQZlp5?oc=5",
     "excerpt": "",
@@ -1992,21 +2971,6 @@
       "bromley"
     ],
     "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Preview | Luton Town (H) - Plymouth Argyle",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ra3l3bkV2dEFocjBkd1lWS2txamRaNzY4ckZseG9wTXlYck1uZ3ZPeHdtOXlhc3pHYWJra0tWOFc4WTRjS2ZhbjRXQW56eG1KcW1PUmc5REoxT1RxcEln?oc=5",
-    "excerpt": "",
-    "source": "PAFC",
-    "published": "2027-01-01T14:59:02+00:00",
-    "clubs": [
-      "plymouth-argyle",
-      "luton-town"
-    ],
-    "category": "news",
     "tier": "normal",
     "division": "league-one",
     "scope": "club"
@@ -2200,6 +3164,21 @@
     "scope": "club"
   },
   {
+    "title": "Servais brace secures Millwall win over Wolves",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVFMR1Vrci1iN2lpUVhFX3FFeWdFN2dtX3MzdU5wZEpmb3l4YnVBQXFKRFBURW1pY2Noa3NrdnE1ZjJWWEFBcmxqeVdkNm16OHo2TVdKcm5HY1cwZW9SVUhlT2twbWRta2Z2N1E5OEU2TXVTRzMtUndmeHlqVTM2WWNuVURYbU1kcDFYYWd2X1Z3ZGotQkR3dXB3SzFtbGhEQ2hZOXdJSnFaNmFYT0FzWjc5LV9vd2I4S3NHX3NZWG5ZWXRPUHIxWEVwZHdzc0c0anBDVVE5T1lqUQ?oc=5",
+    "excerpt": "",
+    "source": "beIN SPORTS",
+    "published": "2027-01-01T14:27:56+00:00",
+    "clubs": [
+      "millwall",
+      "wolverhampton-wanderers"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Millwall v Wolverhampton Wanderers: Championship stats & head-to-head",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lWlBOYXlmaUJKa3pvTGdnamJLTV9RdEdyd2NhUWxRMU1OQmlEYlJPam51T0hncXFRSVVHSmNRdU45bDBfUjYtOVN4YUlyTlNSNnMwS2hzQ29DekgySjZBemFwTQ?oc=5",
     "excerpt": "",
@@ -2258,6 +3237,21 @@
     "scope": "club"
   },
   {
+    "title": "Swansea vs Charlton Live Broadcast Free SOCCER (EFL Championship) — 1 January 2027",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUppMzBuUTRMZ0RjWFoyWUhsYWlKQnZkblFyV1hPdnBSaDhEZV9qRGk0Y2tkQzVBT1l4LWhQY2EtZG9Hb1hXUnE3RDFjQ2U2a09jV0VBdkxxZmM3RUZfQTZydjBVaXlIRUZNZFRPV1E5MEpIY3E2bWk4eXppSk5uOXZqR3pSbVM4RHAwdkF5Z0dqM2FpWEw4WFgyY05jMEdsd0xDT1hn?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:17:37+00:00",
+    "clubs": [
+      "charlton-athletic",
+      "swansea-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Wrexham vs Bolton Live Broadcast Free SOCCER (EFL Championship) — 1 January 2027",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRloxdllEa1dfQXNUUkVtb2JXRWNELU5FWjF1TldBMmFWX0FOMVc0WGdzck9Cb0lyaXpsQWxaekhLaDEtN21tVDk0eDhoVWFuN1FtakVVMDJkMWljV1JWdmdpTDBpellzMFlJeW1palNfN3lrQlg3NHpsRFNoeUgwak9FNGlvYTAzQ1BkTDI4TVd5WmdfbXE5SVRnMTVGMzUzdExMeUxNQkdBdw?oc=5",
     "excerpt": "",
@@ -2288,6 +3282,21 @@
     "scope": "club"
   },
   {
+    "title": "Watch Wrexham vs Bolton Live Free EFL Championship EFL Championship — 1 January 2027",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0JfSHk4VmgtaHBxUm84Z21YMGdwWTE2cUZmMFV1c2xBbTZnZlJBTXRYTUdYQmNhY0w2Uk11S1h3U1hrOTN5bGRtVFJvVjcybnpENWVqbmlOVEE0MFRLMl82UElNWm1keHhtVE9ZZkNsZjV0eVlUbHAwWTRXSE5LWmF1NmthMmxEYlh4TXlaOTNfWXdBc1lwUjlOdEFtUU44djhyU21WemdSUQ?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:14:45+00:00",
+    "clubs": [
+      "wrexham",
+      "bolton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "Team news: Watford (A)",
     "url": "https://qprfc.co.uk/news/2027/january/01/team-news-watford/",
     "excerpt": "TEAM news is in! Julien Stéphan has named his line-up against Watford, making four changes from Tuesday night's draw at Swansea City. Fresh from his injury-time winner from the bench at the Liberty Stadium, Harvey Vale...",
@@ -2298,6 +3307,20 @@
     ],
     "category": "news",
     "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Norwich vs Lincoln Live Broadcast Free SOCCER (EFL Championship) — 1 January 2027",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUw2R3BCdVNZUlpFaFlmYVg0cmFYRF9jMVhNakRKMXhDbEZUblE0TFByWjR0MHp1aGtjR09PN0tZeEpJc1R3alVCODB1aTlnSXNDWjFRVHotc1JXdUVTNGJMZDhNeUd5N3BfM19XNTBNUWdNYXZQMlJPOFo4R20zdHpnczNrclBhcldFU0NfdDV5NUg4STF2bmRYbkdnOGJwejlJQ2h3?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:13:50+00:00",
+    "clubs": [
+      "norwich-city"
+    ],
+    "category": "match",
+    "tier": "normal",
     "division": "championship",
     "scope": "club"
   },
@@ -2316,20 +3339,6 @@
     "scope": "club"
   },
   {
-    "title": "Norwich vs Lincoln Live Broadcast Free SOCCER (EFL Championship) — 1 January 2027",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTNtQS1BNkZMaWFVSkVlY0llbVVMbkRZQzMtWXhRVFlwbDhWS2RueVE5VUxTODYtalJlSU5UWTFTekpKSDFDWlRSTU1FN2FyRURkWkxVYzFMelNrM2J5b0hBUUFKUXlpN3ZvQjl2QV96SGZoUEJFc0xYdmdxZTl2WmRQWUs0VXd4dXp1bk13b18tLXZMNGd4ZjY4OTlWempuaFlVS3hlQlJnQQ?oc=5",
-    "excerpt": "",
-    "source": "Steady",
-    "published": "2027-01-01T14:13:24+00:00",
-    "clubs": [
-      "norwich-city"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Watch Swansea vs Charlton Live Free EFL Championship EFL Championship — 1 January 2027",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDB5eGNtVDlCRE50TEIwYnhManFUWU84eEdOSWY2U3AtMjRVaVNXUVFLSk9leVRFelZRQy11RjJraFBRdU1RRzFRWVRJdjNZN3ZiM3lBOUw0c0szTlFwcFQyR0ZpMkFQVElNdExQVFBtSG5sbW5rVXlwZHhicTRpYWhwQTNESFcyRDJZUy1xb1ZHZU9Cb2hmODkwUm4zR2RpLUdBOVZHeXNXdw?oc=5",
     "excerpt": "",
@@ -2338,6 +3347,21 @@
     "clubs": [
       "charlton-athletic",
       "swansea-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Middlesbrough vs Preston Live Free EFL Championship EFL…",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmNsOFdGa3BvR0dYNmJhMUxoVDVmd1BPSlV2V3QwSVUzX2swOWtoWGdpa1FJMmpiSzhsLUNkRTdxVHY2NHZmNlJ2dkROWnZ0aFdQb2xzaVNZYThsUFBucXY0b1lYaUVKbTdqcGxaRlRyNkdNSUpweHE5ZWdsX3owY25sUWxGMXI4NmtJSVM3eThaN2VPT3ZzR0ttTE1YRy12MzR4QWRB?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:13:20+00:00",
+    "clubs": [
+      "middlesbrough",
+      "preston-north-end"
     ],
     "category": "match",
     "tier": "normal",
@@ -2388,21 +3412,6 @@
     "scope": "club"
   },
   {
-    "title": "Watch Bristol City vs West Ham Live Free EFL Championship EFL…",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUU9TNkt5S0ZXV3FaV05UUG53a2doNDkxR1dhZWtXV2RZNEFtMU1ER01wUEVuc1hOaE1kX0RkN2VlY09Id0pNdTV0LVRJX2pDel82YVdSM2ZmcllLUm8tY0JQWF9VRl9HUHEyNXo0dkQyZDF2Y3Y2bTNIRUtfeFBBcmdLVklpbTA3NnN3ajNZYkQ3VjJiaWlFQS1tdTFLaDc1ZW50VFJoVm9Edw?oc=5",
-    "excerpt": "",
-    "source": "Steady",
-    "published": "2027-01-01T14:09:53+00:00",
-    "clubs": [
-      "bristol-city",
-      "west-ham-united"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Watch Birmingham vs Portsmouth Live Free EFL Championship EFL…",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0IzNTB0S1NwTEJJaWdhZzM3bTVkYmJYV1ROT1Jfc0ZhUWVMcVVfaW5HWlBKc0lJaFBrQmlvQlFoTlJfb0gtdVp1UlZaZnd6MWEwUEpXZXhrWmVDLXZQbm5yZ1NXVHFlNy1VZnNtcl9RaWt6OTc1amN3Q2VtaUtCTlpBQWVRVnNoSmZBcnVYeEV2Q3N1RkFCdFZxVmxJNERfNUo0Rk53?oc=5",
     "excerpt": "",
@@ -2446,6 +3455,51 @@
     "scope": "club"
   },
   {
+    "title": "[FREE STREAM] Bristol City vs West Ham United Live EFL Championship On TV & Online 1 January 2027",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY09oMlRXWTZxcWg0ZjhLV3FZM2ZwM2dSRzFsRnQtb3BldDZDNXEzcUEtY3FkOFZ3by1UclZ2SVFzZnlhWWthSGdGYUx3QlBDWWxQdVNxenFzb1ZGdjA3UHV0V3NjNi15MGN4a3A1UE9vcmFTMHNiYXFfRVdiVTNiRk15NkM5ZzBFSTMyMm5MdHJ2Qm03eU5hRWxzZ1pVQ0FfTE40dVZBNW4wdw?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:09:43+00:00",
+    "clubs": [
+      "west-ham-united",
+      "bristol-city"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Bristol City vs West Ham Live Free EFL Championship EFL…",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFg5QmFnZDZDUUxITjBUM2piTnZJdEp2N2lUSFV0cG5ZWUl0UldZcVBlQklPQmZjOFd3VGpJZFZCQ1g2Q1g1TzBmalMwcmM5MWp5ZFJwd1FRN3JxUTRuQkxZdE1MVzZGMlJkcHRYVjUyUGpRM0x1VFgyVWlCbl9fOWs5WlZIc1h2LWlwUEdxNEhtcFpJNEYyYmRXSXVQWUxtdGU2Vw?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:09:39+00:00",
+    "clubs": [
+      "bristol-city",
+      "west-ham-united"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Millwall vs Wolves Live Free EFL Championship EFL Championship — 1 January 2027",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVgxeDlzdktNS3R2VVROdXhhSGhfeUxMR1pKX1hhSVZGMW5hTWJtVVJlOWkyUVR1WFFVSno3aGkzWVRMclFFVTFVbVQtcjRCYUZ5cnlWZjlXMFlMMlJkdmx0VTVrd21mdEthN1dmVk94ZVFxX2F3MmVxZ0NjYTZROUhUQTF6b2JNTDVzRzY1OVU0R0lCNWJXXy04TDMtaXlucUFrc2lR?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:06:16+00:00",
+    "clubs": [
+      "millwall",
+      "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
     "title": "[LIVE STREAM] Southampton vs Cardiff City Live Free EFL Championship 1 January 2027",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlVFYVZvRXNNRDZNME1hb1RyNGFvdTdRWmtnRTBQYk1OVnNIbVZqYlFrRGR0YTN0T2ZrbWdSSWNlZ1lJaDlia1VtOWp6TEVlaWNua0lSMmFHdjRDaXlXZVQwV0sxNElwLWtsQllNRGM5bDZWUFNaQ0tTWkdVcmVUXzkzSUZVTm9IMjV5OEFUUmZaLWx4dmQtOGViMTNpWnYyYkhLZlVB?oc=5",
     "excerpt": "",
@@ -2469,6 +3523,21 @@
     "clubs": [
       "watford",
       "queens-park-rangers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Watch Southampton vs Cardiff Live Free EFL Championship EFL…",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2xzcmttNWVLTXlsQlpiNWV1cmdjcWEzUEtCRXgtMXUtOWRGdEIxTjRrWWIxZnhMOWNVZFJYUW5VTXk1TkRXakp3VnhSRkg2REl4eUJreWVkYWhBdnlhRHk1X2w0NHdLOTJKUXJlbGxtUVhpUG5nQmlVX1FwVV9nRmxWelgwOXJjNmtKdTR5bmdtS051dEY5ZW4xakFSb1hGUWI1R2YzWVVSZw?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:05:52+00:00",
+    "clubs": [
+      "southampton",
+      "cardiff-city"
     ],
     "category": "match",
     "tier": "normal",
@@ -2544,6 +3613,21 @@
     "clubs": [
       "millwall",
       "wolverhampton-wanderers"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "LIVESTREAMs!FREE*Birmingham City vs Portsmouth Live Streams Free EFL",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclg2M0ExaURPVVFBQnVsSlowemdXckl3bHgzUVFHc2xDMzFsTklLYVJiQmlnUFhmWmtoX1B6czJWMy1EVUF5d0diMnVYOG9uRVJtWWVlWDRYeUE5R2dMdFcybE1jVDVkS21SUkFWeGwwYjgzU2dfbWJQVlk1U2NRREpjYw?oc=5",
+    "excerpt": "",
+    "source": "Steady",
+    "published": "2027-01-01T14:05:41+00:00",
+    "clubs": [
+      "birmingham-city",
+      "portsmouth"
     ],
     "category": "match",
     "tier": "normal",
@@ -2792,6 +3876,21 @@
     "scope": "club"
   },
   {
+    "title": "Wigan & Blackpool Fixtures Postponed",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlA4a3k2bmNuVGtWZUpkbU9jMG9sOFY4Z3ItQk5VMVExZHFORzFGT3liNDhwZVRkanEyTDQ1dUlSeld0NTFRMk9iSEFkOTVWalpSZkEzSjNDREh2NVpERDNObGZMOXJYekFDb05EZUxlaWpwZHl2Xy1HTHFZdGVZZ1c5LUVheGxRSHNKWlpVN0swcXJGWl96Q0hNN2VkSmQwbmRMZEx4SEhxdTNZLTZzZ05obnZlMEE3OTA5NnhER1JtYTUyemRTZ1E0X20?oc=5",
+    "excerpt": "",
+    "source": "LCFC | Official Website",
+    "published": "2027-01-01T13:19:44+00:00",
+    "clubs": [
+      "blackpool",
+      "wigan-athletic"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Charlton sign former Brighton winger March",
     "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
     "excerpt": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
@@ -2864,6 +3963,21 @@
     "scope": "club"
   },
   {
+    "title": "LIVE: Leyton Orient 1-0 Oxford United - Third defeat in a row on Appleton return",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORG41aUVEcElnS1NhemdZcHVYc092dlF1eGNHcU5OcUR2c0M0emk5V3ZjVmYwR2I3QTloTTJ5NVZLRzJwdFB4dm0xYlhvZWNIaEZFWVZYbUVVb3pqVUlob0o0bXh4SzM4dktLY0RoRGIyNV9OdzMyWjRDUkpQVU1PRjRuSWxLamhZcUxETDJwMkpndXJkWW9TaHhOV1Jldw?oc=5",
+    "excerpt": "",
+    "source": "Witney Gazette",
+    "published": "2027-01-01T13:00:00+00:00",
+    "clubs": [
+      "leyton-orient",
+      "oxford-united"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "LIVE: Leyton Orient 1-0 Oxford United - Kabia scores late at Brisbane Road",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcllfZ0d2VUd2R1NHVTZQSUZXb1lCU2k0WEJjSVdmUUpZY1JRXzFXM2h4VDllN24wandHeVdxZ3FxZEpZbGoxaEpaSlBQaFlDVFJ6YTlWZ1ZVUkt1YlRkelVKa1ZCSVpnRk9QY1BJNWpOdHIwbTkwaTZLMENSRzBRTmJFT05BTGhyOTRNRXNKUWJ0RkVmQ0J0Smp3aXNBaC0xM25F?oc=5",
     "excerpt": "",
@@ -2879,22 +3993,7 @@
     "scope": "club"
   },
   {
-    "title": "LIVE: Leyton Orient 0-0 Oxford United - Loan signings missing in Appleton debut",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVmVnMkNyWEU5LVJON3VERVdKSVNRUXdBMlhZdmVJTlBjb0Ffd25oc19XbGwwZ01NNG9jeUFieWlFRmxzWENxeUpiMGNmOFdfWGwtLUM2RVN2SEhBVnUwRnZfVllweXVYVVBPTTZxN0lUR1U2Y3o1UHNmTm9zbDZiZTI0MW9kWlNwV0VJaXhmckNsTk9yeEdTZl94QVhIUQ?oc=5",
-    "excerpt": "",
-    "source": "Witney Gazette",
-    "published": "2027-01-01T13:00:00+00:00",
-    "clubs": [
-      "leyton-orient",
-      "oxford-united"
-    ],
-    "category": "transfer",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Report: Peterborough put three past the Dons",
+    "title": "Report + Highlights: Peterborough put three past the Dons",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaG1GR0Fxa2M5OTg5YnpqSzBJTER0RUtacXF1aDRsYWlSU1ZiM2tsSHVTaEhobnZIelFNQTVyaEp4RXloWUMyb0xnZG9OMHdRV2hlTTZwbmtSYjZCUDhBdjZTN245TExsU0Jpa2ZvMGpTUzVaamE0Rmt0OE5Ra0hYYUhXSkVSQlBjWWFPTE83TXhqVlktNGg0eHhMWHVKUzlFV2YzcVZCRFYxV1Zhd1k0OWIybjI5UDV3YmtFN2NwX29oWjA?oc=5",
     "excerpt": "",
     "source": "AFC Wimbledon",
@@ -2902,7 +4001,7 @@
     "clubs": [
       "peterborough-united"
     ],
-    "category": "news",
+    "category": "match",
     "tier": "trusted",
     "division": "league-one",
     "scope": "club"
@@ -3398,6 +4497,21 @@
     "scope": "club"
   },
   {
+    "title": "What channel is Blackpool v Doncaster Rovers League One match on? TV coverage, live stream and kick-off time",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhtLVI3RDFDZDJmcmFqcy02cmgtSFNfRWQxZXV5Y2tTLUh2NWxWamJuZWJ1WHE3VkRtNFpmV2VvMkV5T21zLXRyRl9GeXU4UWN2TkNTQ0dSU0VpcFNQbE8tYUxpY2lGU0c1aWdfelNWUndWUzZQTk43MFM3NkRLa0M1akhqU2ptbFZBbzIwc2Y0amtTeG5hTWNtOV9iZVFp?oc=5",
+    "excerpt": "",
+    "source": "Radio Times",
+    "published": "2027-01-01T10:14:25+00:00",
+    "clubs": [
+      "doncaster-rovers",
+      "blackpool"
+    ],
+    "category": "match",
+    "tier": "normal",
+    "division": "league-one",
+    "scope": "club"
+  },
+  {
     "title": "Team comparison Southampton vs Derby County: which team is stronger? Trophies, squad value and form",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ka1FmVVp4b3RXc1JlX0FHcmM0d0h0NlJSWS13LUJ3UVVLbW9fUjRSa3VZQmM4dkFXNThiSFhLSG1QYzg3M1BfQnFoTXNlOUZGOU82cnRDMV9hM19zb0JTNFNUaU5TMmNZ?oc=5",
     "excerpt": "",
@@ -3554,6 +4668,20 @@
     "category": "match",
     "tier": "normal",
     "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Luton Town – Hatters Injury Blow",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iV3lDU0N2ZExJNUZoVW5KZFZNUWFJR2tOcUNrUlFYZnpvbGg3dVZ3QThwdnNpMlNSNHFKcEVBVXY4M2dZNEJNZmtlRlN6UTBKRjhTQ1Mxbzd4UXJrcDFRYnNkclVkTmtPeVhr?oc=5",
+    "excerpt": "",
+    "source": "Vital Football",
+    "published": "2027-01-01T09:53:10+00:00",
+    "clubs": [
+      "luton-town"
+    ],
+    "category": "news",
+    "tier": "normal",
+    "division": "league-one",
     "scope": "club"
   },
   {
@@ -4254,21 +5382,6 @@
     "scope": "club"
   },
   {
-    "title": "Burnley v Stoke City",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDNSTUpQVmQzN1VNWTF5ZXVrdElrOVNyMnhqelZDNllKWW5nSnVtTzNPU1FNOTUxSXdmZkRZN284Vlg2NVJNaXkzaEU3aEJkMnFpR2dGdjRiWFgzRnYtSDRlR0k2aEVtMEdnd1kyOVM4ZWNQZ2lPc2trMEJraVN4aldKb1ZoNW5zenVjSEpFUFJubkQxWkhha0EyMjVCLTktR1E2SFZxcDVNeGMyZUZuQndXc2ltdw?oc=5",
-    "excerpt": "",
-    "source": "Kayo Sports",
-    "published": "2027-01-01T03:42:08+00:00",
-    "clubs": [
-      "stoke-city",
-      "burnley"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Plymouth Argyle v Luton Town: League One stats & head-to-head",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ld3Zkck9yUUdHZDI2RWRwV0dwNEs3MTdPdUl3ZjVhT0k2RmpfdXFPU3VDU1dsSVZKWkI2UGVRQUVWOXRNcldnMnJRQjZIVkhmaWNzZ05VbmtJSXF3TW13QWtQSUd0dw?oc=5",
     "excerpt": "",
@@ -4924,21 +6037,6 @@
     "category": "transfer",
     "tier": "normal",
     "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Southampton v Blackburn Rovers",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkZmWENkbl9XT0tlYVNmUnlvbDMxdlpSR3NuUG13UmF0NWI1MWo1YWRhRXlLb29oTWlyTmF6Vm0xOUJSeDdidFhhaUc1YlJFb2drdE05Z3ROdjRTb00tWHM1SGUtejZpMUVhblBuNDNHbkxDcF9XLUVkLUhrSG9GUThCNEl1MW5JdjR0dUNhQlZCcW1iWEo2bnNhcl9EalVrelFBaWVOTUk3dw?oc=5",
-    "excerpt": "",
-    "source": "Kayo Sports",
-    "published": "2026-12-31T21:52:03+00:00",
-    "clubs": [
-      "blackburn-rovers",
-      "southampton"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "championship",
     "scope": "club"
   },
   {
@@ -5768,21 +6866,6 @@
     "scope": "club"
   },
   {
-    "title": "Watch Blackpool vs Doncaster Rovers live today: Who is broadcasting the match on TV and via live stream?",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkhGOUlCbnVXcXNUcHYyaW1LSVNSX1BfQ1ZmYS1halREb0dtdWlOenNPM1liYXB3UXdTT3VvSU5SUlNjU2pIR1UzLThQVFoteTNuWnJhRXZuUGdmTTF5cmZnMGlfNUh0M1BGaHdmWmUwUjF2aml4RHlMNGcwckpVZ014VTF1VERzeHdwdXhaVzREMUdpLXBEVkRIdl9rb3k1OUNZR1JYejRZRy1vb1U2N2I3dWVYXzNH?oc=5",
-    "excerpt": "",
-    "source": "Goal.com",
-    "published": "2026-12-31T16:29:29+00:00",
-    "clubs": [
-      "doncaster-rovers",
-      "blackpool"
-    ],
-    "category": "match",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
     "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
     "excerpt": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
@@ -6240,21 +7323,6 @@
     "scope": "club"
   },
   {
-    "title": "Middlesbrough v Preston North End: Championship stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSQU9qOWd2ZzVVZlJvendWdmVwby03V2JmMzVXcDVpN2tEZ00xd0RCdDFfXzhKRTVJN2RaY0owQ0ttdTVmUzFyNEdiUXpBb0FPcWR5WU5JS2ZsY3l2YXJuRDBLdGJnZw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-31T15:00:47+00:00",
-    "clubs": [
-      "preston-north-end",
-      "middlesbrough"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Wrexham v Bolton Wanderers: Championship stats & head-to-head",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZFV5Q21nVzNWUDRpQjhXamVPOTJ2d0hEYnNtbzgzaGJRSHlZamhlUTlGVzJiYlNuSDBnT2hrRTljdFdhWEFXQnUwdnRUMm04My1OUTdTNDhGZG9hc1NCaEM1akE5Zw?oc=5",
     "excerpt": "",
@@ -6297,21 +7365,6 @@
     "category": "match",
     "tier": "trusted",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Accrington Stanley v Shrewsbury Town: League Two stats & head-to-head",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FZ0o1QV9iVnZfMlJMNGRfYlFMamZYdHFRU1pDMFRkdkw3Q3RTWXdUODBCaFJUeVdtaGxfd29teDZ2Umc5UU9UbEhvdENldVJFQkRDcHRzYmhUMjJ3LW9iVTl4VWQ5dw?oc=5",
-    "excerpt": "",
-    "source": "BBC",
-    "published": "2026-12-31T15:00:32+00:00",
-    "clubs": [
-      "accrington-stanley",
-      "shrewsbury-town"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
     "scope": "club"
   },
   {
@@ -17325,20 +18378,6 @@
     "scope": "club"
   },
   {
-    "title": "North End supporter spreads festive cheer with generous donation",
-    "url": "https://www.pnefc.net/news/2026/december/29/north-end-supporter-spreads-festive-cheer-with-generous-donation/",
-    "excerpt": "A generous donation from Preston North End fan Jordan Smith helped to make Christmas that little bit more special for 46 children supported by one of PNECET and PNEFC’s official partners, Family Care. In the lead up to...",
-    "source": "Official site",
-    "published": "2026-12-29T12:00:00+00:00",
-    "clubs": [
-      "preston-north-end"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "How to watch Watford vs Wolves",
     "url": "https://www.wolves.co.uk/news/mens-first-team/20261228-how-to-watch-watford-vs-wolves/",
     "excerpt": "Wolves close the curtain on 2026 with a Championship visit to Watford on Tuesday evening. Find out how to follow all the action live below.",
@@ -17348,6 +18387,20 @@
       "wolverhampton-wanderers"
     ],
     "category": "match",
+    "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "North End supporter spreads festive cheer with generous donation",
+    "url": "https://www.pnefc.net/news/2026/december/29/north-end-supporter-spreads-festive-cheer-with-generous-donation/",
+    "excerpt": "A generous donation from Preston North End fan Jordan Smith helped to make Christmas that little bit more special for 46 children supported by one of PNECET and PNEFC’s official partners, Family Care. In the lead up to...",
+    "source": "Official site",
+    "published": "2026-12-29T12:00:00+00:00",
+    "clubs": [
+      "preston-north-end"
+    ],
+    "category": "news",
     "tier": "trusted",
     "division": "championship",
     "scope": "club"
@@ -17882,20 +18935,6 @@
     "scope": "club"
   },
   {
-    "title": "Lottery Latest: Week 50 (2026)",
-    "url": "https://www.burnleyfootballclub.com/media-article/lottery-latest-week-50-2026",
-    "excerpt": "",
-    "source": "Official site",
-    "published": "2026-12-29T09:00:00+00:00",
-    "clubs": [
-      "burnley"
-    ],
-    "category": "news",
-    "tier": "low",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
     "title": "Match Day: Stockport County vs Town",
     "url": "https://www.htafc.com/news/2026/december/29/match-day--stockport-county-vs-town-/",
     "excerpt": "- Stockport County vs Huddersfield Town; Sky Bet League One - Tuesday 29 December 2026; 7.45pm kick-off at Edgeley Park - Tickets are SOLD OUT for this fixture - CLICK HERE to join us in H Town! We travel to Greater...",
@@ -17948,6 +18987,20 @@
     ],
     "category": "news",
     "tier": "trusted",
+    "division": "championship",
+    "scope": "club"
+  },
+  {
+    "title": "Lottery Latest: Week 50 (2026)",
+    "url": "https://www.burnleyfootballclub.com/media-article/lottery-latest-week-50-2026",
+    "excerpt": "",
+    "source": "Official site",
+    "published": "2026-12-29T09:00:00+00:00",
+    "clubs": [
+      "burnley"
+    ],
+    "category": "news",
+    "tier": "low",
     "division": "championship",
     "scope": "club"
   },
@@ -18236,279 +19289,6 @@
     "category": "news",
     "tier": "normal",
     "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Wolves fans hand out one 4 as Trippier calls Swansea draw 'unacceptable'",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45UkpPelh3M1k1Y25LaDEyNzVPOE95OF9zZzgtOVhjT2hZWFlidl9DRlpXYkN0SlMzMWdDUWpqbHl3bFBJUnZBV1M4THhENkU?oc=5",
-    "excerpt": "",
-    "source": "懂球帝",
-    "published": "2026-12-29T01:17:00+00:00",
-    "clubs": [
-      "swansea-city",
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Match Preview: County v Huddersfield Town",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTJwMzFJXzhOcEp2alJZLVRHLVhmakVCUlFNRjNjNENOd3Jqb3VBT29vdm1EdVZVMDluMmk5OXpZWW4xWFc4WGx4aXI1eTlJREhHR1IzOWNYc2JLZy0tSFRBSlAwVkxOV19HNjZRd1lSQlg2WGdTWk0td0hneTNHM0JkSWZySlk3dGU4akgwR0FRUllJYlhCWkNkMUo?oc=5",
-    "excerpt": "",
-    "source": "Stockport County",
-    "published": "2026-12-29T01:16:26+00:00",
-    "clubs": [
-      "huddersfield-town"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Preview | Rochdale Vs Salford City",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNenQ3QUU0cEdTYVIzRDRON1hRZnNvODNXbHRNVkFfYlFtcVA3cWxjamI2RFFDakFEcUwzYktxdlVOU3JneUh5Q21ydy1DTnViY3dQamdyQ2puOXk3eGZFdVAzOGFDWTVEYmdwOWNQcEdHUWIwUGpDNGVIbS1lLS1NT19wYVR2MkxGT0s3REl3NXU?oc=5",
-    "excerpt": "",
-    "source": "Salford City",
-    "published": "2026-12-28T23:03:30+00:00",
-    "clubs": [
-      "salford-city",
-      "rochdale"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Peixoto: Wolves lost one of last 14 games as Jimenez takes first steps back on grass",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGFiVTd6eVVtTC0xeFU4a0xQLVhZNHlaVXBnSDU2a2YweXhnY0xubWo4SWZieDhFQVJBMmtfbEFJYnh3TW1nT0oxZGpFZVk?oc=5",
-    "excerpt": "",
-    "source": "懂球帝",
-    "published": "2026-12-28T23:02:00+00:00",
-    "clubs": [
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Should Man Utd sell Rashford in January?",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmwyydlpp5z4o?at_medium=RSS&at_campaign=rss",
-    "excerpt": "With reports linking Marcus Rashford with a move to Bayern Munich, Stephen Warnock and Chris Sutton believe Manchester United should focus on keeping the England forward, rather than selling him in the January transfer...",
-    "source": "BBC",
-    "published": "2026-12-28T22:43:13+00:00",
-    "clubs": [
-      "manchester-united"
-    ],
-    "category": "transfer",
-    "tier": "trusted",
-    "division": "premier-league",
-    "scope": "club"
-  },
-  {
-    "title": "Peixoto on Watford and Jimenez's return | Men's First-Team",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmlvZndpcEpKZFpacmEwVHMxaEhPdkhLUnBia3Q1UUFJWTR3YS1WMUI3LWxCVHQwaTdWUnNjT0lYNGVxWjVIUUkxTm8xaDlZSG5BTGJSbUE5b3p3bXZMSVdwY05iMTZLbmFydDFsOVBBRE90cHVWaVZnd3lEVi1QU2ZoOF9QVml0Y3FjejRCUXZfc0xnVFo4b2hn?oc=5",
-    "excerpt": "",
-    "source": "Wolverhampton Wanderers",
-    "published": "2026-12-28T22:33:13+00:00",
-    "clubs": [
-      "watford"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Cesar Peixoto wants Wolves response as he warns of Watford test",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV211NndleGhIRXBMR2FKTmVhLXNaR3pMT29QUWdqalZQVkk0SmJWZlA0RXNlbThrdFFSalowR19mSUpxWlMwbXhpQWhaSWp4N3lGNGtVYVl3WFIxYWc1M1ZVSkNmbDBmUGxEN3I5c1d2UzhJMV9CejV3MFRQQzlnZEVvYUMtOWJUaWpSVFI0UVdLUF9pNVdlUE9YRFM0Ym96SVFhTmdJVHA1SURlSWFtR2QtMHNRRXhjeGdYeHp5UjczbjdEV19KaVlfQVNMWVVZZjUwem5fRjg?oc=5",
-    "excerpt": "",
-    "source": "Shropshire Star",
-    "published": "2026-12-28T22:30:00+00:00",
-    "clubs": [
-      "watford",
-      "wolverhampton-wanderers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Chesterfield talking points as Lee Bonis hat-trick seals League Two win vs Northampton",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandSUjl4WU9wZG9VT3FWeFlfQktXcERwdHFnWEZLNFZkSEtLMjZaR3pfZ1cyNTh5ZURJVjd2S2U3SXlaTXpBWDNYa0gxa0Z2SVVWNkJNS0hWakRvRXVWR3pZX3hMM005cmozbHM0TXY4eURCb195aElBQm5KQzF6SmlEWE16bV92dXZKbTVOaW1GamFTUHVyM3NrS0ZwZjZUTUhKWG4tMDZjWWZWajFta0pOY3M5Vzhqb29JR28zaW1sS051QlhQb1p4dGVxdUNMNm1vTDVB?oc=5",
-    "excerpt": "",
-    "source": "VAVEL.com",
-    "published": "2026-12-28T22:14:54+00:00",
-    "clubs": [
-      "chesterfield",
-      "northampton-town"
-    ],
-    "category": "match",
-    "tier": "low",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "The Big Matchday Quiz: York City (A)",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RT0oza3RUejBFbU94Y2pJWGxKbi0wZW1QYWtoYVJ2MDNTZHpCWXhvZXRTUF9pRGowLXBIeUdkU2lTM3dGNGJuRnRraFByaDNGdV96Z2tFNk5rNTE0RTNfbTc1OW5fLTVZVlctQnpzQllUS2lt?oc=5",
-    "excerpt": "",
-    "source": "Fleetwood Town",
-    "published": "2026-12-28T22:10:53+00:00",
-    "clubs": [
-      "york-city"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "league-two",
-    "scope": "club"
-  },
-  {
-    "title": "Lincoln City 2026 English League Championship Results",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2dUQ5REVsY0hpb3hmN1hDU0xKTDg3MS10bm9HcXB6U0N1RVVpdDBaS3JHQ2xWSVVFWVBmOEFhWmhhVzNUVG5LdXhZanFId2Q1ZVVSMS1Xc0FRM0trTFJqWXJLeTV5QnphSzFuLWs5d2hoR2R1Y1kyMGJJQU5vc28?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-28T21:59:22+00:00",
-    "clubs": [
-      "lincoln-city"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Bolton Wanderers 2026 English League Championship Results",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjQ2JRZG92aERranQ5MWtBQ1NtQm10ZkJIMFFyeXlzUUlRa0pScnBBWTRPbl9lSTJjc0E0MjR0aFZaRzE5TzNzbERPWE1SamppN242TkZBZVRZZ0JWaTZPOGtjbC1zZnVjZUJqekRfNTFXTVk0ZEszZVR6S1FuSzQ?oc=5",
-    "excerpt": "",
-    "source": "ESPN",
-    "published": "2026-12-28T21:56:53+00:00",
-    "clubs": [
-      "bolton-wanderers"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Don Hutchison challenges Sheffield United stars to keep raising their game",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSVlDZDE1V3NENy1BeTVtdnVCTmNNS01SVTQyZHNzYXg1LXllZDFydkhiVk1Ca1RGMFItZXd6NGhnbGhYVDdoamZFMDdCY2xyWGd5WExnck9KWU5LS1VpcXJPNGpaVWQ1WUhUeWp0TjZGQzJVVWU1MlpSUF9lS05uSG5WZkFPb3lSUHhic1Zjc2FkQmEyZmQtQXJXem5McHFUOVVqSnVqaHpkSWFIZ21ndjBuM0NXbkwzek9tbXF2UWc4V3M1Y0pWMTVUR3lsNzFiOEhuOUVFYjZwMG9lekJ0MXBNbnZOX3BXMklZRHRFWmJfakdoeUlCYzBQcHRmQU1X?oc=5",
-    "excerpt": "",
-    "source": "The League Paper",
-    "published": "2026-12-28T21:53:20+00:00",
-    "clubs": [
-      "sheffield-united"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Brewers Droop",
-    "url": "https://shows.acast.com/64abd7bfd593820011a68d78/episodes/brewers-droop",
-    "excerpt": "Sheffield Wednesday's winless run stretches to six games following a frustrating 1-1 draw against Burton Albion on Boxing Day. The Wednesday Week panel dissects the performance at the Pirelli Stadium, where despite...",
-    "source": "The Wednesday Week",
-    "published": "2026-12-28T21:47:16+00:00",
-    "clubs": [
-      "sheffield-wednesday"
-    ],
-    "category": "fan",
-    "tier": "fan",
-    "fan_kind": "podcast",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Stockport County talking points as win at Bradford City sends them top of League One",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEdyQ2RzMXo3aTNkZ3YtRmpFd2hmTUg0eGRFVkdaLUdfYTUzX0JNUWktUURWNWlOa2x4S2JJODg4V0pYd0FveUtlVFNTZ21WYUhQQlBtV3lpSjVqeVdqYW8xeFNOcmhYN2ZBNERycHhCRUhWbkstWEVQcDROX21PNlJSNC04ektoRjh6eG5fS01mclJBR2V5TGVwQU1nZDFXOEpnR3dHRmtWamdVYzJDak0wRjR4dnNza3JwUnVsbGU2dHZ3X3ZXMjU3cEZ2Vk1uTW5r?oc=5",
-    "excerpt": "",
-    "source": "VAVEL.com",
-    "published": "2026-12-28T21:45:59+00:00",
-    "clubs": [
-      "stockport-county",
-      "bradford-city"
-    ],
-    "category": "news",
-    "tier": "low",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Oxford United give Aaron Ramsey permission to speak to Bristol City",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNEt3YktYY09xeGxnRExGcy12Qzc0bW4wS0RKdFBwRVF3WDFCUzFteHFNSElyU2RXUG8yWEUtZTlPNkJmR1ZPTmJPc3B5MTlBQmp1SXNnQ0NFX2VRQnhnRGVXdks5cE85NkdXNTRlM3YxTWhNZ0VuWGR5T1YzUW1lZWZNbUNMUUhJRHZ1M1p6V201UkZlNzltd3ExQ3NMSXhNRUdnZURxTHVVcXljQzIyb2FIY3Jlejc2bnc?oc=5",
-    "excerpt": "",
-    "source": "The League Paper",
-    "published": "2026-12-28T21:45:00+00:00",
-    "clubs": [
-      "oxford-united"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Donnarumma faces questions over his position",
-    "url": "https://www.bbc.co.uk/sport/videos/c32llj14yx1xo?at_medium=RSS&at_campaign=rss",
-    "excerpt": "Donnarumma faces questions over his position after his throw gifted Murphy a goal on Saturday",
-    "source": "BBC",
-    "published": "2026-12-28T21:37:05+00:00",
-    "clubs": [
-      "manchester-city"
-    ],
-    "category": "news",
-    "tier": "trusted",
-    "division": "premier-league",
-    "scope": "club"
-  },
-  {
-    "title": "Opposition Lowdown: Robbie Savage’s Peterborough United",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd0dnbW01TTdEMEpwbW9OR25iSTVhcmk2UTV3M2Fld205Z3ZwdjFtbWNXQkhFQjdpam1QTXgxeC1mZFp1WW5MRS1LajltOTd1aGtqcllyVlhEcHdleEVheXNTSlJtNUprbWFkV19GZ1I3VGhGZVJCLXpXN1FnVG15QXFMZm5oWWRQeHYyLTVTRDNkemk1RTUtNGdfZjZITFFtVk16dG9aZFVWalhrSVdFaWdPYWpsZng3cXZObnFnWmtnbndsSEhOS2c3TFg3UQ?oc=5",
-    "excerpt": "",
-    "source": "The Tilehurst End",
-    "published": "2026-12-28T21:21:07+00:00",
-    "clubs": [
-      "peterborough-united"
-    ],
-    "category": "news",
-    "tier": "normal",
-    "division": "league-one",
-    "scope": "club"
-  },
-  {
-    "title": "Stoke City slip up at home to Wrexham as Jacques Ekomié shines in the Championship",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbEF4Y1JCZnoxcmpHdm9BZTA5OTdlNjFMcmNfRG1jV0NmTVRQd3c2bzQxRnRtVVN1SDZiNTNmTHVUajdyV3luX3pYRU01UHVOdTMydmYtTDF0M2ZwekJPTHE1LUF1R3o0cTJZNjE0TWFfS3F3bmZWdFZ4TlV4NHFJZ2ppeTJreGpYZG53dzZVR1JpcG10bmIyMEd1alRHcW1MbndGdzRwTF9ZNXhGdVFQYzBYTk5KdkNUV1J2OUk0cTQ?oc=5",
-    "excerpt": "",
-    "source": "VAVEL.com",
-    "published": "2026-12-28T21:14:14+00:00",
-    "clubs": [
-      "stoke-city",
-      "wrexham"
-    ],
-    "category": "news",
-    "tier": "low",
-    "division": "championship",
-    "scope": "club"
-  },
-  {
-    "title": "Preview | Rochdale Vs Salford City",
-    "url": "https://salfordcityfc.co.uk/news/2026/december/28/preview-rochdale-vs-salford-city/",
-    "excerpt": "Fixtures Rochdale Vs. Salford City - Tue, Dec 29 2026, 19:45 Salford City play their final match of 2026 on Tuesday evening, when the Ammies make the short trip to Rochdale in Sky Bet League Two. Peter Cklamovski’s side...",
-    "source": "Official site",
-    "published": "2026-12-28T21:00:00+00:00",
-    "clubs": [
-      "salford-city"
-    ],
-    "category": "match",
-    "tier": "trusted",
-    "division": "league-two",
     "scope": "club"
   }
 ]

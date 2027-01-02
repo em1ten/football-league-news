@@ -38,6 +38,18 @@
         "position": 3
       },
       {
+        "slug": "leeds-united",
+        "played": 19,
+        "won": 9,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 30,
+        "ga": 15,
+        "gd": 15,
+        "points": 33,
+        "position": 4
+      },
+      {
         "slug": "liverpool",
         "played": 18,
         "won": 9,
@@ -47,18 +59,6 @@
         "ga": 19,
         "gd": 10,
         "points": 33,
-        "position": 4
-      },
-      {
-        "slug": "leeds-united",
-        "played": 18,
-        "won": 8,
-        "drawn": 6,
-        "lost": 4,
-        "gf": 27,
-        "ga": 14,
-        "gd": 13,
-        "points": 30,
         "position": 5
       },
       {
@@ -159,13 +159,13 @@
       },
       {
         "slug": "everton",
-        "played": 18,
+        "played": 19,
         "won": 4,
         "drawn": 7,
-        "lost": 7,
-        "gf": 18,
-        "ga": 25,
-        "gd": -7,
+        "lost": 8,
+        "gf": 19,
+        "ga": 28,
+        "gd": -9,
         "points": 19,
         "position": 14
       },
@@ -280,13 +280,13 @@
         "date": "2026-12-30"
       },
       "everton": {
-        "result": "D",
-        "gf": 0,
-        "ga": 0,
-        "opponent_slug": "manchester-city",
-        "opponent_name": "Man City",
-        "home_away": "H",
-        "date": "2026-12-29"
+        "result": "L",
+        "gf": 1,
+        "ga": 3,
+        "opponent_slug": "leeds-united",
+        "opponent_name": "Leeds United",
+        "home_away": "A",
+        "date": "2027-01-01"
       },
       "crystal-palace": {
         "result": "L",
@@ -326,12 +326,12 @@
       },
       "leeds-united": {
         "result": "W",
-        "gf": 5,
-        "ga": 0,
-        "opponent_slug": "hull-city",
-        "opponent_name": "Hull",
-        "home_away": "A",
-        "date": "2026-12-29"
+        "gf": 3,
+        "ga": 1,
+        "opponent_slug": "everton",
+        "opponent_name": "Everton",
+        "home_away": "H",
+        "date": "2027-01-01"
       },
       "brentford": {
         "result": "W",
@@ -454,11 +454,11 @@
         "W"
       ],
       "everton": [
+        "L",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "L",
-        "D"
+        "L"
       ],
       "crystal-palace": [
         "D",
@@ -489,10 +489,10 @@
         "D"
       ],
       "leeds-united": [
-        "W",
         "D",
         "W",
         "L",
+        "W",
         "W"
       ],
       "brentford": [
